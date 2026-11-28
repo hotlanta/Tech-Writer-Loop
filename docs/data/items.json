@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T07:59:55.343006+00:00",
+ "updated": "2026-11-28T20:17:26.318412+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,51 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/szabolcskeri/i-ran-every-example-in-a-popular-librarys-readme-11-of-25-worked-4dkc",
+   "title": "I ran every example in a popular library's README. 11 of 25 worked.",
+   "link": "https://dev.to/szabolcskeri/i-ran-every-example-in-a-popular-librarys-readme-11-of-25-worked-4dkc",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-11-28T20:01:04+00:00",
+   "summary": "Documentation rots quietly. Nobody gets a failing CI run when a README example stops matching the code. The first person to notice is a new user who copies the example, gets an error, and wonders what they did wrong. I wanted to know how bad it is on a mature, widely used…"
+  },
+  {
+   "id": "https://dev.to/accumentum/it-runbooks-that-work-under-pressure-the-essential-structure-4bpl",
+   "title": "IT Runbooks That Work Under Pressure: The Essential Structure",
+   "link": "https://dev.to/accumentum/it-runbooks-that-work-under-pressure-the-essential-structure-4bpl",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-11-28T15:42:57+00:00",
+   "summary": "A runbook is only useful if someone other than its author can follow it at 2 a.m. That's the whole test. If a qualified on-call engineer can spot the trigger, check the preconditions, run the approved steps and know when to stop and escalate, the runbook works. If they have to…"
+  },
+  {
+   "id": "https://medium.com/p/bf49091b93e4",
+   "title": "Why Technical Writers Are Treated Like They “Do Nothing” Compared to PMs and Engineers",
+   "link": "https://medium.com/@hsatyaseel/why-technical-writers-are-treated-like-they-do-nothing-compared-to-pms-and-engineers-bf49091b93e4?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-11-28T12:46:38+00:00",
+   "summary": "Think about how a launch recap usually sounds when someone wraps up a new feature. You hear that product planned the roadmap, engineering… Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/ca5c19d64d40",
+   "title": "How to Write a Programme Report That Shows Results, Not Just Activities",
+   "link": "https://medium.com/@estheradelekun/how-to-write-a-programme-report-that-shows-results-not-just-activities-ca5c19d64d40?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-11-28T11:27:48+00:00",
+   "summary": "Completing activities is important. Understanding what those activities achieved is what makes reporting valuable. Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/zag/podlite-30-a-markup-specification-with-tests-next-to-its-rules-p62",
+   "title": "Podlite 3.0: a markup specification with tests next to its rules",
+   "link": "https://dev.to/zag/podlite-30-a-markup-specification-with-tests-next-to-its-rules-p62",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-11-28T11:00:06+00:00",
+   "summary": "Podlite 3.0 is out. Its specification now places tests beside the rules they check, and each test states what a parser must find or must not find. The tests are written in Podlite itself, so the same blocks can check other files too. For example, \"every invoice has a :number…"
+  },
   {
    "id": "https://dev.to/docstar_io/documentation-best-practices-for-people-and-ai-agents-21el",
    "title": "Documentation Best Practices for People and AI Agents",
