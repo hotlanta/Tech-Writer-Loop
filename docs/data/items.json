@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:17:26.318412+00:00",
+ "updated": "2026-11-29T07:40:07.548279+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,51 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/annest/designing-a-documentation-bot-that-is-allowed-to-say-i-dont-know-56b6",
+   "title": "Designing a documentation bot that is allowed to say 'I don't know'",
+   "link": "https://dev.to/annest/designing-a-documentation-bot-that-is-allowed-to-say-i-dont-know-56b6",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-11-29T02:17:21+00:00",
+   "summary": "We put a \"ask our docs anything\" box in front of a support form and spent three weeks learning the same lesson over and over: the hard part is not answering. The hard part is refusing to answer. A retrieval bot that guesses is worse than a support form that fails. The form at…"
+  },
+  {
+   "id": "https://medium.com/p/c0b78dc3e3a8",
+   "title": "Sentence rewriters for developers: a practical comparison for clear technical prose",
+   "link": "https://medium.com/@lukas.mueller_40310/sentence-rewriters-for-developers-a-practical-comparison-for-clear-technical-prose-c0b78dc3e3a8?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-11-28T22:47:45+00:00",
+   "summary": "I write more prose than code most weeks. Pull-request descriptions, changelog entries, error messages, support replies. The code gets… Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/9a12939458f4",
+   "title": "AI rewriters for technical documentation: which tools preserve meaning?",
+   "link": "https://medium.com/@mateusz.kowalski_89036/ai-rewriters-for-technical-documentation-which-tools-preserve-meaning-9a12939458f4?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-11-28T22:43:01+00:00",
+   "summary": "I keep my team’s READMEs, API docs and release notes from rotting. Nobody asked me to, but someone has to, and I type fast. Over the past… Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/3555a972540e",
+   "title": "Notes, tips and warnings in documentation",
+   "link": "https://medium.com/@nataliakovac/notes-tips-and-warnings-in-documentation-3555a972540e?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-11-28T22:13:29+00:00",
+   "summary": "Most documentation tools give you a set of coloured boxes: Note, Tip, Warning, Important, Caution. They are useful. They are also the… Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/szabolcskeri/your-js-readme-says-foo-ba-rb-the-code-says-foo-ba-rb-1ab1",
+   "title": "Your JS README says \"// Foo-Ba-Rb\". The code says Foo-BA-Rb.",
+   "link": "https://dev.to/szabolcskeri/your-js-readme-says-foo-ba-rb-the-code-says-foo-ba-rb-1ab1",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-11-28T20:34:08+00:00",
+   "summary": "JavaScript READMEs have a convention Python doesn't: show a call, then put the expected result in a comment on the next line. camelCase ( \"foo-bar_baz\" ) ; // fooBarBaz It reads nicely. It's also an untested claim, sitting right where every new user copies from. In a previous…"
+  },
   {
    "id": "https://dev.to/szabolcskeri/i-ran-every-example-in-a-popular-librarys-readme-11-of-25-worked-4dkc",
    "title": "I ran every example in a popular library's README. 11 of 25 worked.",
