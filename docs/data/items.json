@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:40:07.548279+00:00",
+ "updated": "2026-11-29T20:41:04.200024+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,33 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/maissour3/open-web-standards-technical-reference-2026-11-29t184419z-4d8k",
+   "title": "Open Web Standards Technical Reference (2026-11-29T18:44:19Z)",
+   "link": "https://dev.to/maissour3/open-web-standards-technical-reference-2026-11-29t184419z-4d8k",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-11-29T18:44:20+00:00",
+   "summary": "Open Web Standards Technical Reference Technical benchmark and reference index for open web standards and protocol interoperability. Reference: https://open-web-standards-ref.surge.sh/ (Timestamp: 2026-11-29T18:44:19Z) Open Web Standards Reference"
+  },
+  {
+   "id": "https://dev.to/sherotree/remove-exif-in-the-tab-before-you-attach-a-screenshot-to-a-public-issue-ikm",
+   "title": "Remove EXIF in the tab before you attach a screenshot to a public issue",
+   "link": "https://dev.to/sherotree/remove-exif-in-the-tab-before-you-attach-a-screenshot-to-a-public-issue-ikm",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-11-29T15:40:30+00:00",
+   "summary": "The bug screenshot looks harmless — a settings panel, a form error, a map view — and it goes into a public GitHub issue. The file is a JPEG or a phone screenshot that still carries EXIF: GPS, a device model, a timestamp, sometimes a software version. A reviewer can see the UI,…"
+  },
+  {
+   "id": "https://dev.to/arhan_khan/vitepress-for-beginners-documentation-sites-that-build-in-seconds-2mil",
+   "title": "VitePress for Beginners: Documentation Sites That Build in Seconds",
+   "link": "https://dev.to/arhan_khan/vitepress-for-beginners-documentation-sites-that-build-in-seconds-2mil",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-11-29T15:34:53+00:00",
+   "summary": "VitePress is a static site generator built for documentation. It takes Markdown files and turns them into a fast, good-looking docs site — with search, navigation, and dark mode included. If you can write Markdown, you can build a docs site with VitePress. Why VitePress exists…"
+  },
   {
    "id": "https://dev.to/annest/designing-a-documentation-bot-that-is-allowed-to-say-i-dont-know-56b6",
    "title": "Designing a documentation bot that is allowed to say 'I don't know'",
