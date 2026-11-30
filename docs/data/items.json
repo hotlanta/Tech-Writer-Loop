@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:41:04.200024+00:00",
+ "updated": "2026-11-30T08:39:22.958397+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,60 @@
   }
  ],
  "items": [
+  {
+   "id": "https://medium.com/p/ee96659ff236",
+   "title": "Readable, maintainable, CRA-ready cybersecurity user manuals for all",
+   "link": "https://fluchsfriction.medium.com/readable-maintainable-cra-ready-cybersecurity-user-manuals-for-all-ee96659ff236?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-11-30T08:17:15+00:00",
+   "summary": "The Cyber Manual Movement publishes its first documents Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/20a5c6f5cf4b",
+   "title": "Everything digital users need to know — in one diagram",
+   "link": "https://fluchsfriction.medium.com/everything-digital-users-need-to-know-in-one-diagram-20a5c6f5cf4b?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-11-30T08:15:56+00:00",
+   "summary": "A deep dive into the information model behind the new Cyber Manual by the Cyber Manual Movement Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/chengzhan/write-a-physical-sample-revision-the-way-you-would-write-a-bug-report-1bk1",
+   "title": "Write a Physical Sample Revision the Way You Would Write a Bug Report",
+   "link": "https://dev.to/chengzhan/write-a-physical-sample-revision-the-way-you-would-write-a-bug-report-1bk1",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-11-30T08:01:48+00:00",
+   "summary": "A physical sample revision often fails for the same reason a bug ticket fails: it describes a feeling instead of a change. \"Please make it hang better\" is the hardware equivalent of \"the page is broken.\" The factory, like an engineer who was not in the room, cannot act on that.…"
+  },
+  {
+   "id": "https://medium.com/p/c233468b58a0",
+   "title": "Ugh, My Slow PC",
+   "link": "https://medium.com/@mozilam/ugh-my-slow-pc-c233468b58a0?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-11-30T04:33:43+00:00",
+   "summary": "Working as a computer repair technician means that you have to listen to the customer’s complaints, all the time. That is what I do, and… Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/bi_quang_f7db903e86c1505/code-snippet-manager-a-complete-api-documentation-blueprint-296d",
+   "title": "Code Snippet Manager: A Complete API Documentation Blueprint",
+   "link": "https://dev.to/bi_quang_f7db903e86c1505/code-snippet-manager-a-complete-api-documentation-blueprint-296d",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-11-30T04:29:12+00:00",
+   "summary": "Code Snippet Manager: A Complete API Documentation Blueprint Every developer keeps a graveyard of code snippets scattered across notes, chat history and old projects. Code Snippet Manager fixes that — a clean REST API to centralize snippets with tags, multi-language metadata,…"
+  },
+  {
+   "id": "https://dev.to/ghayath_arsel/what-makes-an-email-api-agent-ready-lessons-from-building-for-ai-coding-agents-3e35",
+   "title": "What makes an email API \"agent-ready\"? Lessons from building for AI coding agents",
+   "link": "https://dev.to/ghayath_arsel/what-makes-an-email-api-agent-ready-lessons-from-building-for-ai-coding-agents-3e35",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-11-30T04:17:54+00:00",
+   "summary": "A year ago, most API documentation was written for a developer reading it in a browser. Today, a growing share of integrations are written by AI coding agents that read the docs first, then write the code. That changes what good documentation looks like. At Arsel , an AI-first…"
+  },
   {
    "id": "https://dev.to/maissour3/open-web-standards-technical-reference-2026-11-29t184419z-4d8k",
    "title": "Open Web Standards Technical Reference (2026-11-29T18:44:19Z)",
