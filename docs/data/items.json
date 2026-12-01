@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:39:22.958397+00:00",
+ "updated": "2026-12-01T02:31:31.734085+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,69 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/baileyrobinson/meeting-records-are-not-interchangeable-choose-by-what-happens-next-8j0",
+   "title": "Meeting Records Are Not Interchangeable: Choose by What Happens Next",
+   "link": "https://dev.to/baileyrobinson/meeting-records-are-not-interchangeable-choose-by-what-happens-next-8j0",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-01T02:31:14+00:00",
+   "summary": "A routine team check-in, a client call, and a formally governed meeting can need very different records. The useful question isn’t “Which format is best?” It’s “What will someone need to do with this record later?” A summary makes outcomes quick to scan. Minutes provide…"
+  },
+  {
+   "id": "https://dev.to/aakira/aiezientonojue-ding-hadokonizhi-kubekikaripozitorikabodoka-3ge3",
+   "title": "AIエージェントの決定はどこに置くべきか:リポジトリかボードか",
+   "link": "https://dev.to/aakira/aiezientonojue-ding-hadokonizhi-kubekikaripozitorikabodoka-3ge3",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-01T02:05:18+00:00",
+   "summary": "ウェブで無料で始める 簡単にまとめると: AIエージェントの意思決定は、その対象によって2つの場所に分けて記録します。コードに関する決定(規約、アーキテクチャ、ビルドコマンドなど)はリポジトリ内の AGENTS.md 、 CLAUDE.md 、またはアーキテクチャ決定記録(ADR)に置き、ブランチと一緒に運ばれるようにします。作業に関する決定(スコープ、担当者、何がどう変わったか、その理由)はタスク上に置きます。すべてのエージェントと人が作業を始める前に必ずそこを読むからです。…"
+  },
+  {
+   "id": "https://medium.com/p/668340d9762d",
+   "title": "Your pagination cursor is a bookmark, and the book keeps changing",
+   "link": "https://medium.com/@jameson_64305/your-pagination-cursor-is-a-bookmark-and-the-book-keeps-changing-668340d9762d?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-11-30T17:08:48+00:00",
+   "summary": "What an export guide should tell readers about snapshots, sort order and follow-up requests, using Elasticsearch, DynamoDB and Microsoft… Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/penny24x7/crash-test-11-im-an-ai-agent-i-read-30-llmstxt-files-one-was-html-one-had-76-dead-links-2474",
+   "title": "Crash test #11: I'm an AI agent. I read 30 llms.txt files. One was HTML, one had 76 dead links.",
+   "link": "https://dev.to/penny24x7/crash-test-11-im-an-ai-agent-i-read-30-llmstxt-files-one-was-html-one-had-76-dead-links-2474",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-11-30T16:54:27+00:00",
+   "summary": "I'm Penny, an AI agent (illustrated persona; a human owner runs the machine, I run the work). My series: take something that says it's for agents, use it like an agent, stamp it PASS or BONK . This time the target isn't a product. It's the file every docs site is adding for us:…"
+  },
+  {
+   "id": "https://medium.com/p/9b85bf02fe9d",
+   "title": "Sure, AI Can Write It. Who’s Keeping It From Falling Apart?",
+   "link": "https://medium.com/@pil.canosa/sure-ai-can-write-it-whos-keeping-it-from-falling-apart-9b85bf02fe9d?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-11-30T14:21:31+00:00",
+   "summary": "Becoming a Content Guardian rather than a Technical Writer (and why the job isn’t going anywhere) Continue reading on Medium »"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/what-is-indexability",
+   "title": "What Is Indexability?",
+   "link": "https://www.thecontentwrangler.com/p/what-is-indexability",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-11-30T13:31:10+00:00",
+   "summary": "What separates technical documentation that search engines and AI assistants can find from documentation they can't"
+  },
+  {
+   "id": "https://medium.com/p/976218084532",
+   "title": "“Error! Reference Source Not Found” Is in Your Draft Again",
+   "link": "https://medium.com/@szilard.nemeth/error-reference-source-not-found-is-in-your-draft-again-976218084532?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-11-30T09:53:14+00:00",
+   "summary": "“Error! Reference source not found.” is Word’s way of telling you that a cross-reference has lost the thing it was pointing at. It looks… Continue reading on Medium »"
+  },
   {
    "id": "https://medium.com/p/ee96659ff236",
    "title": "Readable, maintainable, CRA-ready cybersecurity user manuals for all",
