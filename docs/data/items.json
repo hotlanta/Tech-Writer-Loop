@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:31:31.734085+00:00",
+ "updated": "2026-12-02T02:58:02.711565+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,69 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/bzucker4/give-your-webhook-docs-a-retry-button-41nm",
+   "title": "Give your webhook docs a retry button",
+   "link": "https://dev.to/bzucker4/give-your-webhook-docs-a-retry-button-41nm",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-02T02:07:19+00:00",
+   "summary": "A JSON example shows what a webhook payload looks like. A retry button can show what your integration is expected to do when that same event arrives twice. Take a fictional invoice.paid event. The receiver records the payment, but the connection drops before the sender sees the…"
+  },
+  {
+   "id": "https://dev.to/jessieburnside/choosing-a-self-hosted-confluence-alternative-a-migration-focused-guide-35e6",
+   "title": "Choosing a Self-Hosted Confluence Alternative: A Migration-Focused Guide",
+   "link": "https://dev.to/jessieburnside/choosing-a-self-hosted-confluence-alternative-a-migration-focused-guide-35e6",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-02T01:01:09+00:00",
+   "summary": "Replacing Confluence is not just a matter of choosing another editor. Page hierarchies, attachments, macros, and access rules can all affect whether teams can keep using their knowledge after a move. Use a small, representative content sample to evaluate each option. Check its…"
+  },
+  {
+   "id": "https://dev.to/planchest/why-adrs-matter-madr-records-on-a-real-fastapi-codebase-54gc",
+   "title": "Why ADRs matter: MADR records on a real FastAPI codebase",
+   "link": "https://dev.to/planchest/why-adrs-matter-madr-records-on-a-real-fastapi-codebase-54gc",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-02T00:26:51+00:00",
+   "summary": "Most teams agree Architecture Decision Records (ADRs) are useful. Most teams also have zero of them, or five from the week someone got excited, and then nothing. The decisions still got made. They are in the code, in commit messages, in release notes, in someone's head, and each…"
+  },
+  {
+   "id": "https://medium.com/p/faea55239d60",
+   "title": "Keesler Air Force Base",
+   "link": "https://medium.com/@ibmiker540/keesler-air-force-base-faea55239d60?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-01T20:16:46+00:00",
+   "summary": "And how I learned how to learn. Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/cb144e410a8a",
+   "title": "The Most Useful Line in a Product Update Is What You Can Do Next",
+   "link": "https://medium.com/@daniil.shakhovskiy/the-most-useful-line-in-a-product-update-is-what-you-can-do-next-cb144e410a8a?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-01T17:25:17+00:00",
+   "summary": "Write the release note around the moment a customer opens the product. Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/b19bb40f2f52",
+   "title": "The dashboard went green. Is the incident over?",
+   "link": "https://medium.com/@jameson_64305/the-dashboard-went-green-is-the-incident-over-b19bb40f2f52?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-01T17:03:54+00:00",
+   "summary": "How to write an incident procedure that knows the difference between stopping, rolling back and recovering Continue reading on Medium »"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/research-suggests-ai-answers-questions",
+   "title": "Research Suggests AI Answers Questions More Accurately When It Uses Documentation Navigation",
+   "link": "https://www.thecontentwrangler.com/p/research-suggests-ai-answers-questions",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-01T13:30:37+00:00",
+   "summary": "The table of contents we built for our readers may also guide AI to the right section of our docs"
+  },
   {
    "id": "https://dev.to/baileyrobinson/meeting-records-are-not-interchangeable-choose-by-what-happens-next-8j0",
    "title": "Meeting Records Are Not Interchangeable: Choose by What Happens Next",
