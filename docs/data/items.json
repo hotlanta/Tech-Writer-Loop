@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:58:02.711565+00:00",
+ "updated": "2026-12-03T07:46:02.838988+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,60 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/kai_dev/stop-writing-bug-bounty-reports-from-memory-2pjp",
+   "title": "Stop Writing Bug Bounty Reports From Memory",
+   "link": "https://dev.to/kai_dev/stop-writing-bug-bounty-reports-from-memory-2pjp",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-03T07:37:41+00:00",
+   "summary": "The highest-ROI habit I ever built is also the cheapest: write the report while the browser tab is still open. Why memory fails. You find the IDOR at 11pm, think 'I'll write it up tomorrow', and tomorrow you can't remember which of the three parameters mattered, whether it…"
+  },
+  {
+   "id": "https://dev.to/datago_7777/own-the-context-bundle-not-just-the-docs-it-drafts-1445",
+   "title": "Own the Context Bundle, Not Just the Docs It Drafts",
+   "link": "https://dev.to/datago_7777/own-the-context-bundle-not-just-the-docs-it-drafts-1445",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-03T06:49:34+00:00",
+   "summary": "Illustrative scenario, not a real deployment. Three documentation jobs read one shared context/ bundle: glossary.yaml , style.md , facts.yaml . Two engineers edit it. Every draft cites \"the glossary,\" and nobody can say which version a published page actually used. That is an…"
+  },
+  {
+   "id": "https://dev.to/github_7727/issue-a-drafting-permit-before-the-model-writes-docs-59ji",
+   "title": "Issue a Drafting Permit Before the Model Writes Docs",
+   "link": "https://dev.to/github_7727/issue-a-drafting-permit-before-the-model-writes-docs-59ji",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-03T04:48:11+00:00",
+   "summary": "The useful decision in an AI documentation workflow is not how much prose the model can generate, but which claims it is allowed to draft at all. A drafting permit records that decision before generation, so reviewers settle scope once instead of renegotiating authority…"
+  },
+  {
+   "id": "https://medium.com/p/3163fc4aec21",
+   "title": "The 100% Client-Side Markdown Workstation: View GFM, Render Mermaid, and Convert 25+ Formats…",
+   "link": "https://medium.com/@alindevx00x/the-100-client-side-markdown-workstation-view-gfm-render-mermaid-and-convert-25-formats-3163fc4aec21?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-02T18:17:59+00:00",
+   "summary": "Inside Markdown Files Viewer: zero-upload conversions across PDF, Word (.docx), LaTeX, HTML, CSV, EPUB, and LLM-ready Markdown. Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/421a00900fc6",
+   "title": "AI Agent Skills for Technical Writing: Examples & Guide",
+   "link": "https://levelup.gitconnected.com/ai-agent-skills-for-technical-writing-examples-guide-421a00900fc6?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-02T17:31:17+00:00",
+   "summary": "Learn how to build AI agent skills for technical writing, write clear descriptions, and follow a 9-step SKILL.md guide with real examples. Continue reading on Level Up Coding »"
+  },
+  {
+   "id": "https://medium.com/p/354366084536",
+   "title": "The Role of Generative AI in Product Documentation",
+   "link": "https://medium.com/@thetatechnolabs/the-role-of-generative-ai-in-product-documentation-354366084536?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-02T09:36:28+00:00",
+   "summary": "Every product comes with information that helps customers understand its features, installation procedures, operating requirements, and… Continue reading on Medium »"
+  },
   {
    "id": "https://dev.to/bzucker4/give-your-webhook-docs-a-retry-button-41nm",
    "title": "Give your webhook docs a retry button",
