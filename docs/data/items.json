@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:46:02.838988+00:00",
+ "updated": "2026-12-04T08:01:40.070088+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -100,6 +100,60 @@
  ],
  "items": [
   {
+   "id": "https://dev.to/benjamingrimes/how-to-choose-knowledge-management-software-that-fits-team-work-4cpp",
+   "title": "How to Choose Knowledge Management Software That Fits Team Work",
+   "link": "https://dev.to/benjamingrimes/how-to-choose-knowledge-management-software-that-fits-team-work-4cpp",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-04T08:00:42+00:00",
+   "summary": "When a teammate cannot find a process guide, they may have to interrupt someone or search old documents and conversations. If this happens often, routine questions slow work and decisions become harder to trace. A useful knowledge system needs to help people capture information,…"
+  },
+  {
+   "id": "https://dev.to/lukedwighteditor/how-to-document-an-api-so-developers-actually-read-it-4peb",
+   "title": "How to Document an API So Developers Actually Read It",
+   "link": "https://dev.to/lukedwighteditor/how-to-document-an-api-so-developers-actually-read-it-4peb",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-04T05:48:43+00:00",
+   "summary": "Every developer has opened a set of API docs, scrolled through pages of dense reference material, and closed the tab without finding the answer they needed. Writing API documentation developers actually read is less about covering every endpoint and more about respecting the…"
+  },
+  {
+   "id": "https://dev.to/practicaldevblog/vitepress-tutorial-build-a-docs-site-for-your-shop-4h03",
+   "title": "VitePress Tutorial: Build a Docs Site for Your Shop",
+   "link": "https://dev.to/practicaldevblog/vitepress-tutorial-build-a-docs-site-for-your-shop-4h03",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-04T04:56:50+00:00",
+   "summary": "Quick answer VitePress is a static site generator from the Vue team that turns Markdown files into a fast documentation site, with search, a sidebar, and navigation built in. You write pages in Markdown, VitePress builds plain HTML, and you host the result anywhere that serves…"
+  },
+  {
+   "id": "https://medium.com/p/159eefe1e62f",
+   "title": "The Glossary Is the Spec",
+   "link": "https://medium.com/@sudheer.dhurjati/the-glossary-is-the-spec-159eefe1e62f?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-03T21:47:58+00:00",
+   "summary": "Most disagreements in a design review are definitions in disguise. Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/13b1078100b4",
+   "title": "Where’s My Ticket? Laravel Nightwatch in 2027",
+   "link": "https://medium.com/@roseriyadh/wheres-my-ticket-laravel-nightwatch-in-2027-13b1078100b4?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-03T16:32:15+00:00",
+   "summary": "Imagine paying for a flight. Ten minutes later, the booking page still says Processing. Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/bb9be39cadba",
+   "title": "The second response looked different. Did the retry break something?",
+   "link": "https://medium.com/@jameson_64305/the-second-response-looked-different-did-the-retry-break-something-bb9be39cadba?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-03T16:01:23+00:00",
+   "summary": "A practical way to write down what your API promises when a request arrives twice Continue reading on Medium »"
+  },
+  {
    "id": "https://dev.to/kai_dev/stop-writing-bug-bounty-reports-from-memory-2pjp",
    "title": "Stop Writing Bug Bounty Reports From Memory",
    "link": "https://dev.to/kai_dev/stop-writing-bug-bounty-reports-from-memory-2pjp",
@@ -181,6 +235,15 @@
    "summary": "Most teams agree Architecture Decision Records (ADRs) are useful. Most teams also have zero of them, or five from the week someone got excited, and then nothing. The decisions still got made. They are in the code, in commit messages, in release notes, in someone's head, and each…"
   },
   {
+   "id": "https://chrischinchilla.com/2026/vale-mcp-0-3-1/",
+   "title": "Vale MCP 0.3.1: more text formats and a TypeScript 7 build fix",
+   "link": "https://chrischinchilla.com/2026/vale-mcp-0-3-1/",
+   "source": "Chris Chinchilla",
+   "topic": "Technical writing",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "Vale MCP 0.3.1 accepts more text formats in check_text, updates install links for Vale's new repository location, and builds with TypeScript 7."
+  },
+  {
    "id": "https://medium.com/p/faea55239d60",
    "title": "Keesler Air Force Base",
    "link": "https://medium.com/@ibmiker540/keesler-air-force-base-faea55239d60?source=rss------technical_writing-5",
@@ -233,6 +296,24 @@
    "topic": "Docs-as-code",
    "published": "2026-12-01T02:05:18+00:00",
    "summary": "ウェブで無料で始める 簡単にまとめると: AIエージェントの意思決定は、その対象によって2つの場所に分けて記録します。コードに関する決定(規約、アーキテクチャ、ビルドコマンドなど)はリポジトリ内の AGENTS.md 、 CLAUDE.md 、またはアーキテクチャ決定記録(ADR)に置き、ブランチと一緒に運ばれるようにします。作業に関する決定(スコープ、担当者、何がどう変わったか、その理由)はタスク上に置きます。すべてのエージェントと人が作業を始める前に必ずそこを読むからです。…"
+  },
+  {
+   "id": "https://chrischinchilla.com/2026/obsidian-vale-2-3-0/",
+   "title": "Obsidian Vale 2.3.0: dependency security updates",
+   "link": "https://chrischinchilla.com/2026/obsidian-vale-2-3-0/",
+   "source": "Chris Chinchilla",
+   "topic": "Technical writing",
+   "published": "2026-12-01T00:00:00+00:00",
+   "summary": "Obsidian Vale 2.3.0 is a maintenance release that updates three npm dependencies and adds no new features."
+  },
+  {
+   "id": "https://chrischinchilla.com/2026/vale-vscode-1-6-0/",
+   "title": "Vale VSCode 1.6.0: upstream release monitoring",
+   "link": "https://chrischinchilla.com/2026/vale-vscode-1-6-0/",
+   "source": "Chris Chinchilla",
+   "topic": "Technical writing",
+   "published": "2026-12-01T00:00:00+00:00",
+   "summary": "Vale VSCode 1.6.0 adds monitoring of new Vale and Vale Language Server releases, so the extension is checked against upstream changes sooner."
   },
   {
    "id": "https://medium.com/p/668340d9762d",
@@ -784,15 +865,6 @@
    "summary": "An honest comparison of Algolia DocSearch, Typesense, Pagefind, Orama, local search plugins, and Docsense, a zero-server, build-time… Continue reading on Medium »"
   },
   {
-   "id": "https://chrischinchilla.com/2026/vale-mcp-0-3-0/",
-   "title": "Vale MCP 0.3.0: rule tools, a config resource and prompts",
-   "link": "https://chrischinchilla.com/2026/vale-mcp-0-3-0/",
-   "source": "Chris Chinchilla",
-   "topic": "Technical writing",
-   "published": "2026-11-25T00:00:00+00:00",
-   "summary": "Vale MCP 0.3.0 adds tools to list and explain Vale rules, an MCP resource for your active configuration, three prompts, and a set of fixes to path handling and error output."
-  },
-  {
    "id": "https://www.writethedocs.org/conf/australia/2026/news/welcome-australia-2026/",
    "title": "Welcome to Write the Docs Australia 2026",
    "link": "https://www.writethedocs.org/conf/australia/2026/news/welcome-australia-2026/",
@@ -800,6 +872,15 @@
    "topic": "Community",
    "published": "2026-11-25T00:00:00+00:00",
    "summary": "We are just a week away from our conference! We can’t wait to gather with you in Melbourne and online, for two days of talks, lightning talks, and a brand new experiment we call Fishbowl."
+  },
+  {
+   "id": "https://chrischinchilla.com/2026/vale-mcp-0-3-0/",
+   "title": "Vale MCP 0.3.0: rule tools, a config resource and prompts",
+   "link": "https://chrischinchilla.com/2026/vale-mcp-0-3-0/",
+   "source": "Chris Chinchilla",
+   "topic": "Technical writing",
+   "published": "2026-11-25T00:00:00+00:00",
+   "summary": "Vale MCP 0.3.0 adds tools to list and explain Vale rules, an MCP resource for your active configuration, three prompts, and a set of fixes to path handling and error output."
   },
   {
    "id": "https://dev.to/yamuno/document-management-in-confluence-cloud-a-practical-setup-p1l",
@@ -1799,15 +1880,6 @@
    "source": "Sphinx releases",
    "topic": "Docs tooling",
    "published": "2026-10-21T00:05:26+00:00",
-   "summary": "Changelog: https://www.sphinx-doc.org/en/master/changes.html"
-  },
-  {
-   "id": "tag:github.com,2008:Repository/28710753/v9.1.1",
-   "title": "Sphinx 9.1.1",
-   "link": "https://github.com/sphinx-doc/sphinx/releases/tag/v9.1.1",
-   "source": "Sphinx releases",
-   "topic": "Docs tooling",
-   "published": "2026-10-20T00:40:48+00:00",
    "summary": "Changelog: https://www.sphinx-doc.org/en/master/changes.html"
   }
  ]
