@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:01:40.070088+00:00",
+ "updated": "2026-12-04T20:58:21.936459+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -100,6 +100,42 @@
  ],
  "items": [
   {
+   "id": "https://dev.to/kxnakr/your-last-pr-probably-broke-your-docs-heres-how-to-catch-it-in-ci-1b6h",
+   "title": "Your last PR probably broke your docs. Here's how to catch it in CI",
+   "link": "https://dev.to/kxnakr/your-last-pr-probably-broke-your-docs-heres-how-to-catch-it-in-ci-1b6h",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-04T15:32:28+00:00",
+   "summary": "Here's a change that ships every day somewhere: // before export function createClient ( apiKey : string ) : Client // after export function createClient ( options : { apiKey : string ; region ?: Region } ) : Client The PR is small, the tests pass, two people approve it. It…"
+  },
+  {
+   "id": "https://dev.to/haipeng_notes/the-on-call-handoff-was-a-22-minute-voice-memo-54kn",
+   "title": "The On-Call Handoff Was a 22-Minute Voice Memo",
+   "link": "https://dev.to/haipeng_notes/the-on-call-handoff-was-a-22-minute-voice-memo-54kn",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-04T15:28:20+00:00",
+   "summary": "I came in at 9:20 to a Slack message that said the handoff was in the memo, and not to worry. There was no ticket update and no checklist, only a twenty-two-minute voice memo in the thread from 3:47 a.m. The outage was already over. I was the person who had to turn a tired…"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/what-the-starbucks-app-can-teach",
+   "title": "What The Starbucks App Can Teach Us About Taxonomy And Terminology Management",
+   "link": "https://www.thecontentwrangler.com/p/what-the-starbucks-app-can-teach",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-04T13:30:51+00:00",
+   "summary": "Changing one option on an ordering screen created new ways to get the wrong drink, and every remake costs the company money"
+  },
+  {
+   "id": "https://dev.to/necoz/do-technical-blog-posts-need-references-1n5i",
+   "title": "Do Technical Blog Posts Need References?",
+   "link": "https://dev.to/necoz/do-technical-blog-posts-need-references-1n5i",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-04T11:39:10+00:00",
+   "summary": "Whenever I decide to write a blog post or a technical article, I find myself asking a small question: Before writing about something I've learned, I usually like to explore how others have approached the same topic. Sometimes I discover a useful trick in someone's blog post.…"
+  },
+  {
    "id": "https://dev.to/benjamingrimes/how-to-choose-knowledge-management-software-that-fits-team-work-4cpp",
    "title": "How to Choose Knowledge Management Software That Fits Team Work",
    "link": "https://dev.to/benjamingrimes/how-to-choose-knowledge-management-software-that-fits-team-work-4cpp",
@@ -179,6 +215,15 @@
    "topic": "Docs-as-code",
    "published": "2026-12-03T04:48:11+00:00",
    "summary": "The useful decision in an AI documentation workflow is not how much prose the model can generate, but which claims it is allowed to draft at all. A drafting permit records that decision before generation, so reviewers settle scope once instead of renegotiating authority…"
+  },
+  {
+   "id": "https://www.writethedocs.org/blog/newsletter-december-2026/",
+   "title": "Write the Docs Newsletter – December 2026",
+   "link": "https://www.writethedocs.org/blog/newsletter-december-2026/",
+   "source": "Write the Docs",
+   "topic": "Community",
+   "published": "2026-12-03T00:00:00+00:00",
+   "summary": "Greetings, documentarians. Aaron back with the rest of the newsletter team to bring you insights from the Write the Docs community. I hope you are all wrapping up your projects for the year to great success and finding time to spend with people you care about."
   },
   {
    "id": "https://medium.com/p/3163fc4aec21",
