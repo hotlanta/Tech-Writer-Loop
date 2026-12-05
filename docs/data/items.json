@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:58:21.936459+00:00",
+ "updated": "2026-12-05T08:00:13.663726+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,33 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/swipe-again/the-handover-binder-what-the-night-operator-actually-needs-2fef",
+   "title": "The Handover Binder: What the Night Operator Actually Needs",
+   "link": "https://dev.to/swipe-again/the-handover-binder-what-the-night-operator-actually-needs-2fef",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-05T07:40:52+00:00",
+   "summary": "Every subscription business eventually discovers that recovery work happens at hours when the person who set it up is asleep. Our turning point came on a holiday weekend, when a payment processor incident left a queue of failed renewals sitting untouched for two days — not…"
+  },
+  {
+   "id": "https://dev.to/lucianocosta1/document-first-build-better-4d6g",
+   "title": "Document First, Build Better",
+   "link": "https://dev.to/lucianocosta1/document-first-build-better-4d6g",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-05T04:12:48+00:00",
+   "summary": "We spend a lot of time on code structure. We compare patterns, disagree about frameworks, and refactor for hours. Documentation, though, often gets squeezed in at the end—if it happens at all. That is backwards. The way you organize a document shapes the way you organize your…"
+  },
+  {
+   "id": "https://dev.to/docstar_io/how-to-add-google-analytics-to-your-docs-26jb",
+   "title": "How to Add Google Analytics to Your Docs",
+   "link": "https://dev.to/docstar_io/how-to-add-google-analytics-to-your-docs-26jb",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-05T03:40:04+00:00",
+   "summary": "DocStar lets you add Google Analytics to your docs without touching a line of code: you paste one Google Tag Manager (GTM) ID into a collection, and every public page of your help center, API docs or blog starts sending data to the tags you manage in GTM. With the DocStar MCP…"
+  },
   {
    "id": "https://dev.to/kxnakr/your-last-pr-probably-broke-your-docs-heres-how-to-catch-it-in-ci-1b6h",
    "title": "Your last PR probably broke your docs. Here's how to catch it in CI",
@@ -1917,15 +1944,6 @@
    "topic": "Docs tooling",
    "published": "2026-10-22T20:44:58+00:00",
    "summary": "Changelog d7a379d fix: A percent-encoded link target no longer drops a later alert d59ad84 fix: A .tsx file is parsed with the TSX grammar cafff9f fix: A phrase in a rule matches across a line wrap f41c1ed fix: Compile the spelling exception pattern once per vocabulary 4f013da…"
-  },
-  {
-   "id": "tag:github.com,2008:Repository/28710753/v9.2.0",
-   "title": "Sphinx 9.2.0",
-   "link": "https://github.com/sphinx-doc/sphinx/releases/tag/v9.2.0",
-   "source": "Sphinx releases",
-   "topic": "Docs tooling",
-   "published": "2026-10-21T00:05:26+00:00",
-   "summary": "Changelog: https://www.sphinx-doc.org/en/master/changes.html"
   }
  ]
 }
