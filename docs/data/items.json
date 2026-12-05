@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:00:13.663726+00:00",
+ "updated": "2026-12-05T20:40:15.704079+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,69 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/imapphelp/publishing-the-35-billion-in-the-name-short-what-the-spec-sheet-left-unsaid-16nk",
+   "title": "Publishing the '35 billion in the name' short — what the spec sheet left unsaid",
+   "link": "https://dev.to/imapphelp/publishing-the-35-billion-in-the-name-short-what-the-spec-sheet-left-unsaid-16nk",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-05T20:05:09+00:00",
+   "summary": "I cut this short because every time a model headline leads with a parameter count, the comment section fills with the same misunderstanding: the number on the box is rarely the number doing work. The piece walks through a name mismatch I kept running into — '35 billion in the…"
+  },
+  {
+   "id": "tag:github.com,2008:Repository/81020247/v3.30.0",
+   "title": "v3.30.0",
+   "link": "https://github.com/vale-cli/vale/releases/tag/v3.30.0",
+   "source": "Vale releases",
+   "topic": "Docs tooling",
+   "published": "2026-12-05T15:14:38+00:00",
+   "summary": "Highlights Markup linting . A rule can read a page as it is written. raw & doc(...) selects a page's blocks with their markers and indentation, and a metric formula reads counts such as a block's indentation, the blank lines around it, and a heading's level. Blocks are read in…"
+  },
+  {
+   "id": "https://dev.to/gotoolsonline/five-markdown-mistakes-that-break-your-readme-and-how-to-spot-them-before-you-push-2cc7",
+   "title": "Five Markdown mistakes that break your README (and how to spot them before you push)",
+   "link": "https://dev.to/gotoolsonline/five-markdown-mistakes-that-break-your-readme-and-how-to-spot-them-before-you-push-2cc7",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-05T13:47:31+00:00",
+   "summary": "If you write READMEs or docs in Markdown, most broken formatting comes from a handful of habits. Here are the five I see most, with the fix for each. 1. No blank line before a list Things you need: - Node 20 - npm Some renderers glue this list onto the paragraph above. Put an…"
+  },
+  {
+   "id": "https://medium.com/p/6574b72884db",
+   "title": "Write an Engineering RFC People Can Decide and Adopt",
+   "link": "https://medium.com/engineering-playbook/engineering-rfcs-6574b72884db?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-05T10:34:17+00:00",
+   "summary": "A worked request for comments that makes scope, objections, decision authority, migration, and adoption concrete. Continue reading on ProdRescue Engineering Mastery »"
+  },
+  {
+   "id": "https://dev.to/obaid786/hunting-bugs-in-an-open-source-54cj",
+   "title": "Hunting bugs in an open-source",
+   "link": "https://dev.to/obaid786/hunting-bugs-in-an-open-source-54cj",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-05T10:02:48+00:00",
+   "summary": "I'm working through the Othor AI open-source contributor assignment — the kind of task where you have to actually self-host the product before you're allowed to have an opinion on it. The README looked clean. Then I ran make demo on Windows. No make. Docker daemon not answering.…"
+  },
+  {
+   "id": "https://medium.com/p/70e412f238af",
+   "title": "AI-Powered Search for Developer Documentation",
+   "link": "https://kriti-93.medium.com/ai-powered-search-for-developer-documentation-70e412f238af?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-05T09:24:52+00:00",
+   "summary": "Role: Technical and UX Writer & Content Designer Type: 0 → 1 Proof of Concept Platform: InMobi Documentation Portal Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/8d31676baa2a",
+   "title": "Git Merged the Museum Guide and Lost the Return Desk",
+   "link": "https://medium.com/@ck44onlinenews/git-merged-the-museum-guide-and-lost-the-return-desk-8d31676baa2a?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-05T08:16:44+00:00",
+   "summary": "5 December 2026 Continue reading on Medium »"
+  },
   {
    "id": "https://dev.to/swipe-again/the-handover-binder-what-the-night-operator-actually-needs-2fef",
    "title": "The Handover Binder: What the Night Operator Actually Needs",
