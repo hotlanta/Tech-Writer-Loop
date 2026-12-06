@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:46:31.667697+00:00",
+ "updated": "2026-12-06T20:41:21.348925+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,51 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/arto-b/a-day-in-the-life-of-a-docsascode-workflow-og9",
+   "title": "A Day in the Life of a DocsAsCode Workflow",
+   "link": "https://dev.to/arto-b/a-day-in-the-life-of-a-docsascode-workflow-og9",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-06T19:48:45+00:00",
+   "summary": "When I took data structures in college, my professor explained how linked lists and trees worked and how pointers held them together. Years later, when I was preparing to teach my own data structures course, I thought about what those lectures had left me without. I could…"
+  },
+  {
+   "id": "https://medium.com/p/25b7da70fc2e",
+   "title": "How to Write a Design Doc That Gets Approved: A Complete Example, the Review Process and the…",
+   "link": "https://medium.com/engineering-playbook/how-to-write-a-design-doc-that-gets-approved-a-complete-example-the-review-process-and-the-25b7da70fc2e?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-06T18:49:01+00:00",
+   "summary": "A full working design document for a real style of problem, per tenant rate limiting for a public API, with the template, the options… Continue reading on ProdRescue Engineering Mastery »"
+  },
+  {
+   "id": "https://dev.to/kanta13jp1/turning-every-user-question-into-self-serve-documentation-a-practical-kcs-support-loop-for-solo-24lp",
+   "title": "Turning Every User Question Into Self-Serve Documentation: A Practical KCS Support Loop for Solo Developers",
+   "link": "https://dev.to/kanta13jp1/turning-every-user-question-into-self-serve-documentation-a-practical-kcs-support-loop-for-solo-24lp",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-06T18:02:18+00:00",
+   "summary": "Shipping a web app, WordPress plugin, or desktop companion as a solo developer quickly reveals a hidden bottleneck: answering the exact same setup question twice in different places steals time from building features, yet burying feedback in chat threads means bugs stay…"
+  },
+  {
+   "id": "https://medium.com/p/c222b062d30a",
+   "title": "Writing Design Docs and RFCs: Templates, Trade-off Tables, ADRs and Review Checklists",
+   "link": "https://medium.com/engineering-playbook/writing-design-docs-and-rfcs-templates-trade-off-tables-adrs-and-review-checklists-c222b062d30a?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-06T17:38:03+00:00",
+   "summary": "A practical toolkit for writing technical proposals people can actually review: a ready template, how to frame problems and alternatives… Continue reading on ProdRescue Engineering Mastery »"
+  },
+  {
+   "id": "https://dev.to/opheliacruz/introducing-doccards-semantic-markdown-formatting-bridge-39kc",
+   "title": "Introducing DocCards: Semantic Markdown Formatting Bridge",
+   "link": "https://dev.to/opheliacruz/introducing-doccards-semantic-markdown-formatting-bridge-39kc",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-06T17:12:10+00:00",
+   "summary": "When I browse large technical repositories or long-form guides, I often want to know whether a section was updated recently or whether the author has relevant expertise. I want that context without opening Git history or scrolling to the footer. While drafting the examples for…"
+  },
   {
    "id": "https://dev.to/docstar_io/how-to-track-changes-to-your-documentation-lnf",
    "title": "How to Track Changes to Your Documentation",
