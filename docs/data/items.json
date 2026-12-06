@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:40:15.704079+00:00",
+ "updated": "2026-12-06T07:46:31.667697+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,33 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/docstar_io/how-to-track-changes-to-your-documentation-lnf",
+   "title": "How to Track Changes to Your Documentation",
+   "link": "https://dev.to/docstar_io/how-to-track-changes-to-your-documentation-lnf",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-06T07:40:04+00:00",
+   "summary": "With DocStar, every change to your documentation leaves a trail: who edited a page, what it looked like before, what went live and when. You can read that trail yourself, or connect Claude Code, Cursor or Codex to the DocStar MCP and ask in one sentence: \"What changed in our API…"
+  },
+  {
+   "id": "https://dev.to/gavrenliu/one-certificate-two-boxes-and-only-one-of-them-fits-2eil",
+   "title": "One Certificate, Two Boxes, and Only One of Them Fits",
+   "link": "https://dev.to/gavrenliu/one-certificate-two-boxes-and-only-one-of-them-fits-2eil",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-06T05:55:07+00:00",
+   "summary": "The broker sends back a screenshot with two boxes left empty. One asks for a registration number, the other for the reference of this particular consignment. The same document fills the first box and cannot fill the second, and the file stops at that point. Both boxes sit on the…"
+  },
+  {
+   "id": "https://dev.to/zeligholloway9071/logistics-dns-instructions-generated-customer-record-sets-expose-publication-drift-1kol",
+   "title": "Logistics DNS Instructions — Generated Customer Record Sets Expose Publication Drift",
+   "link": "https://dev.to/zeligholloway9071/logistics-dns-instructions-generated-customer-record-sets-expose-publication-drift-1kol",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-06T04:53:10+00:00",
+   "summary": "Approach Fit for tenant onboarding Trade-off to accept Generate the handoff from required records Default for an automated logistics onboarding flow Renderer and verifier must consume the same requirement Generate from published records Useful for documenting what exists…"
+  },
   {
    "id": "https://dev.to/imapphelp/publishing-the-35-billion-in-the-name-short-what-the-spec-sheet-left-unsaid-16nk",
    "title": "Publishing the '35 billion in the name' short — what the spec sheet left unsaid",
