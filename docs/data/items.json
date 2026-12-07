@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:41:21.348925+00:00",
+ "updated": "2026-12-07T08:31:14.867429+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,33 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/fyp_services/traceability-matrix-for-a-final-year-project-report-format-and-example-4b8k",
+   "title": "Traceability Matrix for a Final Year Project Report: Format and Example",
+   "link": "https://dev.to/fyp_services/traceability-matrix-for-a-final-year-project-report-format-and-example-4b8k",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-07T08:19:56+00:00",
+   "summary": "Examiners ask one question again and again in the viva: \"Show me where this requirement is built, and where you tested it.\" The traceability matrix is the table that answers that question in one page. In the Punjab University format, the matrix sits in Chapter 7, the conclusion…"
+  },
+  {
+   "id": "https://dev.to/francoisel/prd-traceability-inline-references-or-a-separate-matrix-5enp",
+   "title": "PRD Traceability: Inline References or a Separate Matrix?",
+   "link": "https://dev.to/francoisel/prd-traceability-inline-references-or-a-separate-matrix-5enp",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-07T07:31:31+00:00",
+   "summary": "A small team with a dozen interview-derived requirements needs reviewers to find the supporting evidence without creating unnecessary upkeep. The practical choice is usually to put source references beside requirements in the PRD or maintain a separate traceability matrix.…"
+  },
+  {
+   "id": "https://dev.to/svgmaker-io/screenshots-and-whiteboard-photos-as-svg-for-your-docs-4j70",
+   "title": "Screenshots and whiteboard photos as SVG for your docs",
+   "link": "https://dev.to/svgmaker-io/screenshots-and-whiteboard-photos-as-svg-for-your-docs-4j70",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-07T06:46:43+00:00",
+   "summary": "Open any project README and you will find one: an architecture diagram that was drawn on a whiteboard, photographed at an angle, and committed as a 2 MB JPG. Or a screenshot of a flowchart that turns to mush on a retina screen and is unreadable in dark mode. Diagrams are shapes…"
+  },
   {
    "id": "https://dev.to/arto-b/a-day-in-the-life-of-a-docsascode-workflow-og9",
    "title": "A Day in the Life of a DocsAsCode Workflow",
@@ -2070,15 +2097,6 @@
    "topic": "Technical writing",
    "published": "2026-10-23T10:00:00+00:00",
    "summary": "One of my favorite video games of all time is Control . The main location of the game, the brutalist Oldest House, reacts to the player’s actions and rearranges itself dynamically, moving slabs of concrete around like a sentient being. Now, what if user interfaces and docs could…"
-  },
-  {
-   "id": "tag:github.com,2008:Repository/81020247/v3.25.1",
-   "title": "v3.25.1",
-   "link": "https://github.com/vale-cli/vale/releases/tag/v3.25.1",
-   "source": "Vale releases",
-   "topic": "Docs tooling",
-   "published": "2026-10-22T20:44:58+00:00",
-   "summary": "Changelog d7a379d fix: A percent-encoded link target no longer drops a later alert d59ad84 fix: A .tsx file is parsed with the TSX grammar cafff9f fix: A phrase in a rule matches across a line wrap f41c1ed fix: Compile the spelling exception pattern once per vocabulary 4f013da…"
   }
  ]
 }
