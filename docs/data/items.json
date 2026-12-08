@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:31:14.867429+00:00",
+ "updated": "2026-12-08T02:16:17.875438+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -100,6 +100,69 @@
  ],
  "items": [
   {
+   "id": "https://medium.com/p/a8dae250cd96",
+   "title": "Poor Technical Documentation Destroys Developer Experience: How to Evaluate Yours with 12 Practical…",
+   "link": "https://medium.com/@thiagoparracho/poor-technical-documentation-destroys-developer-experience-how-to-evaluate-yours-with-12-practical-a8dae250cd96?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-08T01:14:40+00:00",
+   "summary": "Also available in Portuguese: Leia em Português Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/078bf56d1dfe",
+   "title": "Documentação Técnica Ruim Destrói a Experiência do Desenvolvedor: Como Avaliar a Sua com 12…",
+   "link": "https://medium.com/@thiagoparracho/documenta%C3%A7%C3%A3o-t%C3%A9cnica-ruim-destr%C3%B3i-a-experi%C3%AAncia-do-desenvolvedor-como-avaliar-a-sua-com-12-078bf56d1dfe?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-08T00:19:29+00:00",
+   "summary": "Também disponível em inglês: Read in English Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/michaeltuszynski/154-dead-links-fixed-43-of-my-sampled-wiki-pages-were-still-wrong-4ol7",
+   "title": "154 Dead Links Fixed. 43% of My Sampled Wiki Pages Were Still Wrong.",
+   "link": "https://dev.to/michaeltuszynski/154-dead-links-fixed-43-of-my-sampled-wiki-pages-were-still-wrong-4ol7",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-07T18:58:21+00:00",
+   "summary": "On October 25 an agent session fixed the 154 broken links in my LLM-maintained wiki in 45 minutes. I wrote that up as a budget question. All 154 resolved. The lint section of Karpathy's LLM wiki gist lists, second among its checks, \"stale claims that newer sources have…"
+  },
+  {
+   "id": "https://medium.com/p/8c86bb97192f",
+   "title": "Test your docs search with the questions people actually type",
+   "link": "https://medium.com/@jameson_64305/test-your-docs-search-with-the-questions-people-actually-type-8c86bb97192f?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-07T17:17:39+00:00",
+   "summary": "A one-afternoon method for checking whether search finds the right page, built from a test we ran on our own docs. Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/github_7727/a-local-edit-keeps-the-half-you-didnt-select-testing-selection-closure-4nmh",
+   "title": "A Local Edit Keeps the Half You Didn't Select: Testing Selection Closure",
+   "link": "https://dev.to/github_7727/a-local-edit-keeps-the-half-you-didnt-select-testing-selection-closure-4nmh",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-07T16:41:05+00:00",
+   "summary": "A local edit in Doubao Work is documented as a selected-region edit: for a document, spreadsheet or web page generated inside a task, you can select a specific location and ask for a local edit without regenerating the whole output ( official Doubao Work documentation ). That is…"
+  },
+  {
+   "id": "https://dev.to/akashay/writing-a-readme-with-a-live-preview-that-never-leaves-your-browser-2ag1",
+   "title": "Writing a README with a live preview that never leaves your browser",
+   "link": "https://dev.to/akashay/writing-a-readme-with-a-live-preview-that-never-leaves-your-browser-2ag1",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-07T15:42:15+00:00",
+   "summary": "I check READMEs and docs in a markdown preview more often than I'd like to admit, and most of the time I don't want an account or an install for it. So the editor on thedevtools.org is a plain split view: you type or paste on the left, and the rendered result updates on the…"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/what-is-techarticle-schema",
+   "title": "What Is TechArticle Schema?",
+   "link": "https://www.thecontentwrangler.com/p/what-is-techarticle-schema",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-07T13:31:46+00:00",
+   "summary": "What a Schema.org type can tell AI answer engines about prerequisites and reader proficiency"
+  },
+  {
    "id": "https://dev.to/fyp_services/traceability-matrix-for-a-final-year-project-report-format-and-example-4b8k",
    "title": "Traceability Matrix for a Final Year Project Report: Format and Example",
    "link": "https://dev.to/fyp_services/traceability-matrix-for-a-final-year-project-report-format-and-example-4b8k",
@@ -170,6 +233,24 @@
    "topic": "Docs-as-code",
    "published": "2026-12-06T17:12:10+00:00",
    "summary": "When I browse large technical repositories or long-form guides, I often want to know whether a section was updated recently or whether the author has relevant expertise. I want that context without opening Git history or scrolling to the footer. While drafting the examples for…"
+  },
+  {
+   "id": "https://idratherbewriting.com/blog/everything-going-on-ai-world",
+   "title": "A list of things going on in my AI-related world",
+   "link": "https://idratherbewriting.com/blog/everything-going-on-ai-world",
+   "source": "I'd Rather Be Writing",
+   "topic": "Technical writing",
+   "published": "2026-12-06T08:00:00+00:00",
+   "summary": "This post provides a quick tour of the AI-related documentation projects moving at once in my world right now. Topics include serving Markdown mirrors at .md, adding llms.txt and 50+ quick reference pages, exploring the Developer Knowledge API, tracking agentic traffic, running…"
+  },
+  {
+   "id": "https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents",
+   "title": "A 2027 roadmap for technical writers: designing docs and products for agents",
+   "link": "https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents",
+   "source": "I'd Rather Be Writing",
+   "topic": "Technical writing",
+   "published": "2026-12-06T08:00:00+00:00",
+   "summary": "A three-phase roadmap for technical writers heading into 2027, adapted from a recent presentation. Phase 1 uses agent skills to compress routine doc maintenance, Phase 2 focuses on designing and testing documentation for coding agents alongside human developers and non-technical…"
   },
   {
    "id": "https://dev.to/docstar_io/how-to-track-changes-to-your-documentation-lnf",
@@ -2088,15 +2169,6 @@
    "topic": "Docs tooling",
    "published": "2026-10-24T09:49:34+00:00",
    "summary": "Warning Material for MkDocs reaches end of life on May 5, 2027. Critical fixes and security updates continue until that date. We're continuing our work with Zensical , a maintained successor built by the team behind Material for MkDocs. It carries forward what we've learned from…"
-  },
-  {
-   "id": "https://passo.uno/adaptive-ui-docs-using-llms/",
-   "title": "Living House: Adaptive UI and docs using in-browser inference",
-   "link": "https://passo.uno/adaptive-ui-docs-using-llms/",
-   "source": "Passo.uno (Fabrizio Ferri Benedetti)",
-   "topic": "Technical writing",
-   "published": "2026-10-23T10:00:00+00:00",
-   "summary": "One of my favorite video games of all time is Control . The main location of the game, the brutalist Oldest House, reacts to the player’s actions and rearranges itself dynamically, moving slabs of concrete around like a sentient being. Now, what if user interfaces and docs could…"
   }
  ]
 }
