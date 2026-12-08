@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:16:17.875438+00:00",
+ "updated": "2026-12-08T18:44:16.335648+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,78 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/appcpp_9071/the-unselected-lines-are-the-contract-gating-local-edits-in-an-on-call-runbook-39o1",
+   "title": "The Unselected Lines Are the Contract: Gating Local Edits in an On-Call Runbook",
+   "link": "https://dev.to/appcpp_9071/the-unselected-lines-are-the-contract-gating-local-edits-in-an-on-call-runbook-39o1",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-08T17:46:35+00:00",
+   "summary": "A local edit is a change to one block plus a promise about every other line. The useful artifact when an AI work tool revises your on-call runbook is therefore not the rewritten sentence, but the manifest of lines that must survive untouched. Write that manifest first, keep a…"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/december-2026-webinars-for-tech-writers",
+   "title": "December 2026 Webinars For Tech Writers and Product Information Developers",
+   "link": "https://www.thecontentwrangler.com/p/december-2026-webinars-for-tech-writers",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-08T17:35:32+00:00",
+   "summary": "Can’t make a live event? Register anyway and we’ll send you a link you can use to watch an on-demand recording after the show ends"
+  },
+  {
+   "id": "https://dev.to/webx_2736/deciding-which-fixes-go-through-a-local-edit-in-doubao-work-a-pre-flight-ledger-27em",
+   "title": "Deciding Which Fixes Go Through a Local Edit in Doubao Work: A Pre-Flight Ledger",
+   "link": "https://dev.to/webx_2736/deciding-which-fixes-go-through-a-local-edit-in-doubao-work-a-pre-flight-ledger-27em",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-08T17:33:19+00:00",
+   "summary": "Illustrative scenario: the pricing sheet, the team, the task IDs and every record below are invented for this article. No task was executed and no edit was observed. Doubao Work (豆包工作) is an office work tool; nothing here is a promotion for it. The problem: an edit you can…"
+  },
+  {
+   "id": "https://medium.com/p/fa97516ef9fb",
+   "title": "Writing the Design Doc First Became More Valuable Once Agents Could Code",
+   "link": "https://medium.com/codeelevation/writing-the-design-doc-first-became-more-valuable-once-agents-could-code-fa97516ef9fb?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-08T17:29:47+00:00",
+   "summary": "In METR’s July 2025 trial, sixteen experienced developers were 19% slower on real issues when they were allowed AI tools. Afterwards, they… Continue reading on CodeElevation »"
+  },
+  {
+   "id": "https://dev.to/sherotree/lower-a-png-logos-opacity-in-the-tab-when-the-overlay-is-too-solid-1bem",
+   "title": "Lower a PNG logo's opacity in the tab when the overlay is too solid",
+   "link": "https://dev.to/sherotree/lower-a-png-logos-opacity-in-the-tab-when-the-overlay-is-too-solid-1bem",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-08T15:40:17+00:00",
+   "summary": "The README hero has a logo in the corner, or a docs screenshot has a mark on top of the UI. The PNG is fully opaque, so it covers the content it was meant to sit on. Someone opens a desktop editor \"later,\" or they fade it with CSS only and leave the source at 100% opacity. The…"
+  },
+  {
+   "id": "https://www.isophist.com/p/what-a-seventh-century-forgery-taught",
+   "title": "What a Seventh-Century Forgery Taught Me About AI Disclosure",
+   "link": "https://www.isophist.com/p/what-a-seventh-century-forgery-taught",
+   "source": "Cyborgs Writing (Lance Cummings)",
+   "topic": "AI and content",
+   "published": "2026-12-08T14:11:10+00:00",
+   "summary": "Asking old questions about a new technology"
+  },
+  {
+   "id": "https://medium.com/p/95acec26f22f",
+   "title": "How to Build a Help Center People Actually Use (With AI Doing the Drafting)",
+   "link": "https://medium.com/@webmilo_ai_website_builder/how-to-build-a-help-center-people-actually-use-with-ai-doing-the-drafting-95acec26f22f?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-08T11:42:35+00:00",
+   "summary": "Start from real support questions, test every step, and always leave a way to reach a person. Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/8f59a906162e",
+   "title": "Your docs have a second reader",
+   "link": "https://jenkelleman.medium.com/your-docs-have-a-second-reader-8f59a906162e?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-08T03:36:08+00:00",
+   "summary": "AI agents now read our error messages, API fields and docs before they answer people. What that reader needs, told through one error… Continue reading on Medium »"
+  },
   {
    "id": "https://medium.com/p/a8dae250cd96",
    "title": "Poor Technical Documentation Destroys Developer Experience: How to Evaluate Yours with 12 Practical…",
@@ -2160,15 +2232,6 @@
    "topic": "Technical writing",
    "published": "2026-10-29T13:00:00+00:00",
    "summary": "A friend asked me the other day to help them overhaul their portfolio. I’m wary of traditional career advice like “Yeah, of course you need samples”, because it feels cliché and useless. So I sat down and thought about what I would put in a portfolio today. I already know that I…"
-  },
-  {
-   "id": "tag:github.com,2008:Repository/50617428/9.8.0",
-   "title": "mkdocs-material-9.8.0",
-   "link": "https://github.com/squidfunk/mkdocs-material/releases/tag/9.8.0",
-   "source": "MkDocs Material releases",
-   "topic": "Docs tooling",
-   "published": "2026-10-24T09:49:34+00:00",
-   "summary": "Warning Material for MkDocs reaches end of life on May 5, 2027. Critical fixes and security updates continue until that date. We're continuing our work with Zensical , a maintained successor built by the team behind Material for MkDocs. It carries forward what we've learned from…"
   }
  ]
 }
