@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:44:16.335648+00:00",
+ "updated": "2026-12-09T11:39:47.740087+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,60 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/sherotree/round-the-corners-of-a-screenshot-in-the-tab-before-you-drop-it-into-the-docs-4603",
+   "title": "Round the corners of a screenshot in the tab before you drop it into the docs",
+   "link": "https://dev.to/sherotree/round-the-corners-of-a-screenshot-in-the-tab-before-you-drop-it-into-the-docs-4603",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-09T11:28:13+00:00",
+   "summary": "The docs page needs a product screenshot in a card or under a heading. The capture is a sharp rectangle, and it sits awkwardly on a rounded card or against a rounded preview frame. Someone adds border-radius in CSS and calls it done, or they promise to \"round it in Figma later.\"…"
+  },
+  {
+   "id": "https://dev.to/annatadrzak/how-to-evaluate-company-wiki-software-for-your-team-1f3n",
+   "title": "How to Evaluate Company Wiki Software for Your Team",
+   "link": "https://dev.to/annatadrzak/how-to-evaluate-company-wiki-software-for-your-team-1f3n",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-09T08:00:53+00:00",
+   "summary": "When people cannot find the current onboarding steps, policy, or project decision, they repeat questions and make inconsistent calls. A company wiki can help, but a polished editor or low subscription price will not keep content accurate on its own. Evaluate wiki software as a…"
+  },
+  {
+   "id": "https://medium.com/p/2225b5db0ab7",
+   "title": "Create Skills for AI Technical Writing",
+   "link": "https://medium.com/level-up-web/create-skills-for-ai-technical-writing-clickhelp-2225b5db0ab7?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-09T07:47:41+00:00",
+   "summary": "by ClickHelp — professional help authoring tool Continue reading on Level Up! »"
+  },
+  {
+   "id": "https://dev.to/docstar_io/your-docs-now-live-at-your-slug-yournamedocstario-aj8",
+   "title": "Your Docs Now Live at Your Slug: yourname.docstar.io",
+   "link": "https://dev.to/docstar_io/your-docs-now-live-at-your-slug-yournamedocstario-aj8",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-09T07:40:04+00:00",
+   "summary": "Your docs deserve an address you can say out loud. Until now, a collection without a custom domain opened at a long link like app.docstar.io/p/getting-started?collectionId=CEw4rXiDyWwx . That works, but nobody remembers it, and it tells readers nothing about your product. From…"
+  },
+  {
+   "id": "https://medium.com/p/505cc8c57706",
+   "title": "Mintlify Alternative: Documentation.AI Review After 2 Years on Mintlify",
+   "link": "https://medium.com/@hsatyaseel/mintlify-alternative-documentation-ai-505cc8c57706?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-09T01:29:13+00:00",
+   "summary": "Mintlify alternative compared: Documentation.AI's visual editor, AI agent, MCP servers, pricing, and a real Docusaurus migration test. Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/cb508a40c2f5",
+   "title": "How to Write Documentation Developers Actually Read",
+   "link": "https://oksana-pochapska.medium.com/how-to-write-documentation-developers-actually-read-cb508a40c2f5?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-08T23:26:13+00:00",
+   "summary": "Practical principles, tools, and best practices for creating clear, useful, and developer-friendly technical documentation. Continue reading on Medium »"
+  },
   {
    "id": "https://dev.to/appcpp_9071/the-unselected-lines-are-the-contract-gating-local-edits-in-an-on-call-runbook-39o1",
    "title": "The Unselected Lines Are the Contract: Gating Local Edits in an On-Call Runbook",
