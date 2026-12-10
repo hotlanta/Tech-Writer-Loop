@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:39:47.740087+00:00",
+ "updated": "2026-12-10T03:18:14.011287+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -100,6 +100,60 @@
  ],
  "items": [
   {
+   "id": "https://dev.to/syahravi/explaining-to-200-people-is-documentation-work-ikh",
+   "title": "Explaining to 200 people is documentation work",
+   "link": "https://dev.to/syahravi/explaining-to-200-people-is-documentation-work-ikh",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-10T01:00:12+00:00",
+   "summary": "I teach in two very different rooms. One is a junior high IoT class with seven students using an Arduino Uno and PictoBlox. The other is the fun-games sessions I run as a trainer at Golden Age Training and Consulting, since August 2026, for groups of 200+ people. I also host…"
+  },
+  {
+   "id": "https://dev.to/formedlabs/net-content-and-endotoxin-the-two-coa-lines-most-buyers-skip-34ik",
+   "title": "Net Content and Endotoxin: The Two COA Lines Most Buyers Skip",
+   "link": "https://dev.to/formedlabs/net-content-and-endotoxin-the-two-coa-lines-most-buyers-skip-34ik",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-09T21:45:01+00:00",
+   "summary": "Most people read a certificate of analysis for one number: purity. Two other lines tend to get skipped, and they answer questions purity cannot. This is general lab-quality information for research use only. It is not usage, protocol, or health advice. Net content: what is…"
+  },
+  {
+   "id": "https://dev.to/hackrs_3352/point-at-the-facts-not-the-folder-4cll",
+   "title": "Point at the Facts, Not the Folder",
+   "link": "https://dev.to/hackrs_3352/point-at-the-facts-not-the-folder-4cll",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-09T21:11:53+00:00",
+   "summary": "WorkBuddy Enterprise gives you two separate controls for getting files in front of a task: a workspace selector and the @ reference. The official note describes both in three sentences, and the distinction is easy to read past because the selector and @ appear in the same…"
+  },
+  {
+   "id": "https://medium.com/p/832108ad5620",
+   "title": "Meditor 2.4.0: Send Your Co-Authors a “What Changed” PDF Without Installing latexdiff",
+   "link": "https://medium.com/beyond-productivity/meditor-2-4-0-send-your-co-authors-a-what-changed-pdf-without-installing-latexdiff-832108ad5620?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-09T21:05:50+00:00",
+   "summary": "Continue reading on Beyond Productivity »"
+  },
+  {
+   "id": "https://medium.com/p/0bc2af4b9fb9",
+   "title": "What Your SaaS Buyers Need to Know (And What Your Marketing Keeps Missing)",
+   "link": "https://medium.com/@merlinsherinj/what-your-saas-buyers-need-to-know-and-what-your-marketing-keeps-missing-0bc2af4b9fb9?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-09T20:21:50+00:00",
+   "summary": "The people who know your product best aren’t always the people who can explain its value most clearly. Continue reading on Medium »"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/can-we-identify-inference-gaps-in",
+   "title": "Can We Identify ‘Inference Gaps’ In Technical Documentation?",
+   "link": "https://www.thecontentwrangler.com/p/can-we-identify-inference-gaps-in",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-09T13:31:13+00:00",
+   "summary": "A verification method from retrieval-augmented generation research could help tech writers find unstated product relationships"
+  },
+  {
    "id": "https://dev.to/sherotree/round-the-corners-of-a-screenshot-in-the-tab-before-you-drop-it-into-the-docs-4603",
    "title": "Round the corners of a screenshot in the tab before you drop it into the docs",
    "link": "https://dev.to/sherotree/round-the-corners-of-a-screenshot-in-the-tab-before-you-drop-it-into-the-docs-4603",
@@ -143,6 +197,15 @@
    "topic": "Technical writing",
    "published": "2026-12-09T01:29:13+00:00",
    "summary": "Mintlify alternative compared: Documentation.AI's visual editor, AI agent, MCP servers, pricing, and a real Docusaurus migration test. Continue reading on Medium »"
+  },
+  {
+   "id": "https://www.writethedocs.org/conf/portland/2027/news/announcing-tickets/",
+   "title": "Tickets on Sale for Write the Docs Portland 2027",
+   "link": "https://www.writethedocs.org/conf/portland/2027/news/announcing-tickets/",
+   "source": "Write the Docs",
+   "topic": "Community",
+   "published": "2026-12-09T00:00:00+00:00",
+   "summary": "Happy December, documentarians!"
   },
   {
    "id": "https://medium.com/p/cb508a40c2f5",
