@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:18:14.011287+00:00",
+ "updated": "2026-12-10T23:02:23.170653+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,78 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/hannah_price/finding-broken-relative-links-in-a-folder-of-markdown-files-with-node-2ofj",
+   "title": "Finding broken relative links in a folder of Markdown files with Node",
+   "link": "https://dev.to/hannah_price/finding-broken-relative-links-in-a-folder-of-markdown-files-with-node-2ofj",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-10T22:19:19+00:00",
+   "summary": "A docs folder breaks quietly. Someone renames install.md to installation.md , three other pages still point at the old name, and nobody notices until a reader clicks. I keep my drafts as plain Markdown in a repository, so before a batch of pages goes live I run a small Node…"
+  },
+  {
+   "id": "https://medium.com/p/f7d754f12b09",
+   "title": "Books by Alicia C. Lacy — The Complete Catalog",
+   "link": "https://aliciaclacy.medium.com/books-by-alicia-c-lacy-the-complete-catalog-f7d754f12b09?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-10T22:04:10+00:00",
+   "summary": "Author: Alicia C Lacy Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/max-rooz/why-construction-teams-should-treat-photo-management-as-the-project-record-not-just-storage-192e",
+   "title": "Why Construction Teams Should Treat Photo Management as the Project Record, Not Just Storage",
+   "link": "https://dev.to/max-rooz/why-construction-teams-should-treat-photo-management-as-the-project-record-not-just-storage-192e",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-10T21:05:02+00:00",
+   "summary": "Why Construction Teams Should Treat Photo Management as the Project Record, Not Just Storage Construction photos are often treated like attachments: useful, but secondary. The source article makes a stronger case. Its central engineering idea is that photo management software…"
+  },
+  {
+   "id": "https://dev.to/angelrdavila/my-first-go-contribution-2416",
+   "title": "My First Go Contribution",
+   "link": "https://dev.to/angelrdavila/my-first-go-contribution-2416",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-10T20:00:11+00:00",
+   "summary": "Go is my favorite language. I have been writing it for years, but until now I had not really thought about contributing to the Go language itself. That felt like a different league. I was going through some of the outstanding issues on the Go repo and found issue #79063 . It…"
+  },
+  {
+   "id": "https://medium.com/p/a27b278756df",
+   "title": "I built a system to help me finish documents. It took me forever to finish the system.",
+   "link": "https://medium.com/@shabnommithun/i-built-a-system-to-help-me-finish-documents-it-took-me-forever-to-finish-the-system-a27b278756df?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-10T15:43:27+00:00",
+   "summary": "What almost four years of technical writing, one very messy file and a lot of procrastination taught me about writing with AI. Continue reading on Medium »"
+  },
+  {
+   "id": "https://chrischinchilla.com/newsletter/101226/",
+   "title": "Docs Bot's back - Sponsored by Documentation.AI",
+   "link": "https://chrischinchilla.com/newsletter/101226/",
+   "source": "Chris Chinchilla",
+   "topic": "Technical writing",
+   "published": "2026-12-10T15:00:00+00:00",
+   "summary": "A special newsletter looking at the impact of AI on documentation, and how your docs can work best with this new paradigm.."
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/structured-content-explained-with",
+   "title": "Structured Content Explained (With A Little Help From AI)",
+   "link": "https://www.thecontentwrangler.com/p/structured-content-explained-with",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-10T14:31:21+00:00",
+   "summary": "Watch this video to discover how structured content and metadata can make your information more accurate, accessible, reusable, and AI-ready across every platform"
+  },
+  {
+   "id": "https://medium.com/p/012321e9d3db",
+   "title": "Don’t Start with the Feature. Start with the Problem.",
+   "link": "https://medium.com/womenintechnology/dont-start-with-the-feature-start-with-the-problem-012321e9d3db?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-10T13:41:01+00:00",
+   "summary": "How understanding customer behavior leads to better product decisions. Continue reading on Women in Technology »"
+  },
   {
    "id": "https://dev.to/syahravi/explaining-to-200-people-is-documentation-work-ikh",
    "title": "Explaining to 200 people is documentation work",
