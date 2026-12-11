@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:02:23.170653+00:00",
+ "updated": "2026-12-11T15:21:27.078137+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -100,6 +100,87 @@
  ],
  "items": [
   {
+   "id": "tag:github.com,2008:Repository/81020247/v3.31.0",
+   "title": "v3.31.0: feat: Give script rules a setup and a pattern finder",
+   "link": "https://github.com/vale-cli/vale/releases/tag/v3.31.0",
+   "source": "Vale releases",
+   "topic": "Docs tooling",
+   "published": "2026-12-11T14:48:31+00:00",
+   "summary": "A script's setup key runs once and keeps its names across blocks. vale.keep and vale.kept share a value among the rules reading one text, and vale.needs skips a rule on a block with none of its keys. vale.pattern and vale.finder match a pattern over a list of tokens."
+  },
+  {
+   "id": "https://dev.to/sherotree/sharpen-a-soft-screenshot-in-the-tab-before-you-drop-it-into-the-docs-15b5",
+   "title": "Sharpen a soft screenshot in the tab before you drop it into the docs",
+   "link": "https://dev.to/sherotree/sharpen-a-soft-screenshot-in-the-tab-before-you-drop-it-into-the-docs-15b5",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-11T14:32:50+00:00",
+   "summary": "The docs page or the README uses a product screenshot. The text in the capture is a little soft: it was resized down, exported through a compressor, or scaled by the browser. Someone leaves it, or they upscale it and hope the edges come back. The soft file stays in the repo, and…"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/it-was-never-about-philosophyit-was",
+   "title": "It Was Never About Philosophy—It Was Always About Production",
+   "link": "https://www.thecontentwrangler.com/p/it-was-never-about-philosophyit-was",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-11T14:31:31+00:00",
+   "summary": "Technical writing and instructional design were closer than the org chart suggested"
+  },
+  {
+   "id": "https://chrischinchilla.com/2026/parachute-backup-icloud/",
+   "title": "Parachute Backup for iCloud photos and files on macOS and iOS",
+   "link": "https://chrischinchilla.com/2026/parachute-backup-icloud/",
+   "source": "Chris Chinchilla",
+   "topic": "Technical writing",
+   "published": "2026-12-11T14:00:00+00:00",
+   "summary": "I like iCloud, but it can be slow, it can leave you unsure whether things synced, and it offers little manual control. Parachute Backup copies your iCloud photos and files to other destinations, so I tried it on macOS and iOS."
+  },
+  {
+   "id": "https://dev.to/sherotree/censor-a-screenshot-in-the-tab-before-you-attach-it-to-a-public-issue-57a9",
+   "title": "Censor a screenshot in the tab before you attach it to a public issue",
+   "link": "https://dev.to/sherotree/censor-a-screenshot-in-the-tab-before-you-attach-it-to-a-public-issue-57a9",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-11T12:56:25+00:00",
+   "summary": "The issue needs a screenshot of the broken UI. The capture also shows an email address, an API token fragment, a customer name, or an internal URL. Someone plans to blur it \"before posting,\" and the square original gets attached anyway. A CSS blur on the page does not change the…"
+  },
+  {
+   "id": "https://dev.to/rocky_digitalcave/write-a-readme-for-every-client-website-the-one-page-that-saves-you-hours-next-year-48oo",
+   "title": "Write a README for every client website: the one page that saves you hours next year",
+   "link": "https://dev.to/rocky_digitalcave/write-a-readme-for-every-client-website-the-one-page-that-saves-you-hours-next-year-48oo",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-11T11:00:00+00:00",
+   "summary": "Developers write READMEs for code. Freelancers building websites for small businesses rarely write one for the site, and then spend an hour next spring working out where it is hosted, which plugin runs the booking form and why a redirect exists. A one page README for each client…"
+  },
+  {
+   "id": "https://medium.com/p/7711a451a638",
+   "title": "When should a diagram move?",
+   "link": "https://medium.com/@appurv.saini/when-should-a-diagram-move-7711a451a638?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-11T06:55:42+00:00",
+   "summary": "Animated diagrams are easier to make than ever, and it shows. Arrows pulse, boxes slide in, lines draw themselves. Some of it helps people… Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/77e3c6973677",
+   "title": "How to check an AI-generated diagram before you trust it",
+   "link": "https://medium.com/@appurv.saini/how-to-check-an-ai-generated-diagram-before-you-trust-it-77e3c6973677?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-11T06:32:17+00:00",
+   "summary": "AI can now produce a diagram for almost anything you ask: a circuit, a molecule, a system architecture, a free-body sketch. The problem is… Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/cc53f3c4d138",
+   "title": "「過去のドキュメント古いよね」を減らす、目的から書く手順書の作りかた",
+   "link": "https://medium.com/wingarc/%E9%81%8E%E5%8E%BB%E3%81%AE%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E5%8F%A4%E3%81%84%E3%82%88%E3%81%AD-%E3%82%92%E6%B8%9B%E3%82%89%E3%81%99-%E7%9B%AE%E7%9A%84%E3%81%8B%E3%82%89%E6%9B%B8%E3%81%8F%E6%89%8B%E9%A0%86%E6%9B%B8%E3%81%AE%E4%BD%9C%E3%82%8A%E3%81%8B%E3%81%9F-cc53f3c4d138?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-11T00:01:02+00:00",
+   "summary": "これはウイングアーク１ｓｔ Agile and DevOps Transformation Stories のAdvent Calendar 2026、2026年12月11日の投稿です。 Continue reading on WingArc1st Inc. »"
+  },
+  {
    "id": "https://dev.to/hannah_price/finding-broken-relative-links-in-a-folder-of-markdown-files-with-node-2ofj",
    "title": "Finding broken relative links in a folder of Markdown files with Node",
    "link": "https://dev.to/hannah_price/finding-broken-relative-links-in-a-folder-of-markdown-files-with-node-2ofj",
@@ -179,6 +260,15 @@
    "topic": "Docs-as-code",
    "published": "2026-12-10T01:00:12+00:00",
    "summary": "I teach in two very different rooms. One is a junior high IoT class with seven students using an Arduino Uno and PictoBlox. The other is the fun-games sessions I run as a trainer at Golden Age Training and Consulting, since August 2026, for groups of 200+ people. I also host…"
+  },
+  {
+   "id": "https://www.writethedocs.org/conf/australia/2026/news/thanks-recap/",
+   "title": "Conference recap: Talk videos, photos, and more",
+   "link": "https://www.writethedocs.org/conf/australia/2026/news/thanks-recap/",
+   "source": "Write the Docs",
+   "topic": "Community",
+   "published": "2026-12-10T00:00:00+00:00",
+   "summary": "G’day everyone,"
   },
   {
    "id": "https://dev.to/formedlabs/net-content-and-endotoxin-the-two-coa-lines-most-buyers-skip-34ik",
