@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:38:59.150839+00:00",
+ "updated": "2026-12-13T21:54:03.225584+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -100,6 +100,69 @@
  ],
  "items": [
   {
+   "id": "https://dev.to/max-rooz/why-contractor-photo-app-pricing-should-be-judged-by-workflow-not-feature-count-46d1",
+   "title": "Why contractor photo app pricing should be judged by workflow, not feature count",
+   "link": "https://dev.to/max-rooz/why-contractor-photo-app-pricing-should-be-judged-by-workflow-not-feature-count-46d1",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-13T21:10:02+00:00",
+   "summary": "Why contractor photo app pricing should be judged by workflow, not feature count When teams evaluate contractor photo apps, price often becomes a shortcut for value: cheaper must be better, and expensive must be too much. The source article argues for a more useful way to think…"
+  },
+  {
+   "id": "https://dev.to/abmlib/from-automation-to-documentation-capturing-knowledge-in-workflows-2kj4",
+   "title": "From automation to documentation: capturing knowledge in workflows",
+   "link": "https://dev.to/abmlib/from-automation-to-documentation-capturing-knowledge-in-workflows-2kj4",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-13T18:59:59+00:00",
+   "summary": "When developers build an automation, they make a series of decisions about how information should be processed, which conditions need to be checked and how different systems should communicate. These decisions often contain valuable knowledge about how a business operates.…"
+  },
+  {
+   "id": "https://dev.to/headlark/we-checked-93-starlight-vitepress-and-nextjs-docs-sites-for-seo-basics-4jgb",
+   "title": "We checked 93 Starlight, VitePress and Next.js docs sites for SEO basics",
+   "link": "https://dev.to/headlark/we-checked-93-starlight-vitepress-and-nextjs-docs-sites-for-seo-basics-4jgb",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-13T18:47:56+00:00",
+   "summary": "We ran the same ten checks on the showcase sites of five docs generators: 1,055 pages on 93 sites, the listed page plus about 11 pages spread across each sitemap. They fall into three groups: Starlight (Astro), Fumadocs and Nextra (Next.js), and VitePress and VuePress (Vue). The…"
+  },
+  {
+   "id": "https://medium.com/p/cb663b68861e",
+   "title": "How to Automate your Knowledge Base Pipeline",
+   "link": "https://medium.com/@gideonbehrensmeyer/how-to-automate-your-knowledge-base-pipeline-cb663b68861e?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-13T17:33:05+00:00",
+   "summary": "Writing is the smallest part of a technical writer’s job, and to be honest, that part is dead. Here’s how to hand the rest to AI agents… Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/0546c2f7864f",
+   "title": "I Got the Lowest Marks in My Class. It Was the Best Thing That Happened to Me.",
+   "link": "https://medium.com/@bibimariummuhammadafzal123/i-got-the-lowest-marks-in-my-class-it-was-the-best-thing-that-happened-to-me-0546c2f7864f?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-13T11:12:22+00:00",
+   "summary": "How one bad assignment pushed a software engineering student to start writing and earning before graduation. Continue reading on Medium »"
+  },
+  {
+   "id": "https://idratherbewriting.com/blog/breaking-down-ai-agent-traffic",
+   "title": "Breaking down AI agent traffic",
+   "link": "https://idratherbewriting.com/blog/breaking-down-ai-agent-traffic",
+   "source": "I'd Rather Be Writing",
+   "topic": "Technical writing",
+   "published": "2026-12-13T08:00:00+00:00",
+   "summary": "Mintlify, DeveloperHub, and Fern recently published reports showing that roughly half of developer doc traffic is now non-human. This post breaks down what's inside that traffic (coding agents, AI assistants, crawlers, and spoofed scanners), how Claude Code's WebFetch actually…"
+  },
+  {
+   "id": "https://medium.com/p/d2f3bb761019",
+   "title": "How Does IRCTC Tatkal Handle Millions of Requests at Once?",
+   "link": "https://medium.com/@surbhibhattar789/how-does-irctc-tatkal-handle-millions-of-requests-at-once-d2f3bb761019?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-13T05:35:55+00:00",
+   "summary": "It is 9:59 AM. You are logged in, your passenger list is saved and your UPI app is open. At 10:00, lakhs of people press the same button… Continue reading on Medium »"
+  },
+  {
    "id": "https://dev.to/byteio_501/count-the-token-not-the-sentence-a-doubao-work-local-edit-check-4668",
    "title": "Count the Token, Not the Sentence: A Doubao Work Local-Edit Check",
    "link": "https://dev.to/byteio_501/count-the-token-not-the-sentence-a-doubao-work-local-edit-check-4668",
@@ -160,7 +223,7 @@
    "source": "I'd Rather Be Writing",
    "topic": "Technical writing",
    "published": "2026-12-12T08:00:00+00:00",
-   "summary": "Recording of my Write the Docs Australia 2026 presentation, Building SKILLs to help automate internal authoring workflows. The talk covers skill design best practices, including skill and subskill structure, self-improving workflows, and workflows involving multiple subagents."
+   "summary": "This post provides the recording, slides, presentation description, and transcript from my Write the Docs Australia 2026 talk: Building SKILLs to help automate internal authoring workflows. The talk covers skill design best practices, including skill and subskill structure,…"
   },
   {
    "id": "https://dev.to/github_7727/the-rule-is-not-the-example-a-pre-task-context-gate-for-workbuddy-doc-drafts-618",
@@ -2601,15 +2664,6 @@
    "topic": "AI and content",
    "published": "2026-10-31T13:10:01+00:00",
    "summary": "Reflections on LavaCon 2026"
-  },
-  {
-   "id": "https://passo.uno/tech-writing-portfolio-howto/",
-   "title": "Rethinking the tech writing portfolio in the AI age",
-   "link": "https://passo.uno/tech-writing-portfolio-howto/",
-   "source": "Passo.uno (Fabrizio Ferri Benedetti)",
-   "topic": "Technical writing",
-   "published": "2026-10-29T13:00:00+00:00",
-   "summary": "A friend asked me the other day to help them overhaul their portfolio. I’m wary of traditional career advice like “Yeah, of course you need samples”, because it feels cliché and useless. So I sat down and thought about what I would put in a portfolio today. I already know that I…"
   }
  ]
 }
