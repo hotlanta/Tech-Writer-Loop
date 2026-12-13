@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:44:05.587953+00:00",
+ "updated": "2026-12-13T04:38:59.150839+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -100,6 +100,42 @@
  ],
  "items": [
   {
+   "id": "https://dev.to/byteio_501/count-the-token-not-the-sentence-a-doubao-work-local-edit-check-4668",
+   "title": "Count the Token, Not the Sentence: A Doubao Work Local-Edit Check",
+   "link": "https://dev.to/byteio_501/count-the-token-not-the-sentence-a-doubao-work-local-edit-check-4668",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-13T04:21:40+00:00",
+   "summary": "Disclosure: AI-assisted draft. The document, token counts, and decision rule below are invented for a worked example. No tool was run, and no count here is a measured observation. The documented fact and the gap it leaves Doubao Work's documentation says that for a document,…"
+  },
+  {
+   "id": "https://dev.to/docstar_io/how-to-add-a-blog-to-your-docs-site-38gk",
+   "title": "How to Add a Blog to Your Docs Site",
+   "link": "https://dev.to/docstar_io/how-to-add-a-blog-to-your-docs-site-38gk",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-13T03:40:04+00:00",
+   "summary": "The quickest way to add a blog to your docs site is to give it its own Blogs collection in DocStar, right next to your API docs and help center, and let your AI agent write the first posts for you. With DocStar, each page in a Blogs collection becomes a post, and the published…"
+  },
+  {
+   "id": "https://dev.to/hexdex400/why-pasted-documents-lose-their-structure-in-google-docs-2m6c",
+   "title": "Why Pasted Documents Lose Their Structure in Google Docs",
+   "link": "https://dev.to/hexdex400/why-pasted-documents-lose-their-structure-in-google-docs-2m6c",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-13T02:21:13+00:00",
+   "summary": "I once moved a 14-page report from Word into Google Docs five minutes before sharing it. The text arrived. Almost everything else quietly fell apart. Two headings became normal paragraphs. A numbered list restarted in the middle. A table pushed past the margin, and a footnote…"
+  },
+  {
+   "id": "https://medium.com/p/b54d981952a1",
+   "title": "AI for Product Documentation: How We Maintain BIM VR Docs",
+   "link": "https://medium.com/@vdksaikiran08/ai-for-product-documentation-how-we-maintain-bim-vr-docs-b54d981952a1?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-12T12:15:56+00:00",
+   "summary": "A simple guide for Information Technology students Continue reading on Medium »"
+  },
+  {
    "id": "https://dev.to/andreasehstand/what-should-an-ai-summary-preserve-about-a-project-decision-2lip",
    "title": "What should an AI summary preserve about a project decision?",
    "link": "https://dev.to/andreasehstand/what-should-an-ai-summary-preserve-about-a-project-decision-2lip",
@@ -116,6 +152,15 @@
    "topic": "Docs-as-code",
    "published": "2026-12-12T08:38:07+00:00",
    "summary": "An LED wall is decommissioned for a reason that is almost never technical: a tour ends, a venue is refurbished, a rental house refreshes its fleet. The cabinets go into flight cases, the cases go onto a truck, and somewhere in that process a decision gets made — usually by…"
+  },
+  {
+   "id": "https://idratherbewriting.com/blog/wtd-australia-2026-building-skills",
+   "title": "Building SKILLs to help automate internal authoring workflows — Write the Docs Australia 2026 recording",
+   "link": "https://idratherbewriting.com/blog/wtd-australia-2026-building-skills",
+   "source": "I'd Rather Be Writing",
+   "topic": "Technical writing",
+   "published": "2026-12-12T08:00:00+00:00",
+   "summary": "Recording of my Write the Docs Australia 2026 presentation, Building SKILLs to help automate internal authoring workflows. The talk covers skill design best practices, including skill and subskill structure, self-improving workflows, and workflows involving multiple subagents."
   },
   {
    "id": "https://dev.to/github_7727/the-rule-is-not-the-example-a-pre-task-context-gate-for-workbuddy-doc-drafts-618",
