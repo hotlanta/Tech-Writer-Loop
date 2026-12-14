@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:54:03.225584+00:00",
+ "updated": "2026-12-14T14:27:10.413715+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,60 @@
   }
  ],
  "items": [
+  {
+   "id": "https://www.thecontentwrangler.com/p/different-ai-types-for-different",
+   "title": "￼￼Different AI Types For Different Jobs: A Lesson From The Star Wars Triology",
+   "link": "https://www.thecontentwrangler.com/p/different-ai-types-for-different",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-14T13:31:04+00:00",
+   "summary": "Content Science's infographic shows where AI agents fit among other kinds of AI, adapted for tech writers"
+  },
+  {
+   "id": "https://dev.to/codered-engine/does-llmstxt-matter-what-four-production-sites-actually-ship-52km",
+   "title": "Does llms.txt matter? What four production sites actually ship",
+   "link": "https://dev.to/codered-engine/does-llmstxt-matter-what-four-production-sites-actually-ship-52km",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-14T12:31:59+00:00",
+   "summary": "llms.txt is a Markdown file at the root of a site that tells a language model what the site is and which pages matter. It is a proposal, not a standard, and no vendor guarantees that any model reads it. So the honest answer to \"does it matter?\" is: we can measure the file, we…"
+  },
+  {
+   "id": "https://medium.com/p/28c136874186",
+   "title": "Why Websites Slow Down Under Heavy Traffic: A Technical Guide to Server Performance Optimization",
+   "link": "https://medium.com/@sixthstardm26/why-websites-slow-down-under-heavy-traffic-a-technical-guide-to-server-performance-optimization-28c136874186?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-14T11:51:57+00:00",
+   "summary": "A website can perform efficiently with a few hundred visitors but struggle when thousands of users access it simultaneously. Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/e7e6aa0069db",
+   "title": "Technical Writing in 2027: 10 Steps to Building an Agentic AI Environment",
+   "link": "https://medium.com/softserve-technical-communication/technical-writing-in-2027-10-steps-to-building-an-agentic-ai-environment-e7e6aa0069db?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-14T11:42:44+00:00",
+   "summary": "Make AI work for you: learn how to connect AI to your project context, automate documentation tasks, and improve team workflows Continue reading on SoftServe Docs & Beyond »"
+  },
+  {
+   "id": "https://dev.to/laszlolokodi/getting-enterprise-rag-right-from-the-start-3ai6",
+   "title": "Getting Enterprise RAG Right from the Start",
+   "link": "https://dev.to/laszlolokodi/getting-enterprise-rag-right-from-the-start-3ai6",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-14T11:40:50+00:00",
+   "summary": "What we learned by asking 50 business questions about a single report. “Hey, quick question…” I usually know exactly who to send that message to. I’d have a much harder time telling you which document to open. Why make RAG your first AI project? How much can we spend before we…"
+  },
+  {
+   "id": "https://dev.to/roseline_00/what-are-the-best-free-and-open-source-ai-documentation-tools-3e86",
+   "title": "What Are the Best Free and Open-Source AI Documentation Tools?",
+   "link": "https://dev.to/roseline_00/what-are-the-best-free-and-open-source-ai-documentation-tools-3e86",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-14T11:36:53+00:00",
+   "summary": "What Are the Best Free and Open-Source AI Documentation Tools? Finding a good documentation tool can be challenging, especially if you want something free, open-source, and suitable for self-hosting. Whether you're managing technical documentation, organizing company knowledge,…"
+  },
   {
    "id": "https://dev.to/max-rooz/why-contractor-photo-app-pricing-should-be-judged-by-workflow-not-feature-count-46d1",
    "title": "Why contractor photo app pricing should be judged by workflow, not feature count",
