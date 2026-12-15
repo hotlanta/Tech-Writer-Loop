@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:27:10.413715+00:00",
+ "updated": "2026-12-15T14:07:40.075032+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,69 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/quely/a-decision-log-needs-seven-columns-2m32",
+   "title": "A decision log needs seven columns.",
+   "link": "https://dev.to/quely/a-decision-log-needs-seven-columns-2m32",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-15T14:01:02+00:00",
+   "summary": "Date Decision, in one sentence Owner Options turned down Reason, in two or three sentences Linked work, such as tickets, docs and meeting notes Status: open, decided or changed Three habits keep it useful. Put a one-line summary of each decision on the ticket or epic, with a…"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/introducing-sufficiently-vague-information",
+   "title": "Introducing “Sufficiently Vague” Information",
+   "link": "https://www.thecontentwrangler.com/p/introducing-sufficiently-vague-information",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-15T13:31:32+00:00",
+   "summary": "How accurate instructions can leave out what customers need to know next"
+  },
+  {
+   "id": "https://dev.to/github_7727/page-2-returns-different-rows-a-claim-gate-for-limitoffset-docs-4dgl",
+   "title": "Page 2 Returns Different Rows: A Claim Gate for LIMIT/OFFSET Docs",
+   "link": "https://dev.to/github_7727/page-2-returns-different-rows-a-claim-gate-for-limitoffset-docs-4dgl",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-15T12:03:55+00:00",
+   "summary": "A tempting pagination sentence is “page 2 is stable.” The PostgreSQL documentation does not support that as a general claim, because it states: “These ordering rules assume a given set of rows.” ( https://www.postgresql.org/docs/18/queries-limit.html ). That qualifier is the…"
+  },
+  {
+   "id": "https://medium.com/p/32dac93f520e",
+   "title": "Why Your Protocol Is Full of Extra Spaces",
+   "link": "https://medium.com/@szilard.nemeth/why-your-protocol-is-full-of-extra-spaces-32dac93f520e?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-15T11:42:09+00:00",
+   "summary": "Extra spaces are the kind of issue nobody notices while writing and every reviewer notices while reading. Word can remove most of them in… Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/vincenzo_casano_662b84dd5/open-geographic-cultural-heritage-atlas-indexing-us-national-park-museum-guides-december-2026-398k",
+   "title": "Open Geographic & Cultural Heritage Atlas: Indexing US National Park & Museum Guides (December 2026)",
+   "link": "https://dev.to/vincenzo_casano_662b84dd5/open-geographic-cultural-heritage-atlas-indexing-us-national-park-museum-guides-december-2026-398k",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-15T11:24:51+00:00",
+   "summary": "Reliable discovery for U.S. national parks, seasonal museum hours, and municipal cultural events depends on clean canonical URLs, accurate Schema.org CollectionPage / Event metadata, and transparent primary-source citations. In our December 11–14, 2026 field guide series on…"
+  },
+  {
+   "id": "https://medium.com/p/bf5e9596fb88",
+   "title": "10 Technical Writing Predictions for 2027: AI Agents and the Future of Documentation",
+   "link": "https://medium.com/codetodeploy/10-technical-writing-predictions-for-2027-ai-agents-and-the-future-of-documentation-bf5e9596fb88?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-15T11:12:37+00:00",
+   "summary": "10 Technical writing predictions for 2027. AI agents and agents' experience in documentation engineering, governance, and agent readiness. Continue reading on CodeToDeploy »"
+  },
+  {
+   "id": "https://medium.com/p/9cd0dd7ec24e",
+   "title": "Part 1: Building an AI-native content function",
+   "link": "https://feliciawu.medium.com/part-1-building-an-ai-native-content-function-9cd0dd7ec24e?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-15T02:09:53+00:00",
+   "summary": "Rethinking knowledge, execution, and human expertise Continue reading on Medium »"
+  },
   {
    "id": "https://www.thecontentwrangler.com/p/different-ai-types-for-different",
    "title": "￼￼Different AI Types For Different Jobs: A Lesson From The Star Wars Triology",
@@ -2709,15 +2772,6 @@
    "topic": "Docs tooling",
    "published": "2026-10-31T15:08:45+00:00",
    "summary": "Vale in the browser v3.26.0 is the first release that ships Vale as a WebAssembly module. It's the same engine as the CLI, built for a JavaScript host: a browser, a browser extension, or Node. It runs with no server and no filesystem. Each release now includes…"
-  },
-  {
-   "id": "https://www.isophist.com/p/what-poetry-teaches-content-professionals",
-   "title": "What Poetry Teaches Content Professionals About AI",
-   "link": "https://www.isophist.com/p/what-poetry-teaches-content-professionals",
-   "source": "Cyborgs Writing (Lance Cummings)",
-   "topic": "AI and content",
-   "published": "2026-10-31T13:10:01+00:00",
-   "summary": "Reflections on LavaCon 2026"
   }
  ]
 }
