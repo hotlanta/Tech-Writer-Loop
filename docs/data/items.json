@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:07:40.075032+00:00",
+ "updated": "2026-12-16T08:41:05.751702+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,69 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o",
+   "title": "Nobody Orders the Documentation ☕",
+   "link": "https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-16T07:31:42+00:00",
+   "summary": "First time in here. I have been reading from the window for a few weeks, and today I finally came in and sat down. Flat white, no sugar. Thank you. The man behind the bar asked what I do, and then he did the thing good bartenders do, which is wait instead of filling the silence.…"
+  },
+  {
+   "id": "https://medium.com/p/c19167e3e3e7",
+   "title": "How to Write a Technical Article: A Step-by-Step Guide",
+   "link": "https://medium.com/@kamaalmohd79/how-to-write-a-technical-article-a-step-by-step-guide-c19167e3e3e7?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-16T05:00:00+00:00",
+   "summary": "Writing a technical article is more than putting technical information on a page. Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/noratang/deepl-vs-general-pdf-tools-vs-layout-aware-ai-which-pipeline-fits-complex-technical-pdfs-3f32",
+   "title": "DeepL vs. General PDF Tools vs. Layout-Aware AI: Which Pipeline Fits Complex Technical PDFs?",
+   "link": "https://dev.to/noratang/deepl-vs-general-pdf-tools-vs-layout-aware-ai-which-pipeline-fits-complex-technical-pdfs-3f32",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-16T03:30:24+00:00",
+   "summary": "Why standard text-extraction translators break exploded diagrams, rotated headings, and spec tables—and how to choose the right architecture for engineering docs If you have ever tried translating a 60-page hardware manual or industrial datasheet, you already know that…"
+  },
+  {
+   "id": "https://dev.to/gtelocalize/a-lint-script-for-japanese-technical-docs-character-width-long-vowels-sentence-style-and-numbers-5hk4",
+   "title": "A Lint Script for Japanese Technical Docs: Character Width, Long Vowels, Sentence Style and Numbers",
+   "link": "https://dev.to/gtelocalize/a-lint-script-for-japanese-technical-docs-character-width-long-vowels-sentence-style-and-numbers-5hk4",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-16T02:30:22+00:00",
+   "summary": "You ship a product manual in Japanese and you do not read Japanese. The translator did careful work, three releases passed, different people edited different sections, and now the same part is spelled two ways, half of the digits are full-width and one chapter has switched…"
+  },
+  {
+   "id": "tag:github.com,2008:Repository/81020247/v3.32.0",
+   "title": "v3.32.0",
+   "link": "https://github.com/vale-cli/vale/releases/tag/v3.32.0",
+   "source": "Vale releases",
+   "topic": "Docs tooling",
+   "published": "2026-12-15T22:22:33+00:00",
+   "summary": "Highlights Documentation comments . A comment that its language marks as documentation adds doc to its scope: a Go comment above a declaration, /** in Java, Kotlin, JavaScript, TypeScript, and PHP, /// in Rust, C, C++, and C#, a Python docstring, and Lua's --- . comment.doc…"
+  },
+  {
+   "id": "https://medium.com/p/9e989248db12",
+   "title": "The Enterprise DevOps Documentation Gap: Why Automation Alone Is Not Enough",
+   "link": "https://medium.com/@ryan.kahr/the-enterprise-devops-documentation-gap-why-automation-alone-is-not-enough-9e989248db12?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-15T19:01:27+00:00",
+   "summary": "How effective technical documentation supports software delivery, operational resilience, security, and engineering productivity. Continue reading on Medium »"
+  },
+  {
+   "id": "https://www.isophist.com/p/do-you-need-a-knowledge-graph-to",
+   "title": "Do You Need a Knowledge Graph to Make Content AI-Ready?",
+   "link": "https://www.isophist.com/p/do-you-need-a-knowledge-graph-to",
+   "source": "Cyborgs Writing (Lance Cummings)",
+   "topic": "AI and content",
+   "published": "2026-12-15T14:20:25+00:00",
+   "summary": "Why three practitioners who build these systems start with structure, and how to tell whether your knowledge lives in relations or prose"
+  },
   {
    "id": "https://dev.to/quely/a-decision-log-needs-seven-columns-2m32",
    "title": "A decision log needs seven columns.",
@@ -404,6 +467,15 @@
    "topic": "Newsletters",
    "published": "2026-12-11T14:31:31+00:00",
    "summary": "Technical writing and instructional design were closer than the org chart suggested"
+  },
+  {
+   "id": "https://chrischinchilla.com/blog/2026/parachute-backup-icloud/",
+   "title": "Parachute Backup for iCloud photos and files on macOS and iOS",
+   "link": "https://chrischinchilla.com/blog/2026/parachute-backup-icloud/",
+   "source": "Chris Chinchilla",
+   "topic": "Technical writing",
+   "published": "2026-12-11T14:00:00+00:00",
+   "summary": "I like iCloud, but it can be slow, it can leave you unsure whether things synced, and it offers little manual control. Parachute Backup copies your iCloud photos and files to other destinations, so I tried it on macOS and iOS."
   },
   {
    "id": "https://chrischinchilla.com/2026/parachute-backup-icloud/",
@@ -1178,6 +1250,15 @@
    "topic": "Docs-as-code",
    "published": "2026-12-02T00:26:51+00:00",
    "summary": "Most teams agree Architecture Decision Records (ADRs) are useful. Most teams also have zero of them, or five from the week someone got excited, and then nothing. The decisions still got made. They are in the code, in commit messages, in release notes, in someone's head, and each…"
+  },
+  {
+   "id": "https://chrischinchilla.com/blog/2026/vale-mcp-0-3-1/",
+   "title": "Vale MCP 0.3.1: more text formats and a TypeScript 7 build fix",
+   "link": "https://chrischinchilla.com/blog/2026/vale-mcp-0-3-1/",
+   "source": "Chris Chinchilla",
+   "topic": "Technical writing",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "Vale MCP 0.3.1 accepts more text formats in check_text, updates install links for Vale's new repository location, and builds with TypeScript 7."
   },
   {
    "id": "https://chrischinchilla.com/2026/vale-mcp-0-3-1/",
@@ -2763,15 +2844,6 @@
    "topic": "Docs tooling",
    "published": "2026-11-07T13:04:28+00:00",
    "summary": "Warning Material for MkDocs reaches end of life on May 5, 2027. Critical fixes and security updates continue until that date. We're continuing our work with Zensical , a maintained successor built by the team behind Material for MkDocs. It carries forward what we've learned from…"
-  },
-  {
-   "id": "tag:github.com,2008:Repository/81020247/v3.26.0",
-   "title": "v3.26.0",
-   "link": "https://github.com/vale-cli/vale/releases/tag/v3.26.0",
-   "source": "Vale releases",
-   "topic": "Docs tooling",
-   "published": "2026-10-31T15:08:45+00:00",
-   "summary": "Vale in the browser v3.26.0 is the first release that ships Vale as a WebAssembly module. It's the same engine as the CLI, built for a JavaScript host: a browser, a browser extension, or Node. It runs with no server and no filesystem. Each release now includes…"
   }
  ]
 }
