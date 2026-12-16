@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:41:05.751702+00:00",
+ "updated": "2026-12-16T21:12:44.826394+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -100,6 +100,60 @@
  ],
  "items": [
   {
+   "id": "https://dev.to/haseebhussainwriter/what-should-the-setup-section-of-an-n8n-template-say-i-checked-200-approved-templates-2026-2igl",
+   "title": "What Should the Setup Section of an n8n Template Say? I Checked 200 Approved Templates (2026)",
+   "link": "https://dev.to/haseebhussainwriter/what-should-the-setup-section-of-an-n8n-template-say-i-checked-200-approved-templates-2026-2igl",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-16T19:49:41+00:00",
+   "summary": "Originally published on my blog . Short answer: the Setup section of an n8n template's overview sticky note should be a numbered list of about 60 to 100 words that names every credential and which node it goes in, says exactly what to create (the sheet tab and its column…"
+  },
+  {
+   "id": "https://dev.to/jamesmurphy620/a-month-end-ai-cost-review-handoff-for-mixed-billing-filters-3b4p",
+   "title": "A Month-End AI Cost Review Handoff for Mixed Billing Filters",
+   "link": "https://dev.to/jamesmurphy620/a-month-end-ai-cost-review-handoff-for-mixed-billing-filters-3b4p",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-16T19:26:57+00:00",
+   "summary": "Month-end AI usage reviews often fail at the handoff rather than at the query. One person filters the billing view by resource category, the next filters by entry type, and both describe the result as \"the total.\" This article gives a one-page team SOP that separates filter…"
+  },
+  {
+   "id": "https://medium.com/p/76877b7d5d61",
+   "title": "How to get found by developers (and their AI agents) at the moment they need you",
+   "link": "https://humphreychisco.medium.com/how-to-get-found-by-developers-and-their-ai-agents-at-the-moment-they-need-you-76877b7d5d61?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-16T19:03:08+00:00",
+   "summary": "What if a developer (or their AI agent) found your product at the exact moment they needed it? Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/datago_7777/re-review-ai-drafted-admin-docs-when-a-pinned-source-line-changes-59ac",
+   "title": "Re-Review AI-Drafted Admin Docs When a Pinned Source Line Changes",
+   "link": "https://dev.to/datago_7777/re-review-ai-drafted-admin-docs-when-a-pinned-source-line-changes-59ac",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-16T18:38:06+00:00",
+   "summary": "A generated admin doc can become stale without becoming obviously wrong. When a pinned source line changes, an editor-state sentence may need an update, while an access sentence may still have no evidence behind it. The workflow below treats that as a re-review decision: the…"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/when-conversation-becomes-the-interface",
+   "title": "When Conversation Becomes The Interface",
+   "link": "https://www.thecontentwrangler.com/p/when-conversation-becomes-the-interface",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-16T13:31:43+00:00",
+   "summary": "What happens to documentation when AI acts on requests instead of just answering questions"
+  },
+  {
+   "id": "https://medium.com/p/7e00cd0d6539",
+   "title": "Laptop Running Slow? 9 Common Causes and How to Know When It’s Worth Repairing",
+   "link": "https://medium.com/@fixmypcireland07/laptop-running-slow-9-common-causes-and-how-to-know-when-its-worth-repairing-7e00cd0d6539?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-16T12:49:03+00:00",
+   "summary": "Is your laptop taking forever to start, freezing during everyday tasks or struggling to run applications? Before investing in a… Continue reading on Medium »"
+  },
+  {
    "id": "https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o",
    "title": "Nobody Orders the Documentation ☕",
    "link": "https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o",
@@ -134,6 +188,15 @@
    "topic": "Docs-as-code",
    "published": "2026-12-16T02:30:22+00:00",
    "summary": "You ship a product manual in Japanese and you do not read Japanese. The translator did careful work, three releases passed, different people edited different sections, and now the same part is spelled two ways, half of the digits are full-width and one chapter has switched…"
+  },
+  {
+   "id": "https://chrischinchilla.com/blog/2026/testing-apis-from-other-regions/",
+   "title": "Testing APIs and Web Apps From Other Regions Without Rebuilding Your Toolchain",
+   "link": "https://chrischinchilla.com/blog/2026/testing-apis-from-other-regions/",
+   "source": "Chris Chinchilla",
+   "topic": "Technical writing",
+   "published": "2026-12-16T00:00:00+00:00",
+   "summary": "A practical setup for testing APIs and web apps from different countries with HTTP proxies, curl and per-region CI jobs, plus tips for stable assertions."
   },
   {
    "id": "tag:github.com,2008:Repository/81020247/v3.32.0",
