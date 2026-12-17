@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:04:50.247637+00:00",
+ "updated": "2026-12-17T13:24:23.327987+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,60 @@
   }
  ],
  "items": [
+  {
+   "id": "https://medium.com/p/45e8ed3ba986",
+   "title": "Content patterns for generative UI",
+   "link": "https://jenkelleman.medium.com/content-patterns-for-generative-ui-45e8ed3ba986?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-17T13:23:25+00:00",
+   "summary": "When an agent builds the screen, the content rules move into the components. Part 5 of a series on the AI content architect. Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/vincenzo_casano_662b84dd5/open-event-schemas-seasonal-field-guides-indexing-us-new-years-eve-2027-winter-attractions-24ln",
+   "title": "Open Event Schemas & Seasonal Field Guides: Indexing US New Year's Eve 2027 & Winter Attractions (Dec 2026)",
+   "link": "https://dev.to/vincenzo_casano_662b84dd5/open-event-schemas-seasonal-field-guides-indexing-us-new-years-eve-2027-winter-attractions-24ln",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-17T10:24:07+00:00",
+   "summary": "Canonical open-data travel and civic cultural schedule dispatch from Things To Do Radar , indexing our three December 17, 2026 New Year's Eve and IMAX double-feature field guides alongside ten December 14–16 festival and astronomy guides. New December 17, 2026 Published Guides (…"
+  },
+  {
+   "id": "https://dev.to/wangdada8208/writing-llmstxt-files-that-agents-can-actually-use-2hg6",
+   "title": "Writing `llms.txt` Files That Agents Can Actually Use",
+   "link": "https://dev.to/wangdada8208/writing-llmstxt-files-that-agents-can-actually-use-2hg6",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-17T09:12:40+00:00",
+   "summary": "llms.txt is an emerging community convention, not an official standard: a plain-text file at a predictable URL that gives AI agents and curious humans a curated map of a site's machine-readable surface. There is no ratified spec and no guarantee that any particular agent will…"
+  },
+  {
+   "id": "https://dev.to/subramanyamc/switching-note-taking-tools-audit-these-six-layers-first-2ljd",
+   "title": "Switching Note-Taking Tools? Audit These Six Layers First",
+   "link": "https://dev.to/subramanyamc/switching-note-taking-tools-audit-these-six-layers-first-2ljd",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-17T08:31:41+00:00",
+   "summary": "Moving notes between tools can sound like a file-transfer problem. But a record may include more than its text: audio, speaker attribution, summaries, search, and connections to other work can each have different portability and value. Before switching, audit those layers…"
+  },
+  {
+   "id": "https://medium.com/p/0dbd572e6b8b",
+   "title": "Content agents can find",
+   "link": "https://jenkelleman.medium.com/content-agents-can-find-0dbd572e6b8b?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-17T06:13:06+00:00",
+   "summary": "Retrieval fails on product, version, language and freshness long before it fails on the writing. Part 4 of a series on the AI content… Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/4892a31f872d",
+   "title": "Terminology is infrastructure",
+   "link": "https://jenkelleman.medium.com/terminology-is-infrastructure-4892a31f872d?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-17T06:11:34+00:00",
+   "summary": "People learn a new product name in a week. An agent keeps the old one, or confuses two close ones, until a single system owns the term… Continue reading on Medium »"
+  },
   {
    "id": "https://dev.to/jessieburnside/i-compared-7-confluence-alternatives-for-2027-2ibn",
    "title": "I Compared 7 Confluence Alternatives for 2027",
@@ -386,6 +440,15 @@
    "topic": "Docs-as-code",
    "published": "2026-12-14T11:36:53+00:00",
    "summary": "What Are the Best Free and Open-Source AI Documentation Tools? Finding a good documentation tool can be challenging, especially if you want something free, open-source, and suitable for self-hosting. Whether you're managing technical documentation, organizing company knowledge,…"
+  },
+  {
+   "id": "https://www.writethedocs.org/blog/2026-Q4-community-board/",
+   "title": "Write the Docs community board quarterly update Q4-2026",
+   "link": "https://www.writethedocs.org/blog/2026-Q4-community-board/",
+   "source": "Write the Docs",
+   "topic": "Community",
+   "published": "2026-12-14T00:00:00+00:00",
+   "summary": "Greetings, documentarians! Mikey Ariel here, chairperson of the WTD community board. As we head towards the end of 2026, I’m happy to share our final update for this year."
   },
   {
    "id": "https://dev.to/max-rooz/why-contractor-photo-app-pricing-should-be-judged-by-workflow-not-feature-count-46d1",
