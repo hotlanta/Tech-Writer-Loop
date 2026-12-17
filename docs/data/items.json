@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:24:23.327987+00:00",
+ "updated": "2026-12-17T22:13:47.102933+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -100,6 +100,87 @@
  ],
  "items": [
   {
+   "id": "https://dev.to/max-rooz/how-to-choose-photo-report-software-by-the-workflow-not-the-template-5420",
+   "title": "How to choose photo report software by the workflow, not the template",
+   "link": "https://dev.to/max-rooz/how-to-choose-photo-report-software-by-the-workflow-not-the-template-5420",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-17T21:10:02+00:00",
+   "summary": "How to choose photo report software by the workflow, not the template When teams compare photo report software, it is tempting to focus on the final PDF. Does it look polished? Can it export to Word? Are there enough templates? The source article argues for a better engineering…"
+  },
+  {
+   "id": "https://dev.to/robertpaschal/write-the-decision-down-where-the-next-person-will-look-3fib",
+   "title": "Write the decision down where the next person will look.",
+   "link": "https://dev.to/robertpaschal/write-the-decision-down-where-the-next-person-will-look-3fib",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-17T17:32:36+00:00",
+   "summary": "Every codebase has a choice nobody can explain. Why this queue and not that one. Why the cache lives here. Why we retry three times and not five. The person who decided knew the reason once — then the reason walked out of the room, and all that stayed was the code, which shows…"
+  },
+  {
+   "id": "tag:github.com,2008:Repository/50617428/9.8.3",
+   "title": "mkdocs-material-9.8.3",
+   "link": "https://github.com/squidfunk/mkdocs-material/releases/tag/9.8.3",
+   "source": "MkDocs Material releases",
+   "topic": "Docs tooling",
+   "published": "2026-12-17T17:28:36+00:00",
+   "summary": "Changes Restricted local and non-public IP asset requests by default ( GHSA-pfj4-xpx6-c23w ) Prevented ambient .netrc credentials on asset requests ( GHSA-pcq3-h289-56q2 ) Warning Material for MkDocs reaches end of life on May 5, 2027. Critical fixes and security updates…"
+  },
+  {
+   "id": "https://medium.com/p/8f638157d4b7",
+   "title": "How to hide API keys and customer data in a screen recording",
+   "link": "https://medium.com/@ciny_io/how-to-hide-api-keys-and-customer-data-in-a-screen-recording-8f638157d4b7?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-17T17:01:01+00:00",
+   "summary": "A blur screen recording Mac guide for developers, DevRel and docs teams who record live apps with live customer data: what to set up first… Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/4347eb7c2f8d",
+   "title": "Capture Presets for Repeat Work: The Same Screenshot Routine, Every Release",
+   "link": "https://medium.com/@getchilview/capture-presets-for-repeat-work-the-same-screenshot-routine-every-release-4347eb7c2f8d?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-17T16:08:24+00:00",
+   "summary": "How SnapMatrix for Mac and Windows uses Quick Copy, Edit Shot, Timed Region, and Full Page to keep release notes, changelogs, and… Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/3cac9a8f44fd",
+   "title": "Check Nested Word Lists in Markdown Output",
+   "link": "https://medium.com/@devbehindyou/nested-word-lists-markdown-3cac9a8f44fd?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-17T14:31:01+00:00",
+   "summary": "Compare each item’s numbering, order, and parent after conversion. Continue reading on Medium »"
+  },
+  {
+   "id": "https://chrischinchilla.com/blog/2026/documentation-ai-agent-readiness-score/",
+   "title": "How agent-ready is your documentation? Testing Documentation.AI's Agent Readiness Score",
+   "link": "https://chrischinchilla.com/blog/2026/documentation-ai-agent-readiness-score/",
+   "source": "Chris Chinchilla",
+   "topic": "Technical writing",
+   "published": "2026-12-17T14:00:00+00:00",
+   "summary": "I ran Documentation.AI's free Agent Readiness Score against the docs for Ollama, React, OpenTofu and OpenTelemetry, and against my own site, to see what makes documentation easier for AI agents to read and where common sites fall short."
+  },
+  {
+   "id": "https://dev.to/paulopilotti/finding-the-terminology-of-api-docs-with-corpus-linguistics-d7n",
+   "title": "Finding the terminology of API docs with corpus linguistics",
+   "link": "https://dev.to/paulopilotti/finding-the-terminology-of-api-docs-with-corpus-linguistics-d7n",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-17T14:00:00+00:00",
+   "summary": "Before I worked in documentation, I spent four and a half years as a research fellow in a terminology group at UFRGS, in Brazil. The group studied specialized lexical combinations: word pairs, often a verb and a noun, that a field uses in a fixed way. My side was the…"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/understanding-artificial-intelligence",
+   "title": "Understanding Artificial Intelligence",
+   "link": "https://www.thecontentwrangler.com/p/understanding-artificial-intelligence",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-17T13:31:32+00:00",
+   "summary": "A quick look at the difference between AI that excels at specific tasks and the broader human-like intelligence researchers hope to develop, highlighting the challenges of teaching computers to learn"
+  },
+  {
    "id": "https://medium.com/p/45e8ed3ba986",
    "title": "Content patterns for generative UI",
    "link": "https://jenkelleman.medium.com/content-patterns-for-generative-ui-45e8ed3ba986?source=rss------technical_writing-5",
@@ -134,6 +215,15 @@
    "topic": "Docs-as-code",
    "published": "2026-12-17T08:31:41+00:00",
    "summary": "Moving notes between tools can sound like a file-transfer problem. But a record may include more than its text: audio, speaker attribution, summaries, search, and connections to other work can each have different portability and value. Before switching, audit those layers…"
+  },
+  {
+   "id": "https://idratherbewriting.com/blog/making-agent-analytics-actionable",
+   "title": "Making agent analytics actionable",
+   "link": "https://idratherbewriting.com/blog/making-agent-analytics-actionable",
+   "source": "I'd Rather Be Writing",
+   "topic": "Technical writing",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "In my previous post, Breaking down AI agent traffic , I wrote about the importance of putting together your own agent traffic report. In this post, I'll expand on this idea with more guidance. My agent analytics effort in progress and I'm documenting my journey here, so be…"
   },
   {
    "id": "https://medium.com/p/0dbd572e6b8b",
