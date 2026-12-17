@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:12:44.826394+00:00",
+ "updated": "2026-12-17T06:04:50.247637+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,51 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/jessieburnside/i-compared-7-confluence-alternatives-for-2027-2ibn",
+   "title": "I Compared 7 Confluence Alternatives for 2027",
+   "link": "https://dev.to/jessieburnside/i-compared-7-confluence-alternatives-for-2027-2ibn",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-17T05:01:00+00:00",
+   "summary": "Choosing a Confluence alternative is less about matching feature lists and more about whether a tool fits your documentation workflow, deployment constraints, access model, and migration needs. This guide compares seven options and outlines checks to run before committing to a…"
+  },
+  {
+   "id": "https://medium.com/p/c0cc3ba0312c",
+   "title": "What an AI content architect does",
+   "link": "https://jenkelleman.medium.com/what-an-ai-content-architect-does-c0cc3ba0312c?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-17T04:59:31+00:00",
+   "summary": "The person who builds the structure everyone else writes with, and why AI agents made the job necessary. The first article in a new series… Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/jamie_duncan_3738b0805ed5/in-repo-docs-directories-rot-at-factory-speed-kel",
+   "title": "In-Repo docs/ Directories Rot at Factory Speed",
+   "link": "https://dev.to/jamie_duncan_3738b0805ed5/in-repo-docs-directories-rot-at-factory-speed-kel",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-17T04:24:57+00:00",
+   "summary": "Originally published at jduncan.io . Tonight inside Sadie, our local family assistant , I asked an agent a simple housekeeping question: does PRD.md still hold any value for us? That file was written 11 days ago in the initial Sadie v2 commit on December 5. Since then, my…"
+  },
+  {
+   "id": "https://dev.to/riona_he_211b12cf8ae69e74/your-readme-is-doing-a-homepages-job-a-landing-page-blueprint-for-open-source-maintainers-33fp",
+   "title": "Your README Is Doing a Homepage's Job: A Landing Page Blueprint for Open-Source Maintainers",
+   "link": "https://dev.to/riona_he_211b12cf8ae69e74/your-readme-is-doing-a-homepages-job-a-landing-page-blueprint-for-open-source-maintainers-33fp",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-17T03:42:52+00:00",
+   "summary": "Disclosure: I work on VibUI , a paid library of website prompts. The prompt in this post is my own, written for this article, not copied from the library. A developer finds your library through a blog post. The link goes to GitHub. They land on a README that starts with a badge…"
+  },
+  {
+   "id": "https://medium.com/p/f4d41d35229c",
+   "title": "Best AI Prompts for Technical Writing: 7 Proven Methods",
+   "link": "https://medium.com/@techquantra/best-ai-prompts-for-technical-writing-7-proven-methods-f4d41d35229c?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-17T01:19:09+00:00",
+   "summary": "Turning raw commit logs and messy API dumps into clear developer documentation takes weeks of senior engineering time. Continue reading on Medium »"
+  },
   {
    "id": "https://dev.to/haseebhussainwriter/what-should-the-setup-section-of-an-n8n-template-say-i-checked-200-approved-templates-2026-2igl",
    "title": "What Should the Setup Section of an n8n Template Say? I Checked 200 Approved Templates (2026)",
