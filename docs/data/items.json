@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:35:26.291243+00:00",
+ "updated": "2026-12-18T12:58:41.244756+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,42 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/aaronkuai/how-to-write-a-changelog-people-actually-read-ec1",
+   "title": "How to Write a Changelog People Actually Read",
+   "link": "https://dev.to/aaronkuai/how-to-write-a-changelog-people-actually-read-ec1",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-18T12:30:47+00:00",
+   "summary": "Originally published on OKAIHub . Across the products in our directory, 12.2% publish a changelog while 45.5% run a blog. That inversion is strange: a changelog is easier to write, more useful to a buyer, and rarer — which means publishing one puts a product in a small minority…"
+  },
+  {
+   "id": "https://dev.to/daniel_pertu/8-of-the-16-claims-i-could-check-in-our-apps-readme-are-false-and-all-8-were-written-in-the-first-13a0",
+   "title": "8 of the 16 claims I could check in our app's README are false, and all 8 were written in the first commit",
+   "link": "https://dev.to/daniel_pertu/8-of-the-16-claims-i-could-check-in-our-apps-readme-are-false-and-all-8-were-written-in-the-first-13a0",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-18T10:32:44+00:00",
+   "summary": "I have written about two single lines of the README in Notifio 's desktop app: one that tells you to make a Gmail app password , and one that hardcodes the Chromium revision . Both were found by chance. This time I read the whole file and tested every claim I could test, because…"
+  },
+  {
+   "id": "https://dev.to/subramanyamc/choose-the-right-project-document-summary-status-update-or-handover-22fm",
+   "title": "Choose the Right Project Document: Summary, Status Update, or Handover",
+   "link": "https://dev.to/subramanyamc/choose-the-right-project-document-summary-status-update-or-handover-22fm",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-18T10:31:43+00:00",
+   "summary": "A project document can be accurate and still leave its reader unsure what to do next. A meeting summary explains one discussion. A status update shows where the work stands. A handover gives someone taking over the work a useful starting point. The quickest way to choose is to…"
+  },
+  {
+   "id": "https://medium.com/p/f1d62b3d0896",
+   "title": "I Told My Staff Engineer to Let AI Write the Design Doc. The Project Broke in Week Three.",
+   "link": "https://medium.com/javarevisited/i-told-my-staff-engineer-to-let-ai-write-the-design-doc-the-project-broke-in-week-three-f1d62b3d0896?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-18T08:04:58+00:00",
+   "summary": "He used to take two weeks to write a five page design doc. I pushed him to use AI, and we got thirty eight polished pages in an afternoon… Continue reading on Javarevisited »"
+  },
   {
    "id": "https://dev.to/docstar_io/how-to-add-custom-tools-to-your-mcp-server-3p0d",
    "title": "How to Add Custom Tools to Your MCP Server",
