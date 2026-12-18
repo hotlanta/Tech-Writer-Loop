@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:13:47.102933+00:00",
+ "updated": "2026-12-18T05:35:26.291243+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,33 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/docstar_io/how-to-add-custom-tools-to-your-mcp-server-3p0d",
+   "title": "How to Add Custom Tools to Your MCP Server",
+   "link": "https://dev.to/docstar_io/how-to-add-custom-tools-to-your-mcp-server-3p0d",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-18T03:40:05+00:00",
+   "summary": "With DocStar, adding custom tools to your MCP server takes no server code: you pick up to 20 of your published API endpoints, give each one its own named tool such as create_invoice or list_orders , and AI assistants like Claude, ChatGPT and Cursor see those actions directly.…"
+  },
+  {
+   "id": "https://dev.to/ai4paper/can-kao-wen-xian-ge-shi-check-article-numbers-before-formatting-page-ranges-28gh",
+   "title": "参考文献格式 | Check article numbers before formatting page ranges",
+   "link": "https://dev.to/ai4paper/can-kao-wen-xian-ge-shi-check-article-numbers-before-formatting-page-ranges-28gh",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-18T01:47:13+00:00",
+   "summary": "A spreadsheet has a column called pages . One paper has 41–56 . The next one has 1042 . A third has e1042 . A formatter that interprets every digit sequence as a page can produce plausible looking references that point a reader to the wrong place. The second row is the…"
+  },
+  {
+   "id": "https://dev.to/haipeng_notes/the-senior-engineer-left-on-friday-and-her-48-minute-billing-walkthrough-became-a-runbook-i-could-566g",
+   "title": "The Senior Engineer Left on Friday, and Her 48-Minute Billing Walkthrough Became a Runbook I Could Search",
+   "link": "https://dev.to/haipeng_notes/the-senior-engineer-left-on-friday-and-her-48-minute-billing-walkthrough-became-a-runbook-i-could-566g",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-18T01:06:31+00:00",
+   "summary": "The Second-to-Last Day of the Only Person Who Understood Billing On Tuesday morning, Dana shared her screen and said, \"Okay, I'll just walk you through the billing jobs, because after Thursday nobody else knows how they fit together.\" She had been on the team for nine years. She…"
+  },
   {
    "id": "https://dev.to/max-rooz/how-to-choose-photo-report-software-by-the-workflow-not-the-template-5420",
    "title": "How to choose photo report software by the workflow, not the template",
