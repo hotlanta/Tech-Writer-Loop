@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:58:41.244756+00:00",
+ "updated": "2026-12-18T22:08:47.567136+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -100,6 +100,60 @@
  ],
  "items": [
   {
+   "id": "https://medium.com/p/4d9e1be50130",
+   "title": "How to Use AI Effectively: Why Domain Knowledge Matters",
+   "link": "https://levelup.gitconnected.com/how-to-use-ai-effectively-domain-knowledge-4d9e1be50130?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-18T20:40:38+00:00",
+   "summary": "Learn how domain knowledge, professional skills, and precise vocabulary help you better results with AUI when writing, coding, and… Continue reading on Level Up Coding »"
+  },
+  {
+   "id": "https://dev.to/eu_ti_f127c5b5d7535b7174f/nineteen-published-files-said-the-retired-thing-i-was-about-to-report-it-5942",
+   "title": "Nineteen Published Files Said the Retired Thing. I Was About to Report It",
+   "link": "https://dev.to/eu_ti_f127c5b5d7535b7174f/nineteen-published-files-said-the-retired-thing-i-was-about-to-report-it-5942",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-18T20:04:44+00:00",
+   "summary": "We retired a status message a while back. The product stopped emitting it, and we swept our docs to remove it from the 22 pages that quoted it. Yesterday I searched the whole site for that message again, to check nothing had crept back. Nineteen published files still contained…"
+  },
+  {
+   "id": "https://dev.to/nhrrob/claude-code-tip-make-a-repo-ai-ready-before-a-revamp-8f5",
+   "title": "Claude Code tip: make a repo AI-ready before a revamp",
+   "link": "https://dev.to/nhrrob/claude-code-tip-make-a-repo-ai-ready-before-a-revamp-8f5",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-18T16:55:28+00:00",
+   "summary": "RMS is a restaurant app I started in 2024: Laravel with React, menus, orders, tables and a customer site. In October 2026 I wanted it rebuilt into one working product. The first pull request of that revamp changed no code. It added the docs and a written plan. This tip covers…"
+  },
+  {
+   "id": "https://dev.to/li_jiajun/why-mermaid-throws-syntax-error-in-text-and-how-to-fix-6-common-failures-247o",
+   "title": "Why Mermaid Throws \"Syntax error in text\" (and How to Fix 6 Common Failures)",
+   "link": "https://dev.to/li_jiajun/why-mermaid-throws-syntax-error-in-text-and-how-to-fix-6-common-failures-247o",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-18T16:03:22+00:00",
+   "summary": "Almost everyone who keeps architecture notes in Markdown runs into the same wall sooner or later. You paste a 15-line flowchart into a pull request, Notion, or a browser editor, and instead of a diagram you get a terse Syntax error in text pointing at a line number that looks…"
+  },
+  {
+   "id": "https://medium.com/p/1ebab71bfa26",
+   "title": "The Endless Development That AI Started",
+   "link": "https://ai.plainenglish.io/the-endless-development-that-ai-started-1ebab71bfa26?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-18T14:52:25+00:00",
+   "summary": "I keep wanting to climb this tree, as far as it goes Continue reading on Artificial Intelligence in Plain English »"
+  },
+  {
+   "id": "https://medium.com/p/051133a7c150",
+   "title": "Armouring the Wrong Pages",
+   "link": "https://medium.com/@mikolajkostyrko/armouring-the-wrong-pages-051133a7c150?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-18T14:50:59+00:00",
+   "summary": "Survivorship bias in software documentation Continue reading on Medium »"
+  },
+  {
    "id": "https://dev.to/aaronkuai/how-to-write-a-changelog-people-actually-read-ec1",
    "title": "How to Write a Changelog People Actually Read",
    "link": "https://dev.to/aaronkuai/how-to-write-a-changelog-people-actually-read-ec1",
@@ -161,6 +215,15 @@
    "topic": "Docs-as-code",
    "published": "2026-12-18T01:06:31+00:00",
    "summary": "The Second-to-Last Day of the Only Person Who Understood Billing On Tuesday morning, Dana shared her screen and said, \"Okay, I'll just walk you through the billing jobs, because after Thursday nobody else knows how they fit together.\" She had been on the team for nine years. She…"
+  },
+  {
+   "id": "https://chrischinchilla.com/blog/2026/architecting-4k-hdr-video-pipelines/",
+   "title": "Architecting 4K 10-Bit HDR Video Pipelines with Reference-Guided and Keyframe-Guided Async APIs",
+   "link": "https://chrischinchilla.com/blog/2026/architecting-4k-hdr-video-pipelines/",
+   "source": "Chris Chinchilla",
+   "topic": "Technical writing",
+   "published": "2026-12-18T00:00:00+00:00",
+   "summary": "How to route Kling 4.0 reference-guided and keyframe-guided video jobs, validate payloads before submission, and plan for 4K 10-bit HLG HDR output."
   },
   {
    "id": "https://dev.to/max-rooz/how-to-choose-photo-report-software-by-the-workflow-not-the-template-5420",
@@ -404,6 +467,15 @@
    "topic": "Technical writing",
    "published": "2026-12-16T12:49:03+00:00",
    "summary": "Is your laptop taking forever to start, freezing during everyday tasks or struggling to run applications? Before investing in a… Continue reading on Medium »"
+  },
+  {
+   "id": "https://chrischinchilla.com/blog/2026/vale-mcp-0-4-1-deprecated/",
+   "title": "Vale MCP 0.4.1: deprecated in favour of the built-in vale mcp",
+   "link": "https://chrischinchilla.com/blog/2026/vale-mcp-0-4-1-deprecated/",
+   "source": "Chris Chinchilla",
+   "topic": "Technical writing",
+   "published": "2026-12-16T09:00:00+00:00",
+   "summary": "Vale MCP 0.4.1 deprecates the project. Vale 3.31 and later has a built-in, experimental MCP server, and this post explains how to move to it."
   },
   {
    "id": "https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o",
