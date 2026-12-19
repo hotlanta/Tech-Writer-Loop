@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:08:47.567136+00:00",
+ "updated": "2026-12-19T05:26:00.048548+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,42 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/bytepro_1774/a-team-model-rollout-sign-off-three-evidence-rows-not-a-guess-29a5",
+   "title": "A Team Model Rollout Sign-Off: Three Evidence Rows, Not a Guess",
+   "link": "https://dev.to/bytepro_1774/a-team-model-rollout-sign-off-three-evidence-rows-not-a-guess-29a5",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-19T01:42:00+00:00",
+   "summary": "A team model can be present in the admin UI and still be missing from a member's conversation picker. The practical question before announcing a rollout is not \"is the model enabled?\" but \"which setup evidence exists, and which evidence is still missing?\" This article turns the…"
+  },
+  {
+   "id": "https://medium.com/p/1572a5e76bbe",
+   "title": "How to Document a Software Product from Scratch: A Practical Guide for Technical Writers",
+   "link": "https://oksana-pochapska.medium.com/how-to-document-a-software-product-from-scratch-1572a5e76bbe?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-18T23:57:45+00:00",
+   "summary": "A Practical Guide for Technical Writers Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/architectviewmaster/architecture-decision-records-adr-template-and-example-4ibp",
+   "title": "Architecture Decision Records: ADR Template and Example",
+   "link": "https://dev.to/architectviewmaster/architecture-decision-records-adr-template-and-example-4ibp",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-18T23:03:59+00:00",
+   "summary": "A colleague asked why we had chosen Kafka over RabbitMQ for a specific integration layer we implemented last year. I paused. I knew the choice had been debated, analyzed, and agreed upon in one of our architecture review sessions. But the details? The trade-offs? The alternative…"
+  },
+  {
+   "id": "https://medium.com/p/27f6fa1840d2",
+   "title": "The Best Instructions Don’t Sound Impressive",
+   "link": "https://medium.com/@hildredmathews.60/the-best-instructions-dont-sound-impressive-27f6fa1840d2?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-18T22:19:18+00:00",
+   "summary": "Think about the last time you got stuck following instructions. Chances are the task itself wasn’t the problem. Most confusing processes… Continue reading on Medium »"
+  },
   {
    "id": "https://medium.com/p/4d9e1be50130",
    "title": "How to Use AI Effectively: Why Domain Knowledge Matters",
