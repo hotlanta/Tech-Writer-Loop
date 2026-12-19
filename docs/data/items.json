@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:26:00.048548+00:00",
+ "updated": "2026-12-19T12:28:11.253524+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,51 @@
   }
  ],
  "items": [
+  {
+   "id": "https://medium.com/p/25f637c1f7dd",
+   "title": "Understanding Software Documentation Standards: Types, Importance, and Best Practices",
+   "link": "https://medium.com/@georgeharrison786123/understanding-software-documentation-standards-types-importance-and-best-practices-25f637c1f7dd?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-19T12:11:07+00:00",
+   "summary": "Learn about software documentation standards, their types, importance, essential features, benefits, best practices, and tools for… Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/shaohui698/voice-tracks-need-a-changelog-not-a-filename-versioning-narration-the-way-we-version-code-5gb6",
+   "title": "Voice tracks need a changelog, not a filename: versioning narration the way we version code",
+   "link": "https://dev.to/shaohui698/voice-tracks-need-a-changelog-not-a-filename-versioning-narration-the-way-we-version-code-5gb6",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-19T11:58:51+00:00",
+   "summary": "Short answer: a narration file should carry a semantic version and a written changelog entry, because the thing that breaks a dubbing pipeline is never the audio — it is nobody remembering which line was regenerated, with which sample, on which day. That sentence took me two…"
+  },
+  {
+   "id": "https://dev.to/sherotree/turn-an-ico-into-a-png-before-you-drop-it-into-the-docs-1m77",
+   "title": "Turn an ICO into a PNG before you drop it into the docs",
+   "link": "https://dev.to/sherotree/turn-an-ico-into-a-png-before-you-drop-it-into-the-docs-1m77",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-19T11:31:35+00:00",
+   "summary": "The docs page or the README needs an icon, and the source on hand is an ICO or a favicon.ico. Someone commits the ICO, or they screenshot the icon and save that capture. The ICO may contain several sizes, the docs tooling may not display it, and the screenshot keeps the wrong…"
+  },
+  {
+   "id": "https://dev.to/lonutlabs/financial-aid-start-guide-plain-language-step-by-step-guides-for-financial-aid-2bep",
+   "title": "Financial Aid Start Guide: Plain-Language Step-by-Step Guides for Financial Aid",
+   "link": "https://dev.to/lonutlabs/financial-aid-start-guide-plain-language-step-by-step-guides-for-financial-aid-2bep",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-19T11:03:44+00:00",
+   "summary": "Financial Aid Start Guide is an independent publisher of plain-language guides for students and parents in the US, the UK, Canada, Australia and New Zealand: applying for financial aid correctly, fixing decisions that went wrong, and the state, provincial and national grant…"
+  },
+  {
+   "id": "https://medium.com/p/5abef7cdeeb8",
+   "title": "7 Claude Prompts That Get Your Site Cited by ChatGPT",
+   "link": "https://suhailroushan.medium.com/7-claude-prompts-that-get-your-site-cited-by-chatgpt-5abef7cdeeb8?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-19T07:12:37+00:00",
+   "summary": "Continue reading on Medium »"
+  },
   {
    "id": "https://dev.to/bytepro_1774/a-team-model-rollout-sign-off-three-evidence-rows-not-a-guess-29a5",
    "title": "A Team Model Rollout Sign-Off: Three Evidence Rows, Not a Guess",
