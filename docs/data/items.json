@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:28:11.253524+00:00",
+ "updated": "2026-12-19T21:27:43.621036+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,42 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/miorr/i-analyzed-1178-citations-from-ai-answers-your-docs-matter-more-than-your-homepage-4o7l",
+   "title": "I Analyzed 1,178 Citations From AI Answers. Your Docs Matter More Than Your Homepage",
+   "link": "https://dev.to/miorr/i-analyzed-1178-citations-from-ai-answers-your-docs-matter-more-than-your-homepage-4o7l",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-19T20:35:37+00:00",
+   "summary": "Everyone's talking about \"showing up in ChatGPT.\" Almost nobody talks about what the AI actually links to when it answers. That's the part I care about. When an AI recommends a tool, it usually cites a few sources. Those sources are the receipts. They're what the model leaned…"
+  },
+  {
+   "id": "https://dev.to/eu_ti_f127c5b5d7535b7174f/the-better-we-maintained-these-docs-the-more-wrong-one-field-became-21k9",
+   "title": "The Better We Maintained These Docs, the More Wrong One Field Became",
+   "link": "https://dev.to/eu_ti_f127c5b5d7535b7174f/the-better-we-maintained-these-docs-the-more-wrong-one-field-became-21k9",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-19T19:24:12+00:00",
+   "summary": "Our connector guides carry two fields in their front matter: verified_by : \"product-ui\" verified_date : \"2026-07-19\" Thirty-seven guides. In thirty-four of them, that date is older than the most recent commit that changed the file. The interesting part is not the number. It is…"
+  },
+  {
+   "id": "https://dev.to/drharshajyotidas/if-only-you-can-run-it-its-a-habit-documenting-a-momentum-investing-process-like-a-runbook-15a9",
+   "title": "If Only You Can Run It, It's a Habit: Documenting a Momentum Investing Process Like a Runbook",
+   "link": "https://dev.to/drharshajyotidas/if-only-you-can-run-it-its-a-habit-documenting-a-momentum-investing-process-like-a-runbook-15a9",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-19T19:16:19+00:00",
+   "summary": "In software, a system that only one engineer can operate is a risk. If that person is on leave, nobody knows what to restart, what to check, or where the logs are. The fix is well known: write it down so clearly that someone else can follow it. I think about my investing process…"
+  },
+  {
+   "id": "https://medium.com/p/a3884f4ceb4c",
+   "title": "Your SOP says “notify the team”. Who actually gets the message?",
+   "link": "https://medium.com/@regfast/your-sop-says-notify-the-team-who-actually-gets-the-message-a3884f4ceb4c?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-19T14:00:40+00:00",
+   "summary": "An exercise for medical device teams working on document control Continue reading on Medium »"
+  },
   {
    "id": "https://medium.com/p/25f637c1f7dd",
    "title": "Understanding Software Documentation Standards: Types, Importance, and Best Practices",
