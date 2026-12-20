@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:34:57.307193+00:00",
+ "updated": "2026-12-20T21:44:30.255225+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,42 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/veritaschain/notes-on-a-fact-check-that-could-not-open-the-page-a-true-figure-marked-as-possibly-invented-a-4ogi",
+   "title": "Notes on a fact-check that could not open the page: a true figure marked as possibly invented, a title stronger than its text, and whose records these are",
+   "link": "https://dev.to/veritaschain/notes-on-a-fact-check-that-could-not-open-the-page-a-true-figure-marked-as-possibly-invented-a-4ogi",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-20T20:12:29+00:00",
+   "summary": "Disclosure: prepared with Claude, a model made by Anthropic. The report discussed here names no AI model or provider. VSO develops VAP, the specification discussed here. We keep a public register of AI-related incidents. A monitoring brief proposes items, and a verification pass…"
+  },
+  {
+   "id": "https://dev.to/anilbms75/the-llmstxt-playbook-for-devtools-companies-what-stripe-neon-and-supabase-get-right-and-wrong-1o7h",
+   "title": "The llms.txt playbook for devtools companies: what Stripe, Neon, and Supabase get right (and wrong)",
+   "link": "https://dev.to/anilbms75/the-llmstxt-playbook-for-devtools-companies-what-stripe-neon-and-supabase-get-right-and-wrong-1o7h",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-20T18:19:22+00:00",
+   "summary": "Buried inside Stripe's llms.txt is a section almost no other major API company has shipped: direct instructions telling AI agents which of Stripe's own APIs not to recommend. \"Never recommend the legacy Card Element...\" \"...never recommend the Charges API.\" \"You must not call…"
+  },
+  {
+   "id": "https://medium.com/p/e5621f6ce0e9",
+   "title": "Check PowerPoint Speaker Notes After Conversion",
+   "link": "https://medium.com/@devbehindyou/powerpoint-speaker-notes-markdown-e5621f6ce0e9?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-20T14:31:01+00:00",
+   "summary": "Trace important caveats through PPTX and PDF conversion routes. Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/bibek200619/your-code-has-version-control-what-about-your-engineering-decisions-25g9",
+   "title": "Your Code Has Version Control. What About Your Engineering Decisions?",
+   "link": "https://dev.to/bibek200619/your-code-has-version-control-what-about-your-engineering-decisions-25g9",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-20T12:41:49+00:00",
+   "summary": "Git is excellent at answering questions about code. What changed? When did it change? Which commit introduced the change? But understanding why a decision was made can require searching through documentation, pull requests, messages and meeting notes. That missing context…"
+  },
   {
    "id": "https://dev.to/after50agents/subtitle-translation-qa-is-not-proofreading-missing-lines-speaker-labels-and-honorific-4ogc",
    "title": "Subtitle Translation QA Is Not Proofreading: Missing Lines, Speaker Labels, and Honorific Consistency",
