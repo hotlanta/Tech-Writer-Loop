@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:15:47.476276+00:00",
+ "updated": "2026-12-20T12:34:57.307193+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,33 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/after50agents/subtitle-translation-qa-is-not-proofreading-missing-lines-speaker-labels-and-honorific-4ogc",
+   "title": "Subtitle Translation QA Is Not Proofreading: Missing Lines, Speaker Labels, and Honorific Consistency",
+   "link": "https://dev.to/after50agents/subtitle-translation-qa-is-not-proofreading-missing-lines-speaker-labels-and-honorific-4ogc",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-20T07:46:06+00:00",
+   "summary": "Proofreading asks: is this text correct and natural? Subtitle translation QA asks a different question: does this file still match the source, cue by cue, speaker by speaker, and register by register? A translated subtitle file can be beautifully proofread — no typos, smooth…"
+  },
+  {
+   "id": "https://dev.to/visionwei/your-docs-to-markdown-converter-is-silently-dropping-tab-panels-heres-how-i-check-k1l",
+   "title": "Your docs-to-Markdown converter is silently dropping tab panels. Here's how I check.",
+   "link": "https://dev.to/visionwei/your-docs-to-markdown-converter-is-silently-dropping-tab-panels-heres-how-i-check-k1l",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-20T07:01:03+00:00",
+   "summary": "I have been feeding documentation pages into Markdown for RAG and agent context, and the failure mode that worries me most is not an error. It is a clean-looking output that is quietly incomplete. A Docusaurus page is the classic case. The visible tab is only one panel; the…"
+  },
+  {
+   "id": "https://dev.to/careernote/sop-and-operations-documentation-os-turn-tribal-knowledge-into-checklists-playbooks-and-delegation-2kgo",
+   "title": "SOP and Operations Documentation OS: Turn Tribal Knowledge into Checklists, Playbooks and Delegation",
+   "link": "https://dev.to/careernote/sop-and-operations-documentation-os-turn-tribal-knowledge-into-checklists-playbooks-and-delegation-2kgo",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-20T06:48:07+00:00",
+   "summary": "In most small teams the real operating system is memory. The invoice process lives in one person's head, the client intake checklist is a name, not a document, and when that person takes a week off the whole queue waits. Everyone agrees that documentation would help, and nobody…"
+  },
   {
    "id": "https://dev.to/docstar_io/build-vs-buy-a-documentation-platform-how-to-decide-56ha",
    "title": "Build vs Buy a Documentation Platform: How to Decide",
