@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:27:43.621036+00:00",
+ "updated": "2026-12-20T05:15:47.476276+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,33 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/docstar_io/build-vs-buy-a-documentation-platform-how-to-decide-56ha",
+   "title": "Build vs Buy a Documentation Platform: How to Decide",
+   "link": "https://dev.to/docstar_io/build-vs-buy-a-documentation-platform-how-to-decide-56ha",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-20T03:40:04+00:00",
+   "summary": "With DocStar, the build-vs-buy question for a documentation platform gets a simple answer: buy the platform, and spend your engineering time on the product your docs describe. DocStar gives you API docs, help docs, a changelog and a blog in one workspace, plus a hosted MCP…"
+  },
+  {
+   "id": "https://dev.to/abhi964644/the-questions-a-project-leaves-behind-1ad7",
+   "title": "The questions a project leaves behind",
+   "link": "https://dev.to/abhi964644/the-questions-a-project-leaves-behind-1ad7",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-20T02:43:38+00:00",
+   "summary": "Every project ends with a pile of questions nobody answered. They do not disappear when the work ships; they move to the next project and get asked again. The usual ending is a retro that discusses how the team worked and skips what the work itself left open. The questions that…"
+  },
+  {
+   "id": "https://dev.to/wlsdks/my-agents-kept-reading-decisions-we-had-already-overturned-2bo2",
+   "title": "My agents kept reading decisions we had already overturned",
+   "link": "https://dev.to/wlsdks/my-agents-kept-reading-decisions-we-had-already-overturned-2bo2",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-20T01:25:54+00:00",
+   "summary": "Coding agents do not just read your code. In my repository they read the rules, the specs, and the decision records too, and they read a lot of them. I audited eight days of agent session transcripts, 232 of them, from December 11 to December 19. The counts surprised me more…"
+  },
   {
    "id": "https://dev.to/miorr/i-analyzed-1178-citations-from-ai-answers-your-docs-matter-more-than-your-homepage-4o7l",
    "title": "I Analyzed 1,178 Citations From AI Answers. Your Docs Matter More Than Your Homepage",
