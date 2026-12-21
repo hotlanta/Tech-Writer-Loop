@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:52:09.467615+00:00",
+ "updated": "2026-12-21T15:43:48.997091+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,60 @@
   }
  ],
  "items": [
+  {
+   "id": "https://medium.com/p/e7e018074acb",
+   "title": "Why does documentation drift?",
+   "link": "https://medium.com/educreation/why-does-documentation-drift-e7e018074acb?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-21T15:43:03+00:00",
+   "summary": "How to keep a hundred documents in sync with a single source Continue reading on EduCreate »"
+  },
+  {
+   "id": "https://dev.to/sherotree/turn-a-gif-frame-into-a-png-before-you-drop-it-into-the-docs-3ijf",
+   "title": "Turn a GIF frame into a PNG before you drop it into the docs",
+   "link": "https://dev.to/sherotree/turn-a-gif-frame-into-a-png-before-you-drop-it-into-the-docs-3ijf",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-21T14:32:56+00:00",
+   "summary": "The docs page or the README needs a still image, and the source on hand is a GIF. Someone commits the GIF, or they screenshot the animation and save that capture. The GIF keeps moving where the docs expect a still, and the screenshot can catch the wrong frame or a background…"
+  },
+  {
+   "id": "https://medium.com/p/431757361007",
+   "title": "Keep Slide Titles and Order Clear in Markdown",
+   "link": "https://medium.com/@atomic-hours/slide-order-markdown-431757361007?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-21T14:31:02+00:00",
+   "summary": "Compare slide titles and sequence before and after Markdown conversion. Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/mjelkasbahtamesna/publishing-a-verified-arabic-public-service-guide-sources-first-plain-language-one-clear-next-l8o",
+   "title": "Publishing a verified Arabic public-service guide: sources first, plain language, one clear next step",
+   "link": "https://dev.to/mjelkasbahtamesna/publishing-a-verified-arabic-public-service-guide-sources-first-plain-language-one-clear-next-l8o",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-21T14:25:53+00:00",
+   "summary": "A public-service guide fails in a specific way: the reader finishes it informed, but still does not know what to do next — or worse, acts on a number that was copied from a summary of a summary. We recently published an Arabic guide to Morocco's Unified Social Register (Registre…"
+  },
+  {
+   "id": "https://dev.to/auspexstudio/how-to-document-a-legacy-system-nobody-explained-3634",
+   "title": "How to Document a Legacy System Nobody Explained",
+   "link": "https://dev.to/auspexstudio/how-to-document-a-legacy-system-nobody-explained-3634",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-21T14:23:06+00:00",
+   "summary": "Every undocumented system has the same first week. Someone opens the repository, sees 400 files, no README, and a database with 90 tables. The instinct is to start writing documentation. That instinct is usually wrong, because documentation written before you understand the…"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/the-content-wrangler-2026-word-of",
+   "title": "The Content Wrangler 2026 Word of the Year: Governance",
+   "link": "https://www.thecontentwrangler.com/p/the-content-wrangler-2026-word-of",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-21T13:30:56+00:00",
+   "summary": "The growing reliance on artificial intelligence makes content governance a priority for tech documentation pros"
+  },
   {
    "id": "https://dev.to/jessieburnside/how-to-prepare-a-quarterly-review-without-trusting-one-record-4b7o",
    "title": "How to Prepare a Quarterly Review Without Trusting One Record",
