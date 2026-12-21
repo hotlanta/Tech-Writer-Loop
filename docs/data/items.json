@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:44:30.255225+00:00",
+ "updated": "2026-12-21T05:52:09.467615+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,33 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/jessieburnside/how-to-prepare-a-quarterly-review-without-trusting-one-record-4b7o",
+   "title": "How to Prepare a Quarterly Review Without Trusting One Record",
+   "link": "https://dev.to/jessieburnside/how-to-prepare-a-quarterly-review-without-trusting-one-record-4b7o",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-21T05:31:40+00:00",
+   "summary": "Quarterly reviews ask you to reconstruct months of work: what changed, which decisions mattered, and what is still in progress. No single record is guaranteed to cover all of it. Personal notes capture what you chose to write down. A work log can connect activity across time, if…"
+  },
+  {
+   "id": "https://dev.to/bibbyai/the-latex-errors-that-dont-stop-the-build-2fc7",
+   "title": "The LaTeX errors that don't stop the build",
+   "link": "https://dev.to/bibbyai/the-latex-errors-that-dont-stop-the-build-2fc7",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-21T05:14:39+00:00",
+   "summary": "A LaTeX error is a kindness. It gives you a file and a line number, and it refuses to produce a PDF until you deal with it. The failures that cost real time are the other kind: the document compiles, the PDF looks right, and something underneath is wrong. These are the ones I…"
+  },
+  {
+   "id": "https://dev.to/heymaikol/the-right-command-can-still-be-the-wrong-first-instruction-nla",
+   "title": "The right command can still be the wrong first instruction",
+   "link": "https://dev.to/heymaikol/the-right-command-can-still-be-the-wrong-first-instruction-nla",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-21T04:18:56+00:00",
+   "summary": "When a connection breaks, a person doesn’t open the docs because they want to learn networking. They open them because something that worked five minutes ago has stopped working. I maintain Network Doctor, an open-source troubleshooting tool. When I looked through the site and…"
+  },
   {
    "id": "https://dev.to/veritaschain/notes-on-a-fact-check-that-could-not-open-the-page-a-true-figure-marked-as-possibly-invented-a-4ogi",
    "title": "Notes on a fact-check that could not open the page: a true figure marked as possibly invented, a title stronger than its text, and whose records these are",
