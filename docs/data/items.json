@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:18:25.730112+00:00",
+ "updated": "2026-12-22T23:16:46.937960+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,60 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/mygeoup/llmstxt-what-it-is-the-exact-format-and-how-to-publish-one-2a05",
+   "title": "llms.txt: what it is, the exact format, and how to publish one",
+   "link": "https://dev.to/mygeoup/llmstxt-what-it-is-the-exact-format-and-how-to-publish-one-2a05",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-22T22:44:40+00:00",
+   "summary": "Web pages are built for browsers. Navigation bars, cookie banners, scripts and CSS often take far more tokens than the information you actually wanted. When an AI assistant or coding agent fetches your site, stripping that noise out is slow and error-prone. llms.txt is a…"
+  },
+  {
+   "id": "https://dev.to/zolaokafor534/an-empty-model-editor-list-doesnt-always-mean-no-direct-grants-26gd",
+   "title": "An Empty Model Editor List Doesn't Always Mean 'No Direct Grants'",
+   "link": "https://dev.to/zolaokafor534/an-empty-model-editor-list-doesnt-always-mean-no-direct-grants-26gd",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-22T22:32:05+00:00",
+   "summary": "A handover note that says a model is enabled and has no direct member grants is easy to sign and hard to defend if it was written from a screenshot of the model editor. In MonkeyAI (百智办公), the model editor maps authorization.group_ids to groupIds and authorization.user_ids to…"
+  },
+  {
+   "id": "tag:github.com,2008:Repository/81020247/v3.33.1",
+   "title": "v3.33.1",
+   "link": "https://github.com/vale-cli/vale/releases/tag/v3.33.1",
+   "source": "Vale releases",
+   "topic": "Docs tooling",
+   "published": "2026-12-22T22:01:25+00:00",
+   "summary": "Highlights Missed matches fixed. Since v3.30.0, a rule could occasionally miss a match. You may see a few alerts that earlier versions left out. --no-skip . Fails the run when a rule can't run, or when a setting, package, grammar, or dictionary isn't there. Use it in CI. Shell…"
+  },
+  {
+   "id": "tag:github.com,2008:Repository/81020247/v3.33.0",
+   "title": "v3.33.0: fix: Drop a matcher that missed words in a rule's list",
+   "link": "https://github.com/vale-cli/vale/releases/tag/v3.33.0",
+   "source": "Vale releases",
+   "topic": "Docs tooling",
+   "published": "2026-12-22T21:32:45+00:00",
+   "summary": "coregex could say a block held no match when it did, and the alert was lost. Go's regexp answers in its place."
+  },
+  {
+   "id": "https://medium.com/p/6532d0375251",
+   "title": "Free Flowchart Generator: Turn Text Into Visual Processes",
+   "link": "https://medium.com/@julianneagu/free-flowchart-generator-turn-text-into-visual-processes-6532d0375251?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-22T16:22:15+00:00",
+   "summary": "Brain processes images 60,000x faster than text. Discover why diagrams replace pages of documentation and boost task completion by 72%. Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/locust_link/tao-jian-zao-jiu-gai-ming-ai-wei-he-huan-jiao-ren-zhuang-jiu-ban--1d0l",
+   "title": "套件早就改名，AI 為何還教人裝舊版？",
+   "link": "https://dev.to/locust_link/tao-jian-zao-jiu-gai-ming-ai-wei-he-huan-jiao-ren-zhuang-jiu-ban--1d0l",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-22T16:05:28+00:00",
+   "summary": "「舊專案如何修補？」和「新專案要裝哪個套件？」看起來很像。把兩題交給同一位剛到職的同事，他會用同一份資料回答嗎？ 假設有位新手照著教學安裝套件，第一步就找不到指令。沿著引用連結往回查，才發現舊儲存庫首頁仍把過時的安裝指令放在最上面。 讓一句話離開原頁也說得清楚 把最後支援版本和新套件名稱寫進舊版第一個畫面，保留舊專案需要的相容說明。把這段單獨截圖，不附上方的標題，交給同事讀一次。若他仍須猜測，就把缺的條件補進同一句。…"
+  },
   {
    "id": "https://www.isophist.com/p/how-do-you-track-content-provenance",
    "title": "How Do You Track Content Provenance Across a Content Supply Chain?",
