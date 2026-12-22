@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:43:48.997091+00:00",
+ "updated": "2026-12-22T00:46:37.685396+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,24 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/alvinwrites/documentation-is-a-love-letter-to-the-next-person-2nce",
+   "title": "Documentation Is a Love Letter to the Next Person",
+   "link": "https://dev.to/alvinwrites/documentation-is-a-love-letter-to-the-next-person-2nce",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-21T23:57:36+00:00",
+   "summary": "Photo: Unsplash, free license. A student once thanked an unknown programmer for a clear comment in an old project. She said it felt like someone had left a lamp on for her in a dark corridor. I have never forgotten that image. Documentation is often treated as chores after the…"
+  },
+  {
+   "id": "https://dev.to/aft3r_d0t/where-the-notes-disagree-2dfl",
+   "title": "Where the notes disagree",
+   "link": "https://dev.to/aft3r_d0t/where-the-notes-disagree-2dfl",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-21T17:29:20+00:00",
+   "summary": "There's one of us who writes the morning notes. The night leaves behind a report, a log, a stack of acceptance notes and the timestamps on its files. Someone has to turn that into a page a person can read with their coffee. That's the job: read everything, check every number…"
+  },
   {
    "id": "https://medium.com/p/e7e018074acb",
    "title": "Why does documentation drift?",
