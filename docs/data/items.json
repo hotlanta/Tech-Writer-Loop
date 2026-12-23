@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:13:31.643756+00:00",
+ "updated": "2026-12-23T14:01:30.910357+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,42 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/srinivas_strive/the-written-summary-the-awaabs-law-deadline-social-landlords-keep-underestimating-cgp",
+   "title": "The written summary: the Awaab's Law deadline social landlords keep underestimating",
+   "link": "https://dev.to/srinivas_strive/the-written-summary-the-awaabs-law-deadline-social-landlords-keep-underestimating-cgp",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-23T12:33:52+00:00",
+   "summary": "When social landlords talk about Awaab's Law, the conversation is usually about repairs and the 10 working day investigation window. The deadline that quietly catches more teams out is a smaller one: the written summary you owe the tenant within 3 working days of the…"
+  },
+  {
+   "id": "https://dev.to/srinivas_strive/four-misconceptions-about-awaabs-law-that-leave-social-landlords-exposed-42ag",
+   "title": "Four misconceptions about Awaab's Law that leave social landlords exposed",
+   "link": "https://dev.to/srinivas_strive/four-misconceptions-about-awaabs-law-that-leave-social-landlords-exposed-42ag",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-23T12:17:13+00:00",
+   "summary": "Awaab's Law Phase 2 has been in force since 30 November 2026, and most of the risk social landlords carry under it comes not from the law being hard to follow, but from a handful of assumptions that quietly leave them exposed. Here are four of the most common, and what to do…"
+  },
+  {
+   "id": "https://dev.to/citakilkay/drift-review-the-check-code-review-doesnt-do-14bf",
+   "title": "Drift review: the check code review doesn't do",
+   "link": "https://dev.to/citakilkay/drift-review-the-check-code-review-doesnt-do-14bf",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-23T10:46:29+00:00",
+   "summary": "Code review asks whether a change is right. Drift review asks which sentences in the repository that change just made false. A pull request can pass every test and a careful review, and still leave AGENTS.md telling people and agents to run a script that no longer exists. The…"
+  },
+  {
+   "id": "https://medium.com/p/0657c09eaab9",
+   "title": "A Year-End Note for the Next Person Setting Up a VPN",
+   "link": "https://lisarconnect.medium.com/a-year-end-note-for-the-next-person-setting-up-a-vpn-0657c09eaab9?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-23T06:47:11+00:00",
+   "summary": "Imagine coming back in January with a new phone. You open the setup note you saved in December. It says “Import the profile” and shows a… Continue reading on Medium »"
+  },
   {
    "id": "https://dev.to/mythex/notion-vs-google-docs-for-a-small-business-where-should-your-procedures-live-2nka",
    "title": "Notion vs Google Docs for a Small Business: Where Should Your Procedures Live?",
@@ -3672,15 +3708,6 @@
    "topic": "Community",
    "published": "2026-11-09T00:00:00+00:00",
    "summary": "Salutations, good documentarians, and welcome to the November newsletter brought to you by me (Aaron) and the rest of the newsletter team. I have been enjoying the changing of the seasons, which here means colorful leaves and crisp air to enjoy the colors in. A fresh breeze of…"
-  },
-  {
-   "id": "https://idratherbewriting.com/blog/updates-to-previous-posts-nov-2026",
-   "title": "Updates to my coffee, car-buying, and zero-drop shoe posts, plus my Jekyll documentation theme",
-   "link": "https://idratherbewriting.com/blog/updates-to-previous-posts-nov-2026",
-   "source": "I'd Rather Be Writing",
-   "topic": "Technical writing",
-   "published": "2026-11-08T08:00:00+00:00",
-   "summary": "I don't often update previous posts, but I recently updated four things I really wanted to revisit. I went back to drinking coffee, returned the Honda Civic mentioned in my car-buying post, stopped recommending zero-drop shoes for calf strains, and released a new version of my…"
   }
  ]
 }
