@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:16:46.937960+00:00",
+ "updated": "2026-12-23T06:13:31.643756+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,42 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/mythex/notion-vs-google-docs-for-a-small-business-where-should-your-procedures-live-2nka",
+   "title": "Notion vs Google Docs for a Small Business: Where Should Your Procedures Live?",
+   "link": "https://dev.to/mythex/notion-vs-google-docs-for-a-small-business-where-should-your-procedures-live-2nka",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-23T05:16:17+00:00",
+   "summary": "Every small business has procedures. Most of them live in someone's head, a few live in a Google Doc called \"Opening checklist FINAL v3\", and the rest are in a text thread. Then a key person goes on leave, or you hire two people in a month, and you decide to write things down…"
+  },
+  {
+   "id": "https://dev.to/subramanyamc/stay-present-in-meetings-a-practical-guide-to-finding-details-later-lgn",
+   "title": "Stay Present in Meetings: A Practical Guide to Finding Details Later",
+   "link": "https://dev.to/subramanyamc/stay-present-in-meetings-a-practical-guide-to-finding-details-later-lgn",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-23T04:31:18+00:00",
+   "summary": "Taking detailed notes during a meeting can compete with listening. But relying on memory alone makes it difficult to find a specific decision, phrase, or explanation later. The useful question isn’t “Should I take notes?” It’s “What might I need to retrieve, and what kind of…"
+  },
+  {
+   "id": "https://dev.to/docstar_io/what-are-agent-instructions-in-docs-5172",
+   "title": "What Are Agent Instructions in Docs?",
+   "link": "https://dev.to/docstar_io/what-are-agent-instructions-in-docs-5172",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-23T03:40:04+00:00",
+   "summary": "With DocStar, every API collection gets an MCP server with two places to write agent instructions: a skill (a short guide assistants load before they use your API) and additional instructions (short rules they receive every time they connect). Agent instructions in docs are…"
+  },
+  {
+   "id": "https://medium.com/p/78eeeead0b25",
+   "title": "IKEA’s 3D Guide and the Panel That Could Go Either Way",
+   "link": "https://ntrongtin11702.medium.com/ikeas-3d-guide-and-the-panel-that-could-go-either-way-78eeeead0b25?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-23T03:01:03+00:00",
+   "summary": "A fan-made 3D build of IKEA’s BILLY manual shows that turning a drawing into a model means making calls the drawing never made, and that… Continue reading on Medium »"
+  },
   {
    "id": "https://dev.to/mygeoup/llmstxt-what-it-is-the-exact-format-and-how-to-publish-one-2a05",
    "title": "llms.txt: what it is, the exact format, and how to publish one",
