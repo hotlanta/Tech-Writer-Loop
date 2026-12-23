@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:01:30.910357+00:00",
+ "updated": "2026-12-23T23:11:51.012336+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,60 @@
   }
  ],
  "items": [
+  {
+   "id": "https://medium.com/p/a23c69beeb78",
+   "title": "RAG content strategy: Why your AI agent retrieves the wrong docs",
+   "link": "https://jenkelleman.medium.com/rag-content-strategy-a23c69beeb78?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-23T22:43:37+00:00",
+   "summary": "Retrieval breaks on product, version, language and freshness long before it breaks on the writing. A real example from Microsoft Learn… Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/f7efd70e2951",
+   "title": "AI terminology management: Why agents get your product names wrong",
+   "link": "https://jenkelleman.medium.com/ai-terminology-management-f7efd70e2951?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-23T22:41:44+00:00",
+   "summary": "People learn a rename in a week. Agents keep the old name, or mix up two close ones, until one glossary owns each term. Part 3 of a series… Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/6c37ee212d14",
+   "title": "Documentation for AI agents: Your docs have a second reader",
+   "link": "https://jenkelleman.medium.com/documentation-for-ai-agents-6c37ee212d14?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-23T22:35:46+00:00",
+   "summary": "For most of my career, I wrote for a single reader: A person in a hurry, trying to accomplish something specific. For the last few years… Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/caagearup/building-a-clean-spec-table-for-canik-chassis-system-compatibility-5c2d",
+   "title": "Building a Clean Spec Table for Canik Chassis System Compatibility",
+   "link": "https://dev.to/caagearup/building-a-clean-spec-table-for-canik-chassis-system-compatibility-5c2d",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-23T19:53:38+00:00",
+   "summary": "Modular accessory catalogs get hard to shop when fitment details live in scattered prose. A compatibility matrix fixes that: one row per variant, one column per decision a buyer actually makes. For a Canik Chassis System catalog at CAA Gear Up (250 N Congress Ave, Delray Beach,…"
+  },
+  {
+   "id": "https://dev.to/ritompuzari/confluence-cloud-how-to-use-global-variables-define-a-value-once-reuse-it-everywhere-2mnb",
+   "title": "Confluence Cloud: how to use global variables (define a value once, reuse it everywhere)",
+   "link": "https://dev.to/ritompuzari/confluence-cloud-how-to-use-global-variables-define-a-value-once-reuse-it-everywhere-2mnb",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-23T19:30:00+00:00",
+   "summary": "Your docs mention the current product version on forty pages. Every release, someone searches and edits each one, and two pages always get missed. Confluence Cloud has no global variables. The request, CONFCLOUD-3999 , has about 325 votes, and a related one for template…"
+  },
+  {
+   "id": "https://dev.to/angelamchoi/what-building-a-cursor-skill-taught-me-about-developer-experience-opg",
+   "title": "What Building a Cursor Skill Taught Me About Developer Experience",
+   "link": "https://dev.to/angelamchoi/what-building-a-cursor-skill-taught-me-about-developer-experience-opg",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-23T18:58:49+00:00",
+   "summary": "I've been exploring ways to use AI tools to improve some of the workflows I work with day to day. Recently, I started experimenting with Cursor Skills, and I ended up building something that solves a problem I've encountered firsthand while working with APIs. One of the things I…"
+  },
   {
    "id": "https://dev.to/srinivas_strive/the-written-summary-the-awaabs-law-deadline-social-landlords-keep-underestimating-cgp",
    "title": "The written summary: the Awaab's Law deadline social landlords keep underestimating",
