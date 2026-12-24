@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:20:58.373348+00:00",
+ "updated": "2026-12-24T18:54:32.437446+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,60 @@
   }
  ],
  "items": [
+  {
+   "id": "https://medium.com/p/05a91050d3f8",
+   "title": "How to make software tutorial videos on a Mac (without editing for hours)",
+   "link": "https://medium.com/@ciny_io/how-to-make-software-tutorial-videos-on-a-mac-without-editing-for-hours-05a91050d3f8?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-24T17:01:02+00:00",
+   "summary": "For docs writers, onboarding teams and course creators who need short how-to clips that are easy to redo when the product changes Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/mjelkasbahtamesna/how-a-youth-centre-keeps-its-public-information-accurate-one-source-of-truth-verified-before-4bj9",
+   "title": "How a youth centre keeps its public information accurate: one source of truth, verified before publishing",
+   "link": "https://dev.to/mjelkasbahtamesna/how-a-youth-centre-keeps-its-public-information-accurate-one-source-of-truth-verified-before-4bj9",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-24T16:33:17+00:00",
+   "summary": "A youth centre publishes many kinds of public information: which associations and organisations are accepted to work there, which thematic clubs exist, and how activity photos and reports can be shared. Each item looks simple on its own. Together, they create a familiar…"
+  },
+  {
+   "id": "https://dev.to/alisa_hester_1/llmstxt-vs-markdown-vs-mcp-what-to-ship-first-for-agents-4641",
+   "title": "llms.txt vs Markdown vs MCP: what to ship first for agents",
+   "link": "https://dev.to/alisa_hester_1/llmstxt-vs-markdown-vs-mcp-what-to-ship-first-for-agents-4641",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-24T14:57:13+00:00",
+   "summary": "Asked to make the docs \"AI ready,\" you end up weighing llms.txt vs Markdown vs MCP with little time and conflicting advice. The advice even changed this month. Google Cloud published a guide on December 15 telling sites to serve Markdown to AI crawlers, then removed it five days…"
+  },
+  {
+   "id": "https://dev.to/douzatan/cross-language-engineering-documentation-a-node-guardrail-for-reading-cjk-issues-and-datasheets-o9d",
+   "title": "Cross-Language Engineering Documentation: A Node Guardrail for Reading CJK Issues and Datasheets",
+   "link": "https://dev.to/douzatan/cross-language-engineering-documentation-a-node-guardrail-for-reading-cjk-issues-and-datasheets-o9d",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-24T13:57:20+00:00",
+   "summary": "Engineers working on open-source firmware, hardware drivers, or industrial vendor boards hit cross-language engineering documentation quickly whenever the primary errata or pinout note lives in a Chinese datasheet or a Japanese maintenance issue thread. Unlike general news…"
+  },
+  {
+   "id": "https://medium.com/p/c0c57487f2fb",
+   "title": "How to write a knowledge base article people can actually follow",
+   "link": "https://medium.com/@mohammedshabeerahmed/how-to-write-a-knowledge-base-article-people-can-actually-follow-c0c57487f2fb?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-24T08:46:36+00:00",
+   "summary": "I have written more than 100 knowledge base articles in my support career. The useful ones have something in common: the reader fixes the… Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/9c3b70f8dfb8",
+   "title": "Cross-posting to dev.to from an Astro blog",
+   "link": "https://stefanko-ch.medium.com/cross-posting-to-dev-to-from-an-astro-blog-9c3b70f8dfb8?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-24T08:00:44+00:00",
+   "summary": "I spent an afternoon trying to clean up a Medium draft that the “Import a story” button had broken. HTML tables gone, SQL blocks gone… Continue reading on Medium »"
+  },
   {
    "id": "https://dev.to/tidybytetools/we-audited-300-live-llmstxt-files-709-have-spec-issues-388-score-poor-and-one-hit-133k-7j1",
    "title": "We Audited 300 Live llms.txt Files: 70.9% Have Spec Issues, 38.8% Score Poor, and One Hit 133K Tokens",
