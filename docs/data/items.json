@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:11:51.012336+00:00",
+ "updated": "2026-12-24T06:20:58.373348+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,33 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/tidybytetools/we-audited-300-live-llmstxt-files-709-have-spec-issues-388-score-poor-and-one-hit-133k-7j1",
+   "title": "We Audited 300 Live llms.txt Files: 70.9% Have Spec Issues, 38.8% Score Poor, and One Hit 133K Tokens",
+   "link": "https://dev.to/tidybytetools/we-audited-300-live-llmstxt-files-709-have-spec-issues-388-score-poor-and-one-hit-133k-7j1",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-24T02:00:19+00:00",
+   "summary": "On December 23, 2026, we ran a live HTTP and spec audit across 300 public llms.txt endpoints — 49 major AI and developer-tool documentation sites, 250 public directory domains from llmstxthub.com , and our own tidybytetools.com/llms.txt right beside them. Every site was scored…"
+  },
+  {
+   "id": "https://dev.to/blogworkflowai/my-tutorial-is-4000-words-long-should-i-split-it-into-a-series-or-keep-one-long-page-2559",
+   "title": "My Tutorial Is 4,000 Words Long. Should I Split It Into a Series, or Keep One Long Page?",
+   "link": "https://dev.to/blogworkflowai/my-tutorial-is-4000-words-long-should-i-split-it-into-a-series-or-keep-one-long-page-2559",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-24T00:56:00+00:00",
+   "summary": "Disclosure: written by the team behind BlogWorkflow. This post was drafted with AI assistance and contains no product pitch. You sat down to document your project properly and ended up with a 4,000-word monster covering installation, basic usage, every configuration flag, and…"
+  },
+  {
+   "id": "https://dev.to/angelaschmidt318/monkeyai-access-ticket-record-three-editor-inputs-not-a-verdict-48mo",
+   "title": "MonkeyAI Access Ticket: Record Three Editor Inputs, Not a Verdict",
+   "link": "https://dev.to/angelaschmidt318/monkeyai-access-ticket-record-three-editor-inputs-not-a-verdict-48mo",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-24T00:21:58+00:00",
+   "summary": "A team model can look correctly configured in an admin form and still leave a later access review unable to reconstruct what changed. The weak point is often the change ticket: \"removed member from model\" records an interpretation, not the fields that produced it. For a single…"
+  },
   {
    "id": "https://medium.com/p/a23c69beeb78",
    "title": "RAG content strategy: Why your AI agent retrieves the wrong docs",
@@ -3753,15 +3780,6 @@
    "topic": "AI and content",
    "published": "2026-11-10T11:24:12+00:00",
    "summary": "Build the knowledge, not the container"
-  },
-  {
-   "id": "https://www.writethedocs.org/blog/newsletter-november-2026/",
-   "title": "Write the Docs Newsletter – November 2026",
-   "link": "https://www.writethedocs.org/blog/newsletter-november-2026/",
-   "source": "Write the Docs",
-   "topic": "Community",
-   "published": "2026-11-09T00:00:00+00:00",
-   "summary": "Salutations, good documentarians, and welcome to the November newsletter brought to you by me (Aaron) and the rest of the newsletter team. I have been enjoying the changing of the seasons, which here means colorful leaves and crisp air to enjoy the colors in. A fresh breeze of…"
   }
  ]
 }
