@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:23:15.876920+00:00",
+ "updated": "2026-12-25T18:48:42.684373+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,42 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/michaelwilsonn/editing-flagged-drafts-without-breaking-technical-text-or-losing-your-paper-trail-3e9n",
+   "title": "Editing flagged drafts without breaking technical text or losing your paper trail",
+   "link": "https://dev.to/michaelwilsonn/editing-flagged-drafts-without-breaking-technical-text-or-losing-your-paper-trail-3e9n",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-25T18:30:12+00:00",
+   "summary": "Before you rewrite a flagged passage, check what needs to stay intact. In a technical guide, that might be a shell command. In a paper you've already submitted, it's the entire file. 1. Check what Humanize will rewrite in Google Docs Open the AI Checker Humanizer Google Docs…"
+  },
+  {
+   "id": "https://dev.to/snapapp/how-to-keep-help-center-release-notes-screenshots-consistent-intercom-zendesk-notion-github-1hf6",
+   "title": "How to Keep Help-Center & Release-Notes Screenshots Consistent (Intercom, Zendesk, Notion, GitHub Docs)",
+   "link": "https://dev.to/snapapp/how-to-keep-help-center-release-notes-screenshots-consistent-intercom-zendesk-notion-github-1hf6",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-25T17:16:24+00:00",
+   "summary": "Every SaaS team eventually runs into the same documentation drift problem: your UI shipped three iterations ago, and your help center (Intercom, Zendesk Guide, Help Scout, Notion, ReadMe, Mintlify, or GitHub Docs) is now a patchwork of mismatched screenshot widths, inconsistent…"
+  },
+  {
+   "id": "https://dev.to/mustafa_e/why-scraped-motor-oil-tables-fail-in-workshops-document-verified-oem-specs-page-numbered-evidence-75i",
+   "title": "Why Scraped Motor Oil Tables Fail in Workshops: Document-Verified OEM Specs & Page-Numbered Evidence",
+   "link": "https://dev.to/mustafa_e/why-scraped-motor-oil-tables-fail-in-workshops-document-verified-oem-specs-page-numbered-evidence-75i",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-25T17:07:57+00:00",
+   "summary": "Most automotive specification sites look authoritative until you actually open an OEM owner's manual or technical service bulletin next to them. The most common failure mode is over-generalization: taking a single oil capacity or approval code from one model year, trim, or…"
+  },
+  {
+   "id": "https://medium.com/p/e93b6562d888",
+   "title": "Distinguish Empty CSV Cells From Missing Fields",
+   "link": "https://medium.com/@seopacity/csv-empty-missing-fields-e93b6562d888?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-25T14:31:01+00:00",
+   "summary": "Spot empty cells versus missing or extra commas cleanly. Continue reading on Medium »"
+  },
   {
    "id": "https://dev.to/omarkhalil11/model-edit-handoff-known-editor-state-unknown-access-440i",
    "title": "Model-Edit Handoff: Known Editor State, Unknown Access",
@@ -3861,15 +3897,6 @@
    "topic": "Technical writing",
    "published": "2026-11-11T09:00:00+00:00",
    "summary": "Vivoo makes at-home urine test strips that you scan with a phone app. I tried two to see what they can tell you if you hate needles, and how to get a usable scan."
-  },
-  {
-   "id": "https://www.isophist.com/p/worried-about-losing-your-custom",
-   "title": "Worried About Losing Your Custom GPTs?",
-   "link": "https://www.isophist.com/p/worried-about-losing-your-custom",
-   "source": "Cyborgs Writing (Lance Cummings)",
-   "topic": "AI and content",
-   "published": "2026-11-10T11:24:12+00:00",
-   "summary": "Build the knowledge, not the container"
   }
  ]
 }
