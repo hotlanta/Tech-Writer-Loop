@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:54:32.437446+00:00",
+ "updated": "2026-12-25T06:23:15.876920+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,42 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/omarkhalil11/model-edit-handoff-known-editor-state-unknown-access-440i",
+   "title": "Model-Edit Handoff: Known Editor State, Unknown Access",
+   "link": "https://dev.to/omarkhalil11/model-edit-handoff-known-editor-state-unknown-access-440i",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-25T06:21:07+00:00",
+   "summary": "An access-review handoff can overclaim when it treats an admin form as proof that access changed. The checkable task is narrower: record what the editor state contains and mark the access outcome UNKNOWN unless a separate runtime observation supports it. This matters to…"
+  },
+  {
+   "id": "https://dev.to/devlab_1905/before-announcing-a-team-model-is-ready-record-one-member-check-13m6",
+   "title": "Before Announcing a Team Model Is Ready, Record One Member Check",
+   "link": "https://dev.to/devlab_1905/before-announcing-a-team-model-is-ready-record-one-member-check-13m6",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-25T03:55:56+00:00",
+   "summary": "A team model can look ready in admin screens while the only documented end-user step—selecting it in a conversation—has never been observed. The practical question is not whether an admin record exists, but what evidence should be recorded before telling a member the model is…"
+  },
+  {
+   "id": "https://dev.to/webx_2736/before-you-write-disabling-clears-lists-check-the-editor-28bj",
+   "title": "Before You Write 'Disabling Clears Lists': Check the Editor",
+   "link": "https://dev.to/webx_2736/before-you-write-disabling-clears-lists-check-the-editor-28bj",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-25T03:21:38+00:00",
+   "summary": "Suppose you are reviewing a candidate sentence for an internal admin runbook: When a model is disabled, the editor shows empty group and member lists. Before you approve it, test that sentence against the editor's field mapping. The cited source shows that enabled is read…"
+  },
+  {
+   "id": "https://medium.com/p/060cce0495d1",
+   "title": "Batch Image Translation for Product Sheets and Manual Graphics: A Practical Workflow for JPG, PNG…",
+   "link": "https://medium.com/@noratang/batch-image-translation-for-product-sheets-and-manual-graphics-a-practical-workflow-for-jpg-png-060cce0495d1?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-25T03:13:48+00:00",
+   "summary": "How small manufacturing and e-commerce teams localize dozens of annotated product images without redrawing every text layer in Photoshop Continue reading on Medium »"
+  },
   {
    "id": "https://medium.com/p/05a91050d3f8",
    "title": "How to make software tutorial videos on a Mac (without editing for hours)",
