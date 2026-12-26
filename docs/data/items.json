@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:25:15.270188+00:00",
+ "updated": "2026-12-26T22:00:10.496482+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,51 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/prismaidev/a-question-first-outline-for-technical-writing-mc1",
+   "title": "A Question-First Outline for Technical Writing",
+   "link": "https://dev.to/prismaidev/a-question-first-outline-for-technical-writing-mc1",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-26T19:54:20+00:00",
+   "summary": "A heading like \"Architecture\" names a topic. A question like \"Where does the document state live?\" gives the writer a clearer task. While exploring planning tools for Prism AI, I have been considering outlines built around questions. Give each section a job For each section,…"
+  },
+  {
+   "id": "https://dev.to/leandrocaladoapiglitch/is-claudemd-a-guardrail-no-audit-your-rules-runnable-test-30bg",
+   "title": "Is CLAUDE.md a Guardrail? No. Audit Your Rules (Runnable Test)",
+   "link": "https://dev.to/leandrocaladoapiglitch/is-claudemd-a-guardrail-no-audit-your-rules-runnable-test-30bg",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-26T18:11:06+00:00",
+   "summary": "Harness engineering for AI agents · December 8, 2026 · by Leandro Calado Is CLAUDE.md a guardrail? No, and Anthropic's own documentation says so: \"Claude treats CLAUDE.md files and auto memory as context. They aren't enforced configuration.\" A line that says NEVER DROP TABLE is…"
+  },
+  {
+   "id": "https://dev.to/discoverydesk/ship-the-help-doc-before-the-feature-2jka",
+   "title": "Ship the Help Doc Before the Feature",
+   "link": "https://dev.to/discoverydesk/ship-the-help-doc-before-the-feature-2jka",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-26T17:14:09+00:00",
+   "summary": "Most features do not fail because they are badly built. They fail because the first person who tries them cannot figure out the next step. Writing the help doc before you ship forces the hard questions early. What is this for? Who should use it? What happens if they click the…"
+  },
+  {
+   "id": "https://medium.com/p/2ed140ee1575",
+   "title": "Elemental Impurities (ICH Q3D) and Nitrosamine Summaries: Where API Export Files Lose Buyers",
+   "link": "https://medium.com/@claridoc.research/elemental-impurities-ich-q3d-and-nitrosamine-summaries-where-api-export-files-lose-buyers-2ed140ee1575?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-26T15:42:45+00:00",
+   "summary": "Why strong suppliers fail customer audits on two pages of risk-assessment English. Continue reading on Medium »"
+  },
+  {
+   "id": "tag:github.com,2008:Repository/81020247/v3.33.2",
+   "title": "v3.33.2",
+   "link": "https://github.com/vale-cli/vale/releases/tag/v3.33.2",
+   "source": "Vale releases",
+   "topic": "Docs tooling",
+   "published": "2026-12-26T15:14:50+00:00",
+   "summary": "Highlights Security. This release fixes GHSA-2rjx-pr55-38x5 , which affects vale sync in v3.33.1 and earlier. It only applies when you run vale sync in a repository whose Vale configuration was written by someone you don't trust, so few projects are affected and there are no…"
+  },
   {
    "id": "https://dev.to/shazmoghaddam/i-drew-diagrams-of-my-repos-and-found-a-bug-my-tests-had-missed-4a99",
    "title": "I drew diagrams of my repos and found a bug my tests had missed",
