@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:10:03.727315+00:00",
+ "updated": "2026-12-26T13:25:15.270188+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,33 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/shazmoghaddam/i-drew-diagrams-of-my-repos-and-found-a-bug-my-tests-had-missed-4a99",
+   "title": "I drew diagrams of my repos and found a bug my tests had missed",
+   "link": "https://dev.to/shazmoghaddam/i-drew-diagrams-of-my-repos-and-found-a-bug-my-tests-had-missed-4a99",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-26T10:57:39+00:00",
+   "summary": "Not everyone can read code, but most people can follow a picture. That's why I wanted diagrams in my READMEs. Someone non-technical could see what a project does, and a developer could find their way around faster. The trouble is trusting them. A diagram can look great and still…"
+  },
+  {
+   "id": "https://dev.to/adioof/if-ai-wrote-the-design-doc-nobody-did-the-design-4334",
+   "title": "If AI wrote the design doc, nobody did the design",
+   "link": "https://dev.to/adioof/if-ai-wrote-the-design-doc-nobody-did-the-design-4334",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-26T09:10:06+00:00",
+   "summary": "You can now get a design doc for your next feature before your coffee goes cold, with neat headings, a trade-offs table and a \"Risks\" section that sounds very responsible. Then someone in the review asks why you picked a queue over a cron job, and you find yourself reading your…"
+  },
+  {
+   "id": "https://dev.to/topclick_expert/test-content-refreshes-against-a-retained-fact-manifest-3kfe",
+   "title": "Test Content Refreshes Against a Retained Fact Manifest",
+   "link": "https://dev.to/topclick_expert/test-content-refreshes-against-a-retained-fact-manifest-3kfe",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-26T08:58:29+00:00",
+   "summary": "A help page used to promise one daily export to customers on the Standard plan. An editor shortened the paragraph. Now it promises that export to everyone. The words Standard plan still appear near the top of the page. They belong to a link in the navigation. A test that looks…"
+  },
   {
    "id": "https://dev.to/digital66gd/internal-linking-for-developer-documentation-hubs-orphans-and-crawl-depth-1mkb",
    "title": "Internal Linking for Developer Documentation: Hubs, Orphans and Crawl Depth",
@@ -3933,15 +3960,6 @@
    "topic": "Technical writing",
    "published": "2026-11-12T15:00:00+00:00",
    "summary": "Open source governance collapse, the longest board game in history, won't someone think of the tech bros, and more."
-  },
-  {
-   "id": "https://chrischinchilla.com/2026/vivoo-at-home-tests/",
-   "title": "Trying Vivoo's at-home tests for general health trends",
-   "link": "https://chrischinchilla.com/2026/vivoo-at-home-tests/",
-   "source": "Chris Chinchilla",
-   "topic": "Technical writing",
-   "published": "2026-11-11T09:00:00+00:00",
-   "summary": "Vivoo makes at-home urine test strips that you scan with a phone app. I tried two to see what they can tell you if you hate needles, and how to get a usable scan."
   }
  ]
 }
