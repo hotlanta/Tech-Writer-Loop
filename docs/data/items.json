@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:48:42.684373+00:00",
+ "updated": "2026-12-26T06:10:03.727315+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,51 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/digital66gd/internal-linking-for-developer-documentation-hubs-orphans-and-crawl-depth-1mkb",
+   "title": "Internal Linking for Developer Documentation: Hubs, Orphans and Crawl Depth",
+   "link": "https://dev.to/digital66gd/internal-linking-for-developer-documentation-hubs-orphans-and-crawl-depth-1mkb",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-26T06:06:26+00:00",
+   "summary": "Developer documentation usually fails search in a boring way: good pages exist, but nothing links to them. A guide published from a changelog, a tutorial buried four clicks deep, an API reference reachable only through site search. Crawlers and readers both follow links. If your…"
+  },
+  {
+   "id": "https://dev.to/aieras2026/writing-escalation-ladders-for-volunteer-groups-separating-everyday-same-day-and-emergency-paths-1d7k",
+   "title": "Writing Escalation Ladders for Volunteer Groups: Separating Everyday, Same-Day and Emergency Paths",
+   "link": "https://dev.to/aieras2026/writing-escalation-ladders-for-volunteer-groups-separating-everyday-same-day-and-emergency-paths-1d7k",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-26T05:48:00+00:00",
+   "summary": "Volunteer groups are surprisingly good at handling routine coordination and surprisingly bad at recognising when a situation has left the routine. The reason is rarely indifference. It is that nobody wrote down where one category ends and the next begins, so every unusual event…"
+  },
+  {
+   "id": "https://medium.com/p/29a216db482d",
+   "title": "Two Design Docs Proposed the Same Thing. One Was Ignored. The Other Became the Company Standard",
+   "link": "https://medium.com/engineering-playbook/design-doc-approved-staff-engineer-29a216db482d?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-26T05:31:55+00:00",
+   "summary": "Both proposed moving jobs from cron to a queue. Both were right. One was written to be right, the other to be decided on. Continue reading on ProdRescue: Senior Engineering Systems »"
+  },
+  {
+   "id": "https://medium.com/p/9336c3d45274",
+   "title": "Every upload needs a visible-by time",
+   "link": "https://medium.com/@sumithabharathi08/every-upload-needs-a-visible-by-time-9336c3d45274?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-26T04:54:37+00:00",
+   "summary": "“Upload successful” tells you that storage has your file. It doesn’t tell you when your visitors will see it. I think every upload screen… Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/snapapp/snagit-alternative-for-mac-in-2027-presales-decks-rfp-visuals-and-course-tutorials-3-year-tco-co0",
+   "title": "Snagit Alternative for Mac in 2027: Presales Decks, RFP Visuals, and Course Tutorials (3-Year TCO)",
+   "link": "https://dev.to/snapapp/snagit-alternative-for-mac-in-2027-presales-decks-rfp-visuals-and-course-tutorials-3-year-tco-co0",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-26T03:17:06+00:00",
+   "summary": "Every January, presales leaders, product marketing directors, and independent course creators review the same software renewal line item: TechSmith Snagit . Because TechSmith's store sells Snagit strictly as an annual subscription ( $39/user/year for Individual and $48/user/year…"
+  },
   {
    "id": "https://dev.to/michaelwilsonn/editing-flagged-drafts-without-breaking-technical-text-or-losing-your-paper-trail-3e9n",
    "title": "Editing flagged drafts without breaking technical text or losing your paper trail",
