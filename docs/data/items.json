@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:00:10.496482+00:00",
+ "updated": "2026-12-27T05:57:52.958580+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,33 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/bbt-hi/hainddovr-ddonkyuumentt-men-chuutte-hue-niymit-kaam-kaise-ddhuunddhen-isse-phle-ki-claude-aur-osfoundry-khaalii-jgh-2h05",
+   "title": "हैंडओवर डॉक्यूमेंट में छूटे हुए नियमित काम कैसे ढूँढें, इससे पहले कि Claude और osFoundry खाली जगह भरें",
+   "link": "https://dev.to/bbt-hi/hainddovr-ddonkyuumentt-men-chuutte-hue-niymit-kaam-kaise-ddhuunddhen-isse-phle-ki-claude-aur-osfoundry-khaalii-jgh-2h05",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-27T05:44:33+00:00",
+   "summary": "24 में से 13। एक काल्पनिक संगीत स्कूल के ऑफिस में इतने नियमित कामों का कोई ऐसा पेज नहीं था जिसे अगला व्यक्ति पढ़ सके, जबकि हैंडओवर डॉक्यूमेंट लगभग तैयार दिखता था: 14 लेख, ज़्यादातर प्रकाशित। यह गिनती 50 लाइन की Python स्क्रिप्ट और दो छोटी CSV फाइलों से निकली है। यह उस सवाल का…"
+  },
+  {
+   "id": "https://dev.to/gavrenliu/the-caster-that-shudders-at-one-speed-and-behaves-at-every-other-2a7l",
+   "title": "The Caster That Shudders at One Speed and Behaves at Every Other",
+   "link": "https://dev.to/gavrenliu/the-caster-that-shudders-at-one-speed-and-behaves-at-every-other-2a7l",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-27T05:24:34+00:00",
+   "summary": "A wheelchair comes back with a sentence instead of a report: it shakes when pushed fast, and stops shaking when slowed. Nothing is loose; nothing is broken. Caster flutter is an oscillation, and an oscillation needs three things: a spring, a mass and a trigger. This piece shows…"
+  },
+  {
+   "id": "https://dev.to/no_by/markdown-links-why-texturl-is-the-standard-syntax-5464",
+   "title": "Markdown Links: Why [Text](URL) Is the Standard Syntax",
+   "link": "https://dev.to/no_by/markdown-links-why-texturl-is-the-standard-syntax-5464",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-27T05:19:24+00:00",
+   "summary": "Markdown links explained: why link text is the standard inline link syntax, and why raw HTML, bare URLs, and colon forms fail. Inline Links in Markdown Markdown is designed to be readable as plain text while still rendering rich formatting. For an inline hyperlink, the standard…"
+  },
   {
    "id": "https://dev.to/prismaidev/a-question-first-outline-for-technical-writing-mc1",
    "title": "A Question-First Outline for Technical Writing",
