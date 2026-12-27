@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:35:05.699695+00:00",
+ "updated": "2026-12-27T22:26:16.341459+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -100,6 +100,51 @@
  ],
  "items": [
   {
+   "id": "https://dev.to/officepromptguide/your-runbook-is-not-the-problem-the-missing-decision-table-is-42p7",
+   "title": "Your Runbook Is Not the Problem. The Missing Decision Table Is.",
+   "link": "https://dev.to/officepromptguide/your-runbook-is-not-the-problem-the-missing-decision-table-is-42p7",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-27T20:51:06+00:00",
+   "summary": "Every team has a folder of procedures nobody opens. Someone wrote them carefully, someone else approved them, and six months later a new hire asks in chat the exact question the document answers on page two. The usual conclusion is \"people do not read\". That is rarely it. Most…"
+  },
+  {
+   "id": "https://dev.to/bbt-fr/comment-rediger-un-document-de-passation-de-poste-a-partir-de-notes-eparses-avec-claude-et-osfoundry-2c4e",
+   "title": "Comment rédiger un document de passation de poste à partir de notes éparses avec Claude et osFoundry",
+   "link": "https://dev.to/bbt-fr/comment-rediger-un-document-de-passation-de-poste-a-partir-de-notes-eparses-avec-claude-et-osfoundry-2c4e",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-27T20:35:29+00:00",
+   "summary": "Commencez par le calendrier, pas par le document. Une passation écrite de mémoire décrit la semaine que vous venez de vivre. Or ce qui met la personne suivante en difficulté, ce sont les tâches qui n'y figuraient pas : la salle à réserver en mars, l'assurance à renouveler en…"
+  },
+  {
+   "id": "https://dev.to/tuna-am/docs-that-are-easy-for-agents-to-read-llmstxt-and-markdown-copies-of-pages-45d4",
+   "title": "🤖 Docs that are easy for agents to read: llms.txt and Markdown copies of pages",
+   "link": "https://dev.to/tuna-am/docs-that-are-easy-for-agents-to-read-llmstxt-and-markdown-copies-of-pages-45d4",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-27T20:23:51+00:00",
+   "summary": "More and more often, documentation is read by an agent rather than a person. A developer asks Claude Code or Cursor to \"expose my localhost:3000 with tuna behind a password\", and the agent heads to tuna.am for the answer. What it finds there is an HTML page: menus, scripts,…"
+  },
+  {
+   "id": "https://medium.com/p/e3861b5f9473",
+   "title": "Too Hot to Handle: The Tabasco of Hypersonic Vehicles",
+   "link": "https://medium.com/@materialadvantagevitv/too-hot-to-handle-the-tabasco-of-hypersonic-vehicles-e3861b5f9473?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-27T17:14:34+00:00",
+   "summary": "— By Ankita Mishra (ASM — VIT’Vellore) Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/c0edf0f24539",
+   "title": "Metadata Helps AI Find Content. It Doesn’t Make Content Clear.",
+   "link": "https://medium.com/@asiddhartha/metadata-helps-ai-find-content-it-doesnt-make-content-clear-c0edf0f24539?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-27T16:36:38+00:00",
+   "summary": "Why better retrieval starts with how technical content is authored, not only with how it is tagged Continue reading on Medium »"
+  },
+  {
    "id": "https://dev.to/thenorthlinestudio/we-read-2628-public-api-files-most-status-fields-never-say-what-the-values-mean-555p",
    "title": "We read 2,628 public API files. Most \"status\" fields never say what the values mean",
    "link": "https://dev.to/thenorthlinestudio/we-read-2628-public-api-files-most-status-fields-never-say-what-the-values-mean-555p",
@@ -134,6 +179,15 @@
    "topic": "Docs-as-code",
    "published": "2026-12-27T10:50:52+00:00",
    "summary": "शुरुआत कैलेंडर से करें, डॉक्यूमेंट से नहीं। याददाश्त से हैंडओवर डॉक्यूमेंट लिखेंगे तो उसमें बस पिछला हफ्ता उतर आएगा। नए व्यक्ति को परेशानी उन कामों से होती है जो उस हफ्ते में थे ही नहीं: मार्च में बुक होने वाला हॉल, अप्रैल में रिन्यू होने वाला बीमा। इसलिए पहला घंटा उन सभी कामों…"
+  },
+  {
+   "id": "https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents",
+   "title": "A 2027 roadmap for technical writers: designing docs and products for agents",
+   "link": "https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents",
+   "source": "I'd Rather Be Writing",
+   "topic": "Technical writing",
+   "published": "2026-12-27T08:00:00+00:00",
+   "summary": "A three-phase roadmap for technical writers heading into 2027, adapted from a recent presentation. Phase 1 uses agent skills to compress routine doc maintenance, Phase 2 focuses on designing and testing documentation for coding agents alongside human developers and non-technical…"
   },
   {
    "id": "https://dev.to/bbt-hi/hainddovr-ddonkyuumentt-men-chuutte-hue-niymit-kaam-kaise-ddhuunddhen-isse-phle-ki-claude-aur-osfoundry-khaalii-jgh-2h05",
@@ -233,6 +287,15 @@
    "topic": "Docs-as-code",
    "published": "2026-12-26T08:58:29+00:00",
    "summary": "A help page used to promise one daily export to customers on the Standard plan. An editor shortened the paragraph. Now it promises that export to everyone. The words Standard plan still appear near the top of the page. They belong to a link in the navigation. A test that looks…"
+  },
+  {
+   "id": "https://idratherbewriting.com/blog/tech-comm-predictions-for-2027",
+   "title": "Tech comm predictions for 2027: shifting toward agent-focused documentation",
+   "link": "https://idratherbewriting.com/blog/tech-comm-predictions-for-2027",
+   "source": "I'd Rather Be Writing",
+   "topic": "Technical writing",
+   "published": "2026-12-26T08:00:00+00:00",
+   "summary": "My tech comm predictions for 2027 center on one core shift: technical writers will start treating AI agents as a coequal audience for documentation. From automating routine doc updates and fixing Markdown mirrors to chunk architecture, thin skills with MCP, functional…"
   },
   {
    "id": "https://dev.to/digital66gd/internal-linking-for-developer-documentation-hubs-orphans-and-crawl-depth-1mkb",
@@ -2215,15 +2278,6 @@
    "summary": "This post provides a quick tour of the AI-related documentation projects moving at once in my world right now. Topics include serving Markdown mirrors at .md, adding llms.txt and 50+ quick reference pages, exploring the Developer Knowledge API, tracking agentic traffic, running…"
   },
   {
-   "id": "https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents",
-   "title": "A 2027 roadmap for technical writers: designing docs and products for agents",
-   "link": "https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents",
-   "source": "I'd Rather Be Writing",
-   "topic": "Technical writing",
-   "published": "2026-12-06T08:00:00+00:00",
-   "summary": "A three-phase roadmap for technical writers heading into 2027, adapted from a recent presentation. Phase 1 uses agent skills to compress routine doc maintenance, Phase 2 focuses on designing and testing documentation for coding agents alongside human developers and non-technical…"
-  },
-  {
    "id": "https://dev.to/docstar_io/how-to-track-changes-to-your-documentation-lnf",
    "title": "How to Track Changes to Your Documentation",
    "link": "https://dev.to/docstar_io/how-to-track-changes-to-your-documentation-lnf",
@@ -4050,24 +4104,6 @@
    "topic": "AI and content",
    "published": "2026-11-13T14:03:49+00:00",
    "summary": "If you can’t trust your workflow, then you can’t trust your content"
-  },
-  {
-   "id": "tag:github.com,2008:Repository/81020247/v3.27.0",
-   "title": "v3.27.0",
-   "link": "https://github.com/vale-cli/vale/releases/tag/v3.27.0",
-   "source": "Vale releases",
-   "topic": "Docs tooling",
-   "published": "2026-11-12T19:28:31+00:00",
-   "summary": "French, German, and Spanish Vale now lints French, German, and Spanish in the language itself. Set Lang and run vale sync to download its model: [*.md] Lang = fr Sentences are split and words are tagged with a model for that language, so sequence rules can match on upos: tags.…"
-  },
-  {
-   "id": "https://chrischinchilla.com/newsletter/121126/",
-   "title": "Close the lid on the source",
-   "link": "https://chrischinchilla.com/newsletter/121126/",
-   "source": "Chris Chinchilla",
-   "topic": "Technical writing",
-   "published": "2026-11-12T15:00:00+00:00",
-   "summary": "Open source governance collapse, the longest board game in history, won't someone think of the tech bros, and more."
   }
  ]
 }
