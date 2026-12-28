@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:54:16.834729+00:00",
+ "updated": "2026-12-28T22:40:29.582095+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,78 @@
   }
  ],
  "items": [
+  {
+   "id": "https://medium.com/p/bbb9aee0e5c8",
+   "title": "Why QA, Support, and Technical Writing Teams Are Dropping Per-Seat Screenshot Subscriptions in 2027",
+   "link": "https://medium.com/@hello_60977/why-qa-support-and-technical-writing-teams-are-dropping-per-seat-screenshot-subscriptions-in-2027-bbb9aee0e5c8?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-28T21:52:13+00:00",
+   "summary": "As annual software renewals hit in January 2027, QA engineers, customer support leads, and technical writers are auditing one surprisingly… Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/no_by/tutorial-vs-how-to-vs-reference-vs-explanation-choosing-the-right-docs-type-question-1ckk",
+   "title": "Tutorial vs How-to vs Reference vs Explanation: Choosing the Right Docs Type (Question)",
+   "link": "https://dev.to/no_by/tutorial-vs-how-to-vs-reference-vs-explanation-choosing-the-right-docs-type-question-1ckk",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-28T21:24:32+00:00",
+   "summary": "Four documents that look alike and are not Ask a documentation team to write \"the docs for the new deploy tool\" and you will get four very different documents. One walks a beginner from an empty folder to a running app. One answers \"how do I roll back a bad release in…"
+  },
+  {
+   "id": "https://dev.to/discoverydesk/your-readme-is-the-front-door-five-sections-every-project-needs-p44",
+   "title": "Your README Is the Front Door: Five Sections Every Project Needs",
+   "link": "https://dev.to/discoverydesk/your-readme-is-the-front-door-five-sections-every-project-needs-p44",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-28T19:13:42+00:00",
+   "summary": "Most projects do not lose readers because the work is weak. They lose readers in the first thirty seconds, when a visitor cannot tell what the project does, who it is for, or what to do next. Your README is the front door. If it is cluttered, vague, or missing, people leave…"
+  },
+  {
+   "id": "https://dev.to/hellsolutions/we-let-an-agent-follow-our-documentation-it-invented-an-option-that-does-not-exist-329j",
+   "title": "We let an agent follow our documentation. It invented an option that does not exist",
+   "link": "https://dev.to/hellsolutions/we-let-an-agent-follow-our-documentation-it-invented-an-option-that-does-not-exist-329j",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-28T18:50:00+00:00",
+   "summary": "There are too many apps that can use a local model. Each has its own settings file, its own word for \"provider\" and its own opinion on whether the address should end with /v1 . We were not going to write a guide for every one of them. But many people who run local models already…"
+  },
+  {
+   "id": "https://medium.com/p/3780b688c171",
+   "title": "Asked for a “Left out:” line, one model silently lost a forbidden item in 0 of 82 texts, then in 1…",
+   "link": "https://medium.com/@tinholt/asked-for-a-left-out-line-one-model-silently-lost-a-forbidden-item-in-0-of-82-texts-then-in-1-3780b688c171?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-28T15:24:42+00:00",
+   "summary": "One sentence to add to a system prompt, tested twice on one model, and what the notice it produces is worth Continue reading on Medium »"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/spring-2027-ai-workshop-for-tech",
+   "title": "Spring 2027 AI Workshop For Tech Writers and Content Creators Starts January 26",
+   "link": "https://www.thecontentwrangler.com/p/spring-2027-ai-workshop-for-tech",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-28T13:31:25+00:00",
+   "summary": "SAVE 15% OFF registration when you sign up by January 1, 2027."
+  },
+  {
+   "id": "https://medium.com/p/b1ab36fcfdc6",
+   "title": "Who checked what? The question behind a green tick",
+   "link": "https://medium.com/@augmanitai/who-checked-what-the-question-behind-a-green-tick-b1ab36fcfdc6?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-28T13:20:33+00:00",
+   "summary": "What does a tick beside an AI draft tell the next person who opens it? Continue reading on Medium »"
+  },
+  {
+   "id": "https://passo.uno/things-learned-building-barcelona/",
+   "title": "Things I’ve learned while building a city with AI",
+   "link": "https://passo.uno/things-learned-building-barcelona/",
+   "source": "Passo.uno (Fabrizio Ferri Benedetti)",
+   "topic": "Technical writing",
+   "published": "2026-12-28T11:00:00+00:00",
+   "summary": "I love open worlds in video games. When I saw Bike in NYC , an exploration game created by an Anthropic employee using a swarm of agents, I immediately thought of doing something similar for my home city. Creating a game using LLMs was a deeply humbling experience that increased…"
+  },
   {
    "id": "https://dev.to/dutify/keep-meeting-decisions-in-git-one-file-per-meeting-one-command-to-find-them-2m0",
    "title": "Keep meeting decisions in Git: one file per meeting, one command to find them",
@@ -4131,24 +4203,6 @@
    "topic": "Technical writing",
    "published": "2026-11-15T08:00:00+00:00",
    "summary": "This is a recording of our AI Book Club discussion of Co-Existence: The Next Phase of AI by Ethan Mollick , held November 15, 2026. Most of the group rated the book around three to four stars, noting that broad AI books age quickly even when individual concepts stick. We discuss…"
-  },
-  {
-   "id": "https://www.thecontentwrangler.com/p/ai-can-produce-documentation-fast",
-   "title": "AI Can Produce Documentation Fast, But Can You Trust What It Produces?",
-   "link": "https://www.thecontentwrangler.com/p/ai-can-produce-documentation-fast",
-   "source": "The Content Wrangler",
-   "topic": "Newsletters",
-   "published": "2026-11-13T14:31:28+00:00",
-   "summary": "In this Heretto video, learn how structured content helps documentation teams maintain accuracy, control, and consistency as AI becomes part of content production and delivery"
-  },
-  {
-   "id": "https://www.isophist.com/p/how-do-you-prove-where-content-came",
-   "title": "How Do You Prove Where Content Came From?",
-   "link": "https://www.isophist.com/p/how-do-you-prove-where-content-came",
-   "source": "Cyborgs Writing (Lance Cummings)",
-   "topic": "AI and content",
-   "published": "2026-11-13T14:03:49+00:00",
-   "summary": "If you can’t trust your workflow, then you can’t trust your content"
   }
  ]
 }
