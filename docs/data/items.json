@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:26:16.341459+00:00",
+ "updated": "2026-12-28T06:54:16.834729+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -100,6 +100,42 @@
  ],
  "items": [
   {
+   "id": "https://dev.to/dutify/keep-meeting-decisions-in-git-one-file-per-meeting-one-command-to-find-them-2m0",
+   "title": "Keep meeting decisions in Git: one file per meeting, one command to find them",
+   "link": "https://dev.to/dutify/keep-meeting-decisions-in-git-one-file-per-meeting-one-command-to-find-them-2m0",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-28T06:34:08+00:00",
+   "summary": "\"Didn't we decide this in November?\" If the notes live in five places, nobody knows. If they are Markdown files in the repository, grep knows. One file per meeting meetings/2026-11-18-billing.md : # Billing sync, 2026-11-18 Present: Ana, Ben, Chris DECISION: Keep monthly…"
+  },
+  {
+   "id": "https://dev.to/precisefilters/five-point-verification-checklist-for-heavy-duty-replacement-filter-cross-references-1lg1",
+   "title": "Five-Point Verification Checklist for Heavy-Duty Replacement Filter Cross-References",
+   "link": "https://dev.to/precisefilters/five-point-verification-checklist-for-heavy-duty-replacement-filter-cross-references-1lg1",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-28T06:18:18+00:00",
+   "summary": "When servicing commercial trucks, excavators, wheel loaders, agricultural tractors, diesel generators, or rotary screw air compressors, matching a replacement filter solely by a printed part-number string frequently causes thread mismatches, bypass-pressure drift, or premature…"
+  },
+  {
+   "id": "https://dev.to/one_girl_one_vintage_tube_amp/regressing-with-openbsd-50bk",
+   "title": "Regressing with OpenBSD",
+   "link": "https://dev.to/one_girl_one_vintage_tube_amp/regressing-with-openbsd-50bk",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-28T05:40:22+00:00",
+   "summary": "OpenBSD on a Powerbook G4 I've been following the unplugging trend lately. Treating technology as something I can walk up to and use, then put away. Making use of the actual computer offline as a device with functions. Reading offline manual pages and documentation for operating…"
+  },
+  {
+   "id": "https://medium.com/p/d17018e205b8",
+   "title": "I Cut a 48-Second CSV Tutorial Into Two Help Desk Replies",
+   "link": "https://medium.com/@ClearSpring/i-cut-a-48-second-csv-tutorial-into-two-help-desk-replies-d17018e205b8?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-28T02:39:04+00:00",
+   "summary": "A CSV file has two columns. You split a row on commas and get three values. Someone else opens the very same file, counts four lines, and… Continue reading on Medium »"
+  },
+  {
    "id": "https://dev.to/officepromptguide/your-runbook-is-not-the-problem-the-missing-decision-table-is-42p7",
    "title": "Your Runbook Is Not the Problem. The Missing Decision Table Is.",
    "link": "https://dev.to/officepromptguide/your-runbook-is-not-the-problem-the-missing-decision-table-is-42p7",
@@ -179,6 +215,15 @@
    "topic": "Docs-as-code",
    "published": "2026-12-27T10:50:52+00:00",
    "summary": "शुरुआत कैलेंडर से करें, डॉक्यूमेंट से नहीं। याददाश्त से हैंडओवर डॉक्यूमेंट लिखेंगे तो उसमें बस पिछला हफ्ता उतर आएगा। नए व्यक्ति को परेशानी उन कामों से होती है जो उस हफ्ते में थे ही नहीं: मार्च में बुक होने वाला हॉल, अप्रैल में रिन्यू होने वाला बीमा। इसलिए पहला घंटा उन सभी कामों…"
+  },
+  {
+   "id": "https://idratherbewriting.com/blog/site-analytics-2026",
+   "title": "Site analytics updated for 2026, plus a new agent traffic report",
+   "link": "https://idratherbewriting.com/blog/site-analytics-2026",
+   "source": "I'd Rather Be Writing",
+   "topic": "Technical writing",
+   "published": "2026-12-27T08:00:00+00:00",
+   "summary": "I updated my site analytics page with the numbers for 2026. You can compare the metrics from 2019 through 2026 to see the effect AI has had on my site. I also added a new report about the AI agents, crawlers, and other bots that visit the site."
   },
   {
    "id": "https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents",
