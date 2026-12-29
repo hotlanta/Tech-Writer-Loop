@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:21:33.947227+00:00",
+ "updated": "2026-12-29T20:07:17.607258+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -100,6 +100,78 @@
  ],
  "items": [
   {
+   "id": "https://dev.to/gitpy_4124/model-editor-copy-what-the-ui-can-and-cannot-claim-k5o",
+   "title": "Model-Editor Copy: What the UI Can and Cannot Claim",
+   "link": "https://dev.to/gitpy_4124/model-editor-copy-what-the-ui-can-and-cannot-claim-k5o",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-29T19:46:25+00:00",
+   "summary": "Access-governance copy for AI workspaces is easy to overread. If an admin opens a model in the MonkeyAI model editor and sees blank group and member lists, help text such as \"No one is authorized\" is not supported by the editor's documented behavior. The model editor maps…"
+  },
+  {
+   "id": "https://medium.com/p/e83f83bd90d9",
+   "title": "How to Write a Vulnerability Report That Security Teams Actually Want to Read",
+   "link": "https://medium.com/@spurushothaman419/how-to-write-a-vulnerability-report-that-security-teams-actually-want-to-read-e83f83bd90d9?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-29T18:40:51+00:00",
+   "summary": "Finding a vulnerability is only half the job. Explaining it clearly is what gets it fixed. Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/dutify/find-the-stale-entries-in-your-faq-with-20-lines-of-python-347m",
+   "title": "Find the stale entries in your FAQ with 20 lines of Python",
+   "link": "https://dev.to/dutify/find-the-stale-entries-in-your-faq-with-20-lines-of-python-347m",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-29T17:42:53+00:00",
+   "summary": "An FAQ goes wrong quietly. Nobody deletes the old price, and six months later support is correcting your own help page. If your FAQ is a Markdown file, a small script can catch most of it. The format Every question is a heading, followed by the answer and a comment for editors:…"
+  },
+  {
+   "id": "https://www.isophist.com/p/is-it-okay-to-venerate-an-ai-generated",
+   "title": "Is it Okay to Venerate an AI-generated Icon?",
+   "link": "https://www.isophist.com/p/is-it-okay-to-venerate-an-ai-generated",
+   "source": "Cyborgs Writing (Lance Cummings)",
+   "topic": "AI and content",
+   "published": "2026-12-29T16:58:54+00:00",
+   "summary": "What a Christmas question about icons taught me about intention and AI"
+  },
+  {
+   "id": "https://medium.com/p/f85c7205783c",
+   "title": "Your README Is No Longer Written for Humans",
+   "link": "https://javascript.plainenglish.io/your-readme-is-no-longer-written-for-humans-f85c7205783c?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-29T15:30:23+00:00",
+   "summary": "The first reader of your repo is now an AI agent. Here’s how to write for it without losing the people. Continue reading on JavaScript in Plain English »"
+  },
+  {
+   "id": "https://dev.to/szymonpaluch/nobody-reads-your-install-guide-their-agent-does-43dg",
+   "title": "Nobody reads your install guide. Their agent does.",
+   "link": "https://dev.to/szymonpaluch/nobody-reads-your-install-guide-their-agent-does-43dg",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-29T15:19:50+00:00",
+   "summary": "Nobody reads your install guide. Their agent does. So it guesses a flag, downloads two gigabytes onto the wrong machine and tells the user your tool is broken. You never hear about it. You can fix that with one prompt and one Markdown file. The homepage of my project has a copy…"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/structured-data-and-structured-content",
+   "title": "Structured Data And Structured Content: Why They Aren‘t The Same",
+   "link": "https://www.thecontentwrangler.com/p/structured-data-and-structured-content",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-29T13:30:57+00:00",
+   "summary": "Some customer questions need both, and AI answers show where the connection is missing"
+  },
+  {
+   "id": "https://medium.com/p/207d21a22fc9",
+   "title": "The First 10 Help Center Articles Every Small SaaS or Service Business Should Write",
+   "link": "https://medium.com/@amazingcreations2601/the-first-10-help-center-articles-every-small-saas-or-service-business-should-write-207d21a22fc9?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-29T12:24:07+00:00",
+   "summary": "Starting a help center for a small SaaS or service business can feel overwhelming. You don’t need 200 articles. These 10 knowledge base… Continue reading on Medium »"
+  },
+  {
    "id": "https://dev.to/daniel_brooks/shipping-clean-engineering-pdfs-from-markdown-without-a-4-gb-latex-install-1gln",
    "title": "Shipping Clean Engineering PDFs from Markdown Without a 4 GB LaTeX Install",
    "link": "https://dev.to/daniel_brooks/shipping-clean-engineering-pdfs-from-markdown-without-a-4-gb-latex-install-1gln",
@@ -134,6 +206,15 @@
    "topic": "Technical writing",
    "published": "2026-12-29T00:39:27+00:00",
    "summary": "I have always enjoyed reading and writing. The freedom to imagine and drift into a world of stories brought me immense joy, inspiring me… Continue reading on Medium »"
+  },
+  {
+   "id": "https://chrischinchilla.com/blog/2026/ai-agents-digital-marketing-2027/",
+   "title": "From AI Assistants to Autonomous Agents: How Will Digital Marketing Change in 2027?",
+   "link": "https://chrischinchilla.com/blog/2026/ai-agents-digital-marketing-2027/",
+   "source": "Chris Chinchilla",
+   "topic": "Technical writing",
+   "published": "2026-12-29T00:00:00+00:00",
+   "summary": "In 2027, this shift is expected to become increasingly significant as companies move beyond using AI for isolated tasks and begin automating entire marketing workflows."
   },
   {
    "id": "https://medium.com/p/bbb9aee0e5c8",
