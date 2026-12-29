@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:40:29.582095+00:00",
+ "updated": "2026-12-29T07:21:33.947227+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,42 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/daniel_brooks/shipping-clean-engineering-pdfs-from-markdown-without-a-4-gb-latex-install-1gln",
+   "title": "Shipping Clean Engineering PDFs from Markdown Without a 4 GB LaTeX Install",
+   "link": "https://dev.to/daniel_brooks/shipping-clean-engineering-pdfs-from-markdown-without-a-4-gb-latex-install-1gln",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-29T06:18:15+00:00",
+   "summary": "Engineering teams write almost everything in plain text Markdown today, from API proposals to incident postmortems. The friction starts when finance, legal, or an external vendor asks for a single paginated PDF. Installing a full LaTeX distribution solves the problem for…"
+  },
+  {
+   "id": "https://dev.to/multita/un-linter-para-afirmaciones-como-el-build-nos-frena-cuando-escribimos-una-regla-sin-su-excepcion-5cdo",
+   "title": "Un linter para afirmaciones: cómo el build nos frena cuando escribimos una regla sin su excepción",
+   "link": "https://dev.to/multita/un-linter-para-afirmaciones-como-el-build-nos-frena-cuando-escribimos-una-regla-sin-su-excepcion-5cdo",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-29T06:00:00+00:00",
+   "summary": "Tenemos más de 160 notas sobre trámites y multas. El error que más se repitió no fue un número mal copiado: fue dar una regla sin su excepción . Un ejemplo real. Escribimos que cierta infracción \"en CABA te descuenta 5 puntos\". Es cierto solo si tu licencia es de la Ciudad: con…"
+  },
+  {
+   "id": "https://dev.to/sarita_kumari/why-rfp-answer-libraries-go-stale-and-the-signs-its-time-to-replace-your-rfp-tool-2ho2",
+   "title": "Why RFP answer libraries go stale, and the signs it's time to replace your RFP tool",
+   "link": "https://dev.to/sarita_kumari/why-rfp-answer-libraries-go-stale-and-the-signs-its-time-to-replace-your-rfp-tool-2ho2",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-29T04:28:35+00:00",
+   "summary": "Summary: RFP answer libraries go stale because they're copies. The real knowledge lives in product docs, policies and Slack, and it changes every release, while the library only changes when someone remembers to update it. Missing owners, fixes made inside live RFPs that never…"
+  },
+  {
+   "id": "https://medium.com/p/6c2fc2f2137b",
+   "title": "Good Documentation Is a Quality Feature",
+   "link": "https://medium.com/@sujatha.nagarajan/good-documentation-is-a-quality-feature-6c2fc2f2137b?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-29T00:39:27+00:00",
+   "summary": "I have always enjoyed reading and writing. The freedom to imagine and drift into a world of stories brought me immense joy, inspiring me… Continue reading on Medium »"
+  },
   {
    "id": "https://medium.com/p/bbb9aee0e5c8",
    "title": "Why QA, Support, and Technical Writing Teams Are Dropping Per-Seat Screenshot Subscriptions in 2027",
