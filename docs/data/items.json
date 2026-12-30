@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:46:33.071240+00:00",
+ "updated": "2026-12-30T23:29:53.031969+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -100,6 +100,69 @@
  ],
  "items": [
   {
+   "id": "https://dev.to/dataio_4921/audit-a-model-access-runbook-against-two-separate-admin-steps-4fpg",
+   "title": "Audit a Model-Access Runbook Against Two Separate Admin Steps",
+   "link": "https://dev.to/dataio_4921/audit-a-model-access-runbook-against-two-separate-admin-steps-4fpg",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-30T23:23:59+00:00",
+   "summary": "An onboarding runbook can look complete while omitting the action that actually grants a model. MonkeyAI's self-host setup guide treats adding a member and granting a team model as two separate admin actions, then has the member sign in and select a model in a conversation (…"
+  },
+  {
+   "id": "https://dev.to/ricomanifesto/why-id-keep-the-version-that-failed-more-checks-16fd",
+   "title": "Why I’d Keep the Version That Failed More Checks",
+   "link": "https://dev.to/ricomanifesto/why-id-keep-the-version-that-failed-more-checks-16fd",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-30T18:56:17+00:00",
+   "summary": "There’s a test in SentrySearch where the section on forensic artifacts passes three out of six checks. The rewritten version passes four. If SentrySearch keeps the rewrite, the test fails. Say I’m researching a malware family and the report gives me a registry key to look for. I…"
+  },
+  {
+   "id": "https://dev.to/nagina_ai/why-short-why-comments-age-better-than-long-docs-chl",
+   "title": "Why short \"why\" comments age better than long docs",
+   "link": "https://dev.to/nagina_ai/why-short-why-comments-age-better-than-long-docs-chl",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-30T17:11:59+00:00",
+   "summary": "Most long documentation goes out of date the moment a feature changes. What actually stays useful six months later is a two-line note explaining why a weird workaround or tradeoff exists in the first place. Knowing what the code does is easy to read from the code itself. Knowing…"
+  },
+  {
+   "id": "https://medium.com/p/d78861232003",
+   "title": "Your Bug Is Fine. Your Report Is Killing It.",
+   "link": "https://thexssrat.medium.com/your-bug-is-fine-your-report-is-killing-it-d78861232003?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-30T16:01:03+00:00",
+   "summary": "A triager gives you about ten seconds. Here is how I write for those ten seconds. Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/4520509cb6fb",
+   "title": "Standard vs Clean: Compare LLMiser Output",
+   "link": "https://medium.com/@atomic-hours/llmiser-standard-vs-clean-4520509cb6fb?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-30T14:31:01+00:00",
+   "summary": "Compare filename headers and whitespace rules line by line. Continue reading on Medium »"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/prerequisite-verification-as-a-documentation",
+   "title": "Prerequisite Verification As A Documentation Quality Characteristic",
+   "link": "https://www.thecontentwrangler.com/p/prerequisite-verification-as-a-documentation",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-30T13:31:53+00:00",
+   "summary": "Your procedure states what customers need, but can they tell whether they meet those requirements?"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/what-is-versionability",
+   "title": "What Is Versionability?",
+   "link": "https://www.thecontentwrangler.com/p/what-is-versionability",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2026-12-30T13:31:33+00:00",
+   "summary": "How to ensure people and machines receive the right version of our documentation"
+  },
+  {
    "id": "https://dev.to/codocly/your-readme-has-a-bug-this-script-finds-it-45df",
    "title": "Your README has a bug. This script finds it.",
    "link": "https://dev.to/codocly/your-readme-has-a-bug-this-script-finds-it-45df",
@@ -152,6 +215,15 @@
    "topic": "Technical writing",
    "published": "2026-12-30T00:13:38+00:00",
    "summary": "An honest account of writing with an AI assistant: what the build checks, what it cannot, and what I learned from reading my own book. Continue reading on Nasdanika »"
+  },
+  {
+   "id": "https://passo.uno/tech-writing-predictions-2027/",
+   "title": "Tech writing predictions for 2027",
+   "link": "https://passo.uno/tech-writing-predictions-2027/",
+   "source": "Passo.uno (Fabrizio Ferri Benedetti)",
+   "topic": "Technical writing",
+   "published": "2026-12-30T00:00:00+00:00",
+   "summary": "Do you know those scenes from space operas where the main characters make a blind jump into hyperspace, hoping not to emerge into the core of a star or inside a black hole? That’s a bit like how it feels to be in tech right now. One year from now we may be alright, or perhaps…"
   },
   {
    "id": "https://dev.to/gitpy_4124/model-editor-copy-what-the-ui-can-and-cannot-claim-k5o",
@@ -461,12 +533,12 @@
   },
   {
    "id": "https://idratherbewriting.com/blog/site-analytics-2026",
-   "title": "Site analytics updated for 2026, plus new agent traffic and newsletter reports",
+   "title": "Site analytics for 2026, plus new reports on agent traffic, my newsletter, the podcast, and my courses",
    "link": "https://idratherbewriting.com/blog/site-analytics-2026",
    "source": "I'd Rather Be Writing",
    "topic": "Technical writing",
    "published": "2026-12-27T08:00:00+00:00",
-   "summary": "I updated my site analytics page with the numbers for 2026. You can compare the metrics from 2019 through 2026 to see the effect AI has had on my site. I also added two new reports. One covers the AI agents, crawlers, and other bots that visit the site, and the other covers my…"
+   "summary": "I updated my site analytics page with the numbers for 2026. You can compare the metrics from 2019 through 2026 to see the effect AI has had on my site. I also added four new reports, which cover agent traffic, my newsletter, the podcast, and my courses. This post summarizes all…"
   },
   {
    "id": "https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents",
@@ -4356,24 +4428,6 @@
    "topic": "Technical writing",
    "published": "2026-11-16T00:00:00+00:00",
    "summary": "How creators who don't compose can get music for podcasts, streams and indie games: stock libraries, commissioning a composer or AI generators, plus licensing checks and editing tips."
-  },
-  {
-   "id": "https://idratherbewriting.com/blog/path-to-reinventing-tech-comm-career",
-   "title": "A three-phase path to reinventing the tech comm career",
-   "link": "https://idratherbewriting.com/blog/path-to-reinventing-tech-comm-career",
-   "source": "I'd Rather Be Writing",
-   "topic": "Technical writing",
-   "published": "2026-11-15T08:00:00+00:00",
-   "summary": "As agent skills, tools, and frontier models have matured this year, I've been able to compress five days of routine documentation work into one. However, simply doing the traditional tech writer job faster leads to an isolated dead end of covering more and more teams alone.…"
-  },
-  {
-   "id": "https://idratherbewriting.com/blog/ai-book-club-co-existence-mollick",
-   "title": "AI Book Club recording of Co-Existence by Ethan Mollick",
-   "link": "https://idratherbewriting.com/blog/ai-book-club-co-existence-mollick",
-   "source": "I'd Rather Be Writing",
-   "topic": "Technical writing",
-   "published": "2026-11-15T08:00:00+00:00",
-   "summary": "This is a recording of our AI Book Club discussion of Co-Existence: The Next Phase of AI by Ethan Mollick , held November 15, 2026. Most of the group rated the book around three to four stars, noting that broad AI books age quickly even when individual concepts stick. We discuss…"
   }
  ]
 }
