@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:07:17.607258+00:00",
+ "updated": "2026-12-30T06:46:33.071240+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,60 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/codocly/your-readme-has-a-bug-this-script-finds-it-45df",
+   "title": "Your README has a bug. This script finds it.",
+   "link": "https://dev.to/codocly/your-readme-has-a-bug-this-script-finds-it-45df",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-30T05:16:50+00:00",
+   "summary": "Day 12 of Building Codocly in Public, from the team building Codocly IDE. You test your code. When did you last test your README? Setup instructions are easy to break and hard to notice. Your own machine already has the packages, the config file and that one tool you installed…"
+  },
+  {
+   "id": "https://medium.com/p/87073f85daa6",
+   "title": "7 Steps to Turn Your Coding Articles Into a Real Income Stream in 2027",
+   "link": "https://medium.com/skillstuff/7-steps-to-turn-your-coding-articles-into-a-real-income-stream-in-2027-87073f85daa6?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-30T05:16:01+00:00",
+   "summary": "Most developers think writing online means publishing tutorials, sharing code snippets, and hoping people read them. Continue reading on Skill Stuff »"
+  },
+  {
+   "id": "https://medium.com/p/cb6efeafafdf",
+   "title": "I run AI locally, so I don’t have to ration it",
+   "link": "https://medium.com/@IAmBlanton/i-run-ai-locally-so-i-dont-have-to-ration-it-cb6efeafafdf?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-30T03:55:04+00:00",
+   "summary": "Running my own models gives me more freedom to choose the right tool for the job, even when that tool is hosted. Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/polyscribe/gbt-a-developers-cheat-sheet-with-a-docs-linter-and-git-hook-43j0",
+   "title": "GBT: A Developer's Cheat Sheet With a Docs Linter and Git Hook",
+   "link": "https://dev.to/polyscribe/gbt-a-developers-cheat-sheet-with-a-docs-linter-and-git-hook-43j0",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-30T03:39:06+00:00",
+   "summary": "What GBT means in a codebase, plus a Python check that catches Chat GBT before it ships. GBT for developers, in one paragraph In everyday search, \"gbt\" is nearly always a mistyped GPT, as in ChatGPT. In engineering the string has real meanings too: gradient-boosted trees in…"
+  },
+  {
+   "id": "https://dev.to/noratang/how-to-translate-scanned-technical-pdfs-and-legacy-manuals-without-losing-diagrams-ocr-workflow--5038",
+   "title": "How to Translate Scanned Technical PDFs and Legacy Manuals Without Losing Diagrams (OCR Workflow & Boundaries)",
+   "link": "https://dev.to/noratang/how-to-translate-scanned-technical-pdfs-and-legacy-manuals-without-losing-diagrams-ocr-workflow--5038",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-30T03:30:45+00:00",
+   "summary": "A practical engineering guide to translating non-selectable scanned PDFs, handling low-DPI drawings, and knowing exactly where human verification is still mandatory. Every hardware team eventually inherits a \"ghost manual\": a 12-year-old service guide, calibration sheet, or…"
+  },
+  {
+   "id": "https://medium.com/p/cad5cf95587f",
+   "title": "21st-Century Chukchi: I Wrote Eighteen Books and Haven’t Read All of Them Yet",
+   "link": "https://medium.com/nasdanika/21st-century-chukchi-i-wrote-eighteen-books-and-havent-read-all-of-them-yet-cad5cf95587f?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-30T00:13:38+00:00",
+   "summary": "An honest account of writing with an AI assistant: what the build checks, what it cannot, and what I learned from reading my own book. Continue reading on Nasdanika »"
+  },
   {
    "id": "https://dev.to/gitpy_4124/model-editor-copy-what-the-ui-can-and-cannot-claim-k5o",
    "title": "Model-Editor Copy: What the UI Can and Cannot Claim",
@@ -407,12 +461,12 @@
   },
   {
    "id": "https://idratherbewriting.com/blog/site-analytics-2026",
-   "title": "Site analytics updated for 2026, plus a new agent traffic report",
+   "title": "Site analytics updated for 2026, plus new agent traffic and newsletter reports",
    "link": "https://idratherbewriting.com/blog/site-analytics-2026",
    "source": "I'd Rather Be Writing",
    "topic": "Technical writing",
    "published": "2026-12-27T08:00:00+00:00",
-   "summary": "I updated my site analytics page with the numbers for 2026. You can compare the metrics from 2019 through 2026 to see the effect AI has had on my site. I also added a new report about the AI agents, crawlers, and other bots that visit the site."
+   "summary": "I updated my site analytics page with the numbers for 2026. You can compare the metrics from 2019 through 2026 to see the effect AI has had on my site. I also added two new reports. One covers the AI agents, crawlers, and other bots that visit the site, and the other covers my…"
   },
   {
    "id": "https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents",
