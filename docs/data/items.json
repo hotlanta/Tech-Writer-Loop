@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:45:11.022986+00:00",
+ "updated": "2026-12-31T19:57:53.766605+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,60 @@
   }
  ],
  "items": [
+  {
+   "id": "https://medium.com/p/049c5e57e57f",
+   "title": "The Interview Question I Used to Rewrite My GitHub Profile",
+   "link": "https://medium.com/@picachuarmy199114/the-interview-question-i-used-to-rewrite-my-github-profile-049c5e57e57f?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-31T16:52:32+00:00",
+   "summary": "“Can you show me where you checked that?” changed how I describe my SOC lab work as a BCA student. Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/9ccfd3b2e027",
+   "title": "3 Ways AI Can Change Your Argument While Fixing Your Grammar",
+   "link": "https://medium.com/@hi.abr1473/3-ways-ai-can-change-your-argument-while-fixing-your-grammar-9ccfd3b2e027?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-31T16:26:01+00:00",
+   "summary": "How a polished rewrite can quietly turn possibility into certainty, exceptions into rules and correlation into causation. Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/ac49262bb7ae",
+   "title": "Keep what you heard apart from the cause in a problem report",
+   "link": "https://medium.com/@praneybehl/keep-what-you-heard-apart-from-the-cause-in-a-problem-report-ac49262bb7ae?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-31T16:01:03+00:00",
+   "summary": "A problem report becomes less clear when a guess about the cause replaces what the producer heard. Your team can make a clear report… Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/vellnar/what-broke-when-i-moved-from-mermaid-12-to-mermaid-13-421b",
+   "title": "What broke when I moved from Mermaid 12 to Mermaid 13",
+   "link": "https://dev.to/vellnar/what-broke-when-i-moved-from-mermaid-12-to-mermaid-13-421b",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-31T15:50:53+00:00",
+   "summary": "Disclosure: an AI assistant wrote this text from my migration notes and my code. The code, the tests and the measurements come from a real app. Mermaid 13.0.0 came out on 16 December 2026. Four days later, I moved a diagram editor from version 12.4.1 to version 13.0.0. The…"
+  },
+  {
+   "id": "https://dev.to/sherotree/convert-a-bmp-to-png-when-the-editor-cannot-open-the-bmp-3gdi",
+   "title": "Convert a BMP to PNG when the editor cannot open the BMP",
+   "link": "https://dev.to/sherotree/convert-a-bmp-to-png-when-the-editor-cannot-open-the-bmp-3gdi",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-31T15:35:43+00:00",
+   "summary": "A screenshot or export arrives as a BMP. The next step cannot open it: an image editor, a preview in a review tool, or an upload that rejects the format. Someone renames the file to .png, or takes a screenshot of whatever viewer managed to open it. The renamed file is still BMP…"
+  },
+  {
+   "id": "https://dev.to/buildwithalpesh/how-to-read-mdn-web-docs-effectively-instead-of-memorizing-everything-4omo",
+   "title": "How to Read MDN Web Docs Effectively Instead of Memorizing Everything",
+   "link": "https://dev.to/buildwithalpesh/how-to-read-mdn-web-docs-effectively-instead-of-memorizing-everything-4omo",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-31T15:00:00+00:00",
+   "summary": "Many beginners feel they are falling behind because they cannot remember every CSS property, HTML attribute, or JavaScript array method from memory. In real software engineering, nobody memorizes the entire web platform. Developers rely on official documentation—especially MDN…"
+  },
   {
    "id": "https://dev.to/hemant_lapidarc/one-documentation-habit-to-start-in-2027-lm5",
    "title": "One documentation habit to start in 2027",
@@ -4384,60 +4438,6 @@
    "summary": "I asked too late Continue reading on Medium »"
   },
   {
-   "id": "https://medium.com/p/b0a2f3259d56",
-   "title": "Cookies vs Cache vs Sessions: What’s the Difference?",
-   "link": "https://medium.com/@sajnispace/cookies-vs-cache-vs-sessions-whats-the-difference-b0a2f3259d56?source=rss------technical_writing-5",
-   "source": "Medium: technical writing",
-   "topic": "Technical writing",
-   "published": "2026-11-16T17:52:00+00:00",
-   "summary": "You visit a website and see a dialogue box saying, “This website uses cookies,” with a few options to choose from. Sometimes, you may also… Continue reading on Medium »"
-  },
-  {
-   "id": "https://dev.to/miloserdev/news-documentation-markdown-engine-35bf",
-   "title": "News & Documentation markdown engine",
-   "link": "https://dev.to/miloserdev/news-documentation-markdown-engine-35bf",
-   "source": "dev.to: documentation",
-   "topic": "Docs-as-code",
-   "published": "2026-11-16T16:34:06+00:00",
-   "summary": "A file-based markdown engine. Point it at a folder of markdown files — an Obsidian vault, for example — and get a fast three-column news site: menu, feed, reader. No database, no logins, no users. 📁 File-based architecture — organize articles in folders. ✍️ Markdown-first —…"
-  },
-  {
-   "id": "https://medium.com/p/59a887852cf0",
-   "title": "How to test your API error docs before a customer does",
-   "link": "https://medium.com/@jameson_64305/how-to-test-your-api-error-docs-before-a-customer-does-59a887852cf0?source=rss------technical_writing-5",
-   "source": "Medium: technical writing",
-   "topic": "Technical writing",
-   "published": "2026-11-16T15:56:58+00:00",
-   "summary": "Eight scenarios, one owner per page, and a better question than “did support tickets go down?” Continue reading on Medium »"
-  },
-  {
-   "id": "https://dev.to/docstar_io/docstar-vs-mintlify-docs-mcp-servers-and-team-editing-compared-2h8l",
-   "title": "DocStar vs Mintlify: Docs, MCP Servers and Team Editing Compared",
-   "link": "https://dev.to/docstar_io/docstar-vs-mintlify-docs-mcp-servers-and-team-editing-compared-2h8l",
-   "source": "dev.to: documentation",
-   "topic": "Docs-as-code",
-   "published": "2026-11-16T15:40:04+00:00",
-   "summary": "Mintlify and DocStar both publish modern developer documentation, and both take AI assistants seriously. They differ in who writes the docs, how much beyond the API reference they cover, and what the AI side can actually do. We build DocStar, so here is an honest view of where…"
-  },
-  {
-   "id": "https://dev.to/juanma_garrido_1974/when-a-salesforce-recommendation-keeps-getting-ignored-write-the-risk-down-and-set-a-limit-3oke",
-   "title": "When a Salesforce recommendation keeps getting ignored, write the risk down and set a limit",
-   "link": "https://dev.to/juanma_garrido_1974/when-a-salesforce-recommendation-keeps-getting-ignored-write-the-risk-down-and-set-a-limit-3oke",
-   "source": "dev.to: documentation",
-   "topic": "Docs-as-code",
-   "published": "2026-11-16T15:28:59+00:00",
-   "summary": "I wrote today, in Spanish, that it took me more than 30 years to understand that not every table deserves you sitting at it. In a Salesforce org, that idea becomes very practical: your judgment is part of the decision, or you are only there to implement what was already decided.…"
-  },
-  {
-   "id": "https://www.thecontentwrangler.com/p/understanding-application-programming",
-   "title": "Understanding Application Programming Interfaces",
-   "link": "https://www.thecontentwrangler.com/p/understanding-application-programming",
-   "source": "The Content Wrangler",
-   "topic": "Newsletters",
-   "published": "2026-11-16T14:31:19+00:00",
-   "summary": "Learn how APIs connect apps and services behind the scenes so they can share data and features reliably."
-  },
-  {
    "id": "https://x.com/example/status/1",
    "title": "Example: thread on docs-as-code",
    "link": "https://x.com/example/status/1",
@@ -4446,15 +4446,6 @@
    "summary": "Why I saved it.",
    "pinned": true,
    "published": "2026-11-16T12:00:00+00:00"
-  },
-  {
-   "id": "https://medium.com/p/b826a37f8279",
-   "title": "Your Title Page Has a Page Number Again? Blame Link to Previous",
-   "link": "https://medium.com/@szilard.nemeth/your-title-page-has-a-page-number-again-blame-link-to-previous-b826a37f8279?source=rss------technical_writing-5",
-   "source": "Medium: technical writing",
-   "topic": "Technical writing",
-   "published": "2026-11-16T11:46:57+00:00",
-   "summary": "How to Start Page Numbers on a Specific Page in Word (Without Losing Your Mind) Continue reading on Medium »"
   }
  ]
 }
