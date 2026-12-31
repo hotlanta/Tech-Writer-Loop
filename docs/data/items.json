@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:29:53.031969+00:00",
+ "updated": "2026-12-31T06:45:11.022986+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -100,6 +100,42 @@
  ],
  "items": [
   {
+   "id": "https://dev.to/hemant_lapidarc/one-documentation-habit-to-start-in-2027-lm5",
+   "title": "One documentation habit to start in 2027",
+   "link": "https://dev.to/hemant_lapidarc/one-documentation-habit-to-start-in-2027-lm5",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-31T04:55:34+00:00",
+   "summary": "Docs rarely go wrong all at once. They go wrong one merged change at a time, and the person making the change often knows which page it breaks. So ask them, on the day. Add this to your pull request template: ## Docs Which page does this change make wrong? - [ ] None - [ ] This…"
+  },
+  {
+   "id": "https://dev.to/lingwei_zheng_297dc7de04d/test-your-download-links-before-shipping-a-documentation-update-528o",
+   "title": "Test Your Download Links Before Shipping a Documentation Update",
+   "link": "https://dev.to/lingwei_zheng_297dc7de04d/test-your-download-links-before-shipping-a-documentation-update-528o",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-31T04:16:26+00:00",
+   "summary": "A reader opens your setup guide, chooses the Windows download, and lands on an older release. Both pages can return HTTP 200. The approved version is a separate check that belongs with the guide. A short, reviewed manifest can catch that mistake before deployment. Here is a…"
+  },
+  {
+   "id": "https://dev.to/llamagogott/cheng-xu-yuan-readme-zong-guo-qi-yong-python-zuo-wen-dang-piao-yi-jian-ce-shi-xiao-ming-ling-lu-jing-can-shu-zi-dong-sao-miao-wan-zheng-dai-ma--5ii",
+   "title": "程序员 README 总过期？用 Python 做文档漂移检测：失效命令、路径、参数自动扫描（完整代码）",
+   "link": "https://dev.to/llamagogott/cheng-xu-yuan-readme-zong-guo-qi-yong-python-zuo-wen-dang-piao-yi-jian-ce-shi-xiao-ming-ling-lu-jing-can-shu-zi-dong-sao-miao-wan-zheng-dai-ma--5ii",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2026-12-31T02:27:00+00:00",
+   "summary": "Liquid syntax error: Unknown tag 'endraw'"
+  },
+  {
+   "id": "https://medium.com/p/262366adb235",
+   "title": "Technical Writing in 2027: The Job Is Changing, but Good Writing Still Matters",
+   "link": "https://medium.com/@priyankamat93/technical-writing-in-2027-the-job-is-changing-but-good-writing-still-matters-262366adb235?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-31T01:40:49+00:00",
+   "summary": "The tools are evolving, AI is becoming part of the workflow, and documentation is no longer just about putting information into words. So… Continue reading on Medium »"
+  },
+  {
    "id": "https://dev.to/dataio_4921/audit-a-model-access-runbook-against-two-separate-admin-steps-4fpg",
    "title": "Audit a Model-Access Runbook Against Two Separate Admin Steps",
    "link": "https://dev.to/dataio_4921/audit-a-model-access-runbook-against-two-separate-admin-steps-4fpg",
@@ -161,6 +197,15 @@
    "topic": "Newsletters",
    "published": "2026-12-30T13:31:33+00:00",
    "summary": "How to ensure people and machines receive the right version of our documentation"
+  },
+  {
+   "id": "https://idratherbewriting.com/blog/site-analytics-2026",
+   "title": "The internet is dying, but there's a way to save it -- reflections on my comprehensive site analytics for 2026",
+   "link": "https://idratherbewriting.com/blog/site-analytics-2026",
+   "source": "I'd Rather Be Writing",
+   "topic": "Technical writing",
+   "published": "2026-12-30T08:00:00+00:00",
+   "summary": "As we head into 2027, the one question I've been wondering is whether the internet is dead. And if not fully dead, what part is alive and still salvageable? Then, how can I double down on that part in 2027? To think through this problem, I updated my site analytics page with the…"
   },
   {
    "id": "https://dev.to/codocly/your-readme-has-a-bug-this-script-finds-it-45df",
@@ -530,15 +575,6 @@
    "topic": "Docs-as-code",
    "published": "2026-12-27T10:50:52+00:00",
    "summary": "शुरुआत कैलेंडर से करें, डॉक्यूमेंट से नहीं। याददाश्त से हैंडओवर डॉक्यूमेंट लिखेंगे तो उसमें बस पिछला हफ्ता उतर आएगा। नए व्यक्ति को परेशानी उन कामों से होती है जो उस हफ्ते में थे ही नहीं: मार्च में बुक होने वाला हॉल, अप्रैल में रिन्यू होने वाला बीमा। इसलिए पहला घंटा उन सभी कामों…"
-  },
-  {
-   "id": "https://idratherbewriting.com/blog/site-analytics-2026",
-   "title": "Site analytics for 2026, plus new reports on agent traffic, my newsletter, the podcast, and my courses",
-   "link": "https://idratherbewriting.com/blog/site-analytics-2026",
-   "source": "I'd Rather Be Writing",
-   "topic": "Technical writing",
-   "published": "2026-12-27T08:00:00+00:00",
-   "summary": "I updated my site analytics page with the numbers for 2026. You can compare the metrics from 2019 through 2026 to see the effect AI has had on my site. I also added four new reports, which cover agent traffic, my newsletter, the podcast, and my courses. This post summarizes all…"
   },
   {
    "id": "https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents",
@@ -4419,15 +4455,6 @@
    "topic": "Technical writing",
    "published": "2026-11-16T11:46:57+00:00",
    "summary": "How to Start Page Numbers on a Specific Page in Word (Without Losing Your Mind) Continue reading on Medium »"
-  },
-  {
-   "id": "https://chrischinchilla.com/2026/aimusic-composer/",
-   "title": "Music for Your Podcast, Stream or Indie Game: A Practical Guide for Creators Who Are Not Composers",
-   "link": "https://chrischinchilla.com/2026/aimusic-composer/",
-   "source": "Chris Chinchilla",
-   "topic": "Technical writing",
-   "published": "2026-11-16T00:00:00+00:00",
-   "summary": "How creators who don't compose can get music for podcasts, streams and indie games: stock libraries, commissioning a composer or AI generators, plus licensing checks and editing tips."
   }
  ]
 }
