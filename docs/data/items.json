@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:57:53.766605+00:00",
+ "updated": "2027-01-01T07:11:43.176777+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,51 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/hemant_lapidarc/what-verified-should-mean-in-ai-written-documentation-33md",
+   "title": "What \"verified\" should mean in AI-written documentation",
+   "link": "https://dev.to/hemant_lapidarc/what-verified-should-mean-in-ai-written-documentation-33md",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2027-01-01T06:13:38+00:00",
+   "summary": "\"Verified\" is an easy word to put on a document. It looks reassuring, and it usually isn't explained. As more documentation is written with AI, the word matters more. Here are four questions I'd ask before trusting it. 1. What was checked? The whole document, or some of the…"
+  },
+  {
+   "id": "https://dev.to/lht916304584/how-to-turn-a-payment-webhook-spec-into-validated-mermaid-clean-docs-diagrams-3e5e",
+   "title": "How to Turn a Payment Webhook Spec Into Validated Mermaid & Clean Docs Diagrams",
+   "link": "https://dev.to/lht916304584/how-to-turn-a-payment-webhook-spec-into-validated-mermaid-clean-docs-diagrams-3e5e",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2027-01-01T06:06:23+00:00",
+   "summary": "Writing payment webhook handlers is mostly about edge cases: HMAC signature verification, idempotent database writes, bounded exponential backoff, and dead-letter escalation. Yet when teams write an RFC or GitHub README, those branches often stay buried in dense prose because…"
+  },
+  {
+   "id": "https://dev.to/ehottl/a-minimal-quarto-book-template-managed-by-pixi-55i6",
+   "title": "A Minimal Quarto Book Template Managed by Pixi",
+   "link": "https://dev.to/ehottl/a-minimal-quarto-book-template-managed-by-pixi-55i6",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2027-01-01T05:02:43+00:00",
+   "summary": "Setting up Quarto alongside Python or R dependencies across machines can get messy fast. quarto-book-template keeps everything reproducible by pairing Quarto with Pixi and GitHub Actions. Structure mybook/ : Quarto book source files ( .qmd ) pixi.toml : Dependency manifest…"
+  },
+  {
+   "id": "https://medium.com/p/b6cd7bb1deea",
+   "title": "Your Markdown Tables Keep Breaking: 10 Fixes You Can Apply",
+   "link": "https://medium.com/@yugenelee/your-markdown-tables-keep-breaking-10-fixes-you-can-apply-b6cd7bb1deea?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2027-01-01T04:19:00+00:00",
+   "summary": "Ten small mistakes that turn a table into plain text or lose a column, each with the broken and the repaired version. Continue reading on Medium »"
+  },
+  {
+   "id": "https://medium.com/p/c3f24605b0f3",
+   "title": "I Can Build Almost Anything. But Why Should I?",
+   "link": "https://kingceo.medium.com/i-can-build-almost-anything-but-why-should-i-c3f24605b0f3?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2026-12-31T20:01:23+00:00",
+   "summary": "On engineering, purpose, and the things we choose to build. Continue reading on Medium »"
+  },
   {
    "id": "https://medium.com/p/049c5e57e57f",
    "title": "The Interview Question I Used to Rewrite My GitHub Profile",
@@ -4400,42 +4445,6 @@
    "topic": "Docs-as-code",
    "published": "2026-11-17T07:40:04+00:00",
    "summary": "Ubicloud published a careful write-up this week on fixing tool-call accuracy in vLLM , and it hit the Hacker News front page. The headline number: when they served Kimi K2.6 on vLLM 0.28, the model produced a schema-valid tool call only 92% of the time. Two out of every 25 calls…"
-  },
-  {
-   "id": "https://dev.to/kumagallium/the-ai-attached-a-source-to-its-sentence-and-i-cant-tell-if-the-source-really-says-that-until-i-4mc6",
-   "title": "The AI attached a source to its sentence, and I can't tell if the source really says that until I open it and read",
-   "link": "https://dev.to/kumagallium/the-ai-attached-a-source-to-its-sentence-and-i-cant-tell-if-the-source-really-says-that-until-i-4mc6",
-   "source": "dev.to: documentation",
-   "topic": "Docs-as-code",
-   "published": "2026-11-17T06:34:01+00:00",
-   "summary": "When you have an AI gather your notes and documents into a page, the sentences now often come with a source attached. A source at the end of a sentence makes it feel checked. But open the source and read the two side by side, and sometimes a number is different, or the source…"
-  },
-  {
-   "id": "https://medium.com/p/4ffd3aaebc91",
-   "title": "Why Your Technical Writer Resume Isn’t Getting You Hired",
-   "link": "https://medium.com/@hsatyaseel/why-your-technical-writer-resume-isnt-getting-you-hired-4ffd3aaebc91?source=rss------technical_writing-5",
-   "source": "Medium: technical writing",
-   "topic": "Technical writing",
-   "published": "2026-11-17T05:54:32+00:00",
-   "summary": "What I keep noticing after interviewing 50+ candidates this year, and why the person in the interview rarely matches the resume Continue reading on Medium »"
-  },
-  {
-   "id": "https://dev.to/oleksandr_tytarenko/architecture-decision-record-adr-template-and-example-1i80",
-   "title": "Architecture Decision Record (ADR) Template and Example",
-   "link": "https://dev.to/oleksandr_tytarenko/architecture-decision-record-adr-template-and-example-1i80",
-   "source": "dev.to: documentation",
-   "topic": "Docs-as-code",
-   "published": "2026-11-17T05:39:15+00:00",
-   "summary": "An architecture decision record (ADR) is a short document that captures one decision, the options that were considered and the reasons for the choice. The compact version has five parts: title, status, context, decision and consequences. Below are two templates you can copy, a…"
-  },
-  {
-   "id": "https://medium.com/p/63f3883b6a9c",
-   "title": "Where Does That Data Come From?",
-   "link": "https://medium.com/@stillblueist/where-does-that-data-come-from-63f3883b6a9c?source=rss------technical_writing-5",
-   "source": "Medium: technical writing",
-   "topic": "Technical writing",
-   "published": "2026-11-16T23:17:52+00:00",
-   "summary": "I asked too late Continue reading on Medium »"
   },
   {
    "id": "https://x.com/example/status/1",
