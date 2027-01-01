@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:11:43.176777+00:00",
+ "updated": "2027-01-01T19:59:55.568045+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,69 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/gingertool/chatgpt-gave-you-mermaid-flowchart-code-what-survives-the-paste-subgraph-style-bt-and-a-nc8",
+   "title": "ChatGPT Gave You Mermaid Flowchart Code: What Survives the Paste (subgraph, style, -.->, BT) and a 30-Line Linter to Check It",
+   "link": "https://dev.to/gingertool/chatgpt-gave-you-mermaid-flowchart-code-what-survives-the-paste-subgraph-style-bt-and-a-nc8",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2027-01-01T19:20:15+00:00",
+   "summary": "When you ask ChatGPT (or any LLM) for a flowchart, you usually get a Mermaid flowchart block wrapped in friendly prose, plus extras like subgraph , style , classDef , click and dotted -.-> arrows. Those extras are exactly what lighter renderers and editors drop or flatten. This…"
+  },
+  {
+   "id": "https://medium.com/p/bd89057b21ec",
+   "title": "The Technical Writer in 2026: Turning Obsidian into a Living Knowledge Center",
+   "link": "https://medium.com/@sbamne89/the-technical-writer-in-2026-turning-obsidian-into-a-living-knowledge-center-bd89057b21ec?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2027-01-01T16:41:01+00:00",
+   "summary": "By 2027, the role of the technical writer has fundamentally shifted. We are no longer just documenters of features; we are knowledge… Continue reading on Medium »"
+  },
+  {
+   "id": "https://dev.to/humanpatch/how-a-plain-markdown-github-repo-reached-5500-stars-4-engineering-habits-for-source-tracked-2134",
+   "title": "How a Plain-Markdown GitHub Repo Reached 5,500+ Stars: 4 Engineering Habits for Source-Tracked Knowledge Repositories",
+   "link": "https://dev.to/humanpatch/how-a-plain-markdown-github-repo-reached-5500-stars-4-engineering-habits-for-source-tracked-2134",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2027-01-01T16:26:08+00:00",
+   "summary": "When developers think about high-star GitHub repositories, they usually picture UI frameworks, databases, or new agent runtimes. Yet my most-starred open-source repository is none of those. It is RUN , a structured Markdown relocation handbook covering 36 European countries and…"
+  },
+  {
+   "id": "https://dev.to/kolmopdf/how-to-review-a-translated-equipment-manual-before-distribution-4fhk",
+   "title": "How to review a translated equipment manual before distribution",
+   "link": "https://dev.to/kolmopdf/how-to-review-a-translated-equipment-manual-before-distribution-4fhk",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2027-01-01T15:18:00+00:00",
+   "summary": "A translated PDF can preserve the look of a table while leaving a column heading in the source language or fitting a translated warning into the wrong space. Before distributing the result, compare the translated pages with the original and decide what must be checked by a…"
+  },
+  {
+   "id": "https://medium.com/p/3b45c85f9c71",
+   "title": "Check Long Markdown Beyond the Preview",
+   "link": "https://medium.com/@devbehindyou/long-markdown-preview-3b45c85f9c71?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2027-01-01T14:31:02+00:00",
+   "summary": "Compare the preview with the complete result before assuming content is missing. Continue reading on Medium »"
+  },
+  {
+   "id": "https://www.thecontentwrangler.com/p/participate-in-the-state-of-creator",
+   "title": "Participate In The State of Creator Infrastructure 2027 Research Survey",
+   "link": "https://www.thecontentwrangler.com/p/participate-in-the-state-of-creator",
+   "source": "The Content Wrangler",
+   "topic": "Newsletters",
+   "published": "2027-01-01T13:31:42+00:00",
+   "summary": "Help Sandie Markle understand how content creators manage and derive value from their work over time"
+  },
+  {
+   "id": "https://medium.com/p/7169c989964a",
+   "title": "Evaluating Technical Documentation 2 — Quality and Trust",
+   "link": "https://lyingdragon.medium.com/evaluating-technical-documentation-2-quality-and-trust-7169c989964a?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2027-01-01T13:16:00+00:00",
+   "summary": "In my previous post, I introduced a set of technical documentation quality metrics and discussed where to use them. To recap the… Continue reading on Medium »"
+  },
   {
    "id": "https://dev.to/hemant_lapidarc/what-verified-should-mean-in-ai-written-documentation-33md",
    "title": "What \"verified\" should mean in AI-written documentation",
@@ -4373,78 +4436,6 @@
    "topic": "Docs-as-code",
    "published": "2026-11-17T21:47:48+00:00",
    "summary": "Short answer: For internal engineering documentation, use a staged retrieval architecture with explicit access rules, bounded queries, and traceable source context, then rerank only fresh, authorized chunks. At 03:00, the page should tell an on-call engineer which runbook…"
-  },
-  {
-   "id": "https://dev.to/postman/build-a-developer-portal-with-postman-and-fern-in-a-day-on7",
-   "title": "Build a Developer Portal with Postman and Fern in a Day",
-   "link": "https://dev.to/postman/build-a-developer-portal-with-postman-and-fern-in-a-day-on7",
-   "source": "dev.to: documentation",
-   "topic": "Docs-as-code",
-   "published": "2026-11-17T17:59:50+00:00",
-   "summary": "Originally published on the Postman blog . How to turn Postman Collections into a Fern portal with an agent. If your APIs already live in Postman, you may be closer to a real developer portal than your backlog suggests. This walkthrough drives the whole build through a coding…"
-  },
-  {
-   "id": "https://dev.to/aparnadarlington/give-every-interview-claim-a-place-in-your-notes-4eod",
-   "title": "Give every interview claim a place in your notes",
-   "link": "https://dev.to/aparnadarlington/give-every-interview-claim-a-place-in-your-notes-4eod",
-   "source": "dev.to: documentation",
-   "topic": "Docs-as-code",
-   "published": "2026-11-17T17:56:25+00:00",
-   "summary": "A business interview can leave me with three versions of the same afternoon: the story an owner tells, the sequence I saw, and the dates in a notebook. None is automatically wrong. They answer different questions. The trouble starts when I merge them while writing and forget…"
-  },
-  {
-   "id": "https://medium.com/p/e4ebacb249ad",
-   "title": "How to Write API Documentation That Developers Actually Use",
-   "link": "https://medium.com/@apihiver/how-to-write-api-documentation-that-developers-actually-use-e4ebacb249ad?source=rss------technical_writing-5",
-   "source": "Medium: technical writing",
-   "topic": "Technical writing",
-   "published": "2026-11-17T17:11:20+00:00",
-   "summary": "Ask developers what makes an API hard to use and the answer is usually the same: the documentation. In Postman’s 2020 State of the API… Continue reading on Medium »"
-  },
-  {
-   "id": "https://medium.com/p/cd26197c057c",
-   "title": "Software Documentation Best Practices: From Requirements to Production",
-   "link": "https://medium.com/data-science-collective/software-documentation-best-practices-from-requirements-to-production-cd26197c057c?source=rss------technical_writing-5",
-   "source": "Medium: technical writing",
-   "topic": "Technical writing",
-   "published": "2026-11-17T15:55:30+00:00",
-   "summary": "How to document a software project from requirements to production — with a practical structure, real examples, and a reusable template. Continue reading on Data Science Collective »"
-  },
-  {
-   "id": "https://medium.com/p/ca43a32107e4",
-   "title": "I Stress-Tested Nosana’s AI Support Assistant With 3 Hard Questions.",
-   "link": "https://steeldistributor.medium.com/i-stress-tested-nosanas-ai-support-assistant-with-3-hard-questions-ca43a32107e4?source=rss------technical_writing-5",
-   "source": "Medium: technical writing",
-   "topic": "Technical writing",
-   "published": "2026-11-17T15:02:16+00:00",
-   "summary": "Disclosure: I’m writing this for Nosana’s “Provide Feedback on our new Support Assistant Nosa” bounty on Superteam Earn, which pays in NOS… Continue reading on Medium »"
-  },
-  {
-   "id": "https://dev.to/alkeke45cpu/your-docs-live-in-five-formats-generate-one-site-from-the-source-instead-3djh",
-   "title": "Your docs live in five formats. Generate one site from the source instead.",
-   "link": "https://dev.to/alkeke45cpu/your-docs-live-in-five-formats-generate-one-site-from-the-source-instead-3djh",
-   "source": "dev.to: documentation",
-   "topic": "Docs-as-code",
-   "published": "2026-11-17T13:35:05+00:00",
-   "summary": "Your docs live in five formats. Generate one site from the source instead. Every project I work on has the same documentation mess. The REST API is described in an OpenAPI file. The MCP server lists its tools in its own schema. The C++ library carries Doxygen comments. The Go…"
-  },
-  {
-   "id": "https://www.thecontentwrangler.com/p/i-couldnt-read-the-safety-warnings",
-   "title": "I Couldn't Read The Safety Warnings That Came In My New Oura Ring Box",
-   "link": "https://www.thecontentwrangler.com/p/i-couldnt-read-the-safety-warnings",
-   "source": "The Content Wrangler",
-   "topic": "Newsletters",
-   "published": "2026-11-17T13:31:05+00:00",
-   "summary": "The company says it designs a “frictionless” member experience. A laughable proclamation, once you realize you’ll need a magnifying glass to read its in-box safety info"
-  },
-  {
-   "id": "https://dev.to/docstar_io/tool-call-accuracy-is-a-docs-problem-too-1f13",
-   "title": "Tool-call accuracy is a docs problem too",
-   "link": "https://dev.to/docstar_io/tool-call-accuracy-is-a-docs-problem-too-1f13",
-   "source": "dev.to: documentation",
-   "topic": "Docs-as-code",
-   "published": "2026-11-17T07:40:04+00:00",
-   "summary": "Ubicloud published a careful write-up this week on fixing tool-call accuracy in vLLM , and it hit the Hacker News front page. The headline number: when they served Kimi K2.6 on vLLM 0.28, the model produced a schema-valid tool call only 92% of the time. Two out of every 25 calls…"
   },
   {
    "id": "https://x.com/example/status/1",
