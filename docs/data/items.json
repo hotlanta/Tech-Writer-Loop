@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:59:55.568045+00:00",
+ "updated": "2027-01-02T06:42:38.138699+00:00",
  "sources": [
   {
    "name": "I'd Rather Be Writing",
@@ -99,6 +99,51 @@
   }
  ],
  "items": [
+  {
+   "id": "https://dev.to/snapapp/auditing-docs-qa-support-screenshots-for-metadata-and-acropalypse-leaks-mit-github-action--35l8",
+   "title": "Auditing Docs, QA & Support Screenshots for Metadata and aCropalypse Leaks (MIT GitHub Action + Offline Mac Workflow)",
+   "link": "https://dev.to/snapapp/auditing-docs-qa-support-screenshots-for-metadata-and-acropalypse-leaks-mit-github-action--35l8",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2027-01-02T05:24:26+00:00",
+   "summary": "Technical writers maintaining Docusaurus, Mintlify, MkDocs, Sphinx, VitePress, or Confluence docs, QA engineers filing Jira and Linear bug reports, and support or compliance teams sharing customer screenshots on macOS run into the same two leak problems every week: Hidden…"
+  },
+  {
+   "id": "https://dev.to/hemant_lapidarc/where-docs-go-wrong-first-2847",
+   "title": "Where docs go wrong first",
+   "link": "https://dev.to/hemant_lapidarc/where-docs-go-wrong-first-2847",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2027-01-02T05:02:54+00:00",
+   "summary": "If you only have ten minutes to check a project's docs, don't start at the top of the README. Go to the places that break first. 1. Install steps Follow them word for word, on a clean machine or a fresh container. Not on your laptop: it already has the right version of…"
+  },
+  {
+   "id": "https://dev.to/gtkrshnaaa/how-offline-nevaarize-docs-json-keeps-ai-agents-grounded-in-nevaarize-programming-language-5599",
+   "title": "How Offline nevaarize docs --json Keeps AI Agents Grounded in Nevaarize Programming Language",
+   "link": "https://dev.to/gtkrshnaaa/how-offline-nevaarize-docs-json-keeps-ai-agents-grounded-in-nevaarize-programming-language-5599",
+   "source": "dev.to: documentation",
+   "topic": "Docs-as-code",
+   "published": "2027-01-02T02:29:44+00:00",
+   "summary": "If you work regularly alongside AI coding agents, you have already watched the exact same comedy unfold ten times. You ask an agent to use a lesser-known language or a brand new standard library module. Instead of admitting it is unsure, the agent confidently invents a…"
+  },
+  {
+   "id": "https://medium.com/p/dcb4dc32f550",
+   "title": "From first commit to registry: developing DITA-OT plugins with Gradle",
+   "link": "https://medium.com/@jyjeanne/from-first-commit-to-registry-developing-dita-ot-plugins-with-gradle-dcb4dc32f550?source=rss------technical_writing-5",
+   "source": "Medium: technical writing",
+   "topic": "Technical writing",
+   "published": "2027-01-02T02:01:03+00:00",
+   "summary": "Three Gradle commands cover the work between an empty folder and a release-ready DITA-OT plugin. Here is what each one does. Continue reading on Medium »"
+  },
+  {
+   "id": "tag:github.com,2008:Repository/81020247/v3.34.0",
+   "title": "v3.34.0",
+   "link": "https://github.com/vale-cli/vale/releases/tag/v3.34.0",
+   "source": "Vale releases",
+   "topic": "Docs tooling",
+   "published": "2027-01-01T20:43:50+00:00",
+   "summary": "Highlights Security. This release fixes GHSA-22h5-vj7m-4pmc , which affects XML documents in v3.33.2 and earlier. It only applies when you lint an XML file written by someone you don't trust. Vale now reads an XML document with only the declarations written in it, and doesn't…"
+  },
   {
    "id": "https://dev.to/gingertool/chatgpt-gave-you-mermaid-flowchart-code-what-survives-the-paste-subgraph-style-bt-and-a-nc8",
    "title": "ChatGPT Gave You Mermaid Flowchart Code: What Survives the Paste (subgraph, style, -.->, BT) and a 30-Line Linter to Check It",
@@ -4409,33 +4454,6 @@
    "topic": "Docs-as-code",
    "published": "2026-11-18T06:47:39+00:00",
    "summary": "Small e-commerce teams usually inherit their documentation from a theme: product descriptions in a database, policy pages in a CMS editor, and no version control anywhere. We moved our guides and policy drafts to a markdown-first workflow, and it changed how often the content…"
-  },
-  {
-   "id": "https://medium.com/p/b9282d113f2d",
-   "title": "Kafka Architecture: How It Works and When It Is Worth Using",
-   "link": "https://medium.com/@eerav_sam/kafka-architecture-how-it-works-and-when-it-is-worth-using-b9282d113f2d?source=rss------technical_writing-5",
-   "source": "Medium: technical writing",
-   "topic": "Technical writing",
-   "published": "2026-11-18T04:31:03+00:00",
-   "summary": "The big picture Continue reading on Medium »"
-  },
-  {
-   "id": "https://dev.to/yiork/i-tested-6-tools-that-turn-a-screen-recording-into-a-demo-video-and-docs-2026-comparison-322p",
-   "title": "I tested 6 tools that turn a screen recording into a demo video and docs (2026 comparison)",
-   "link": "https://dev.to/yiork/i-tested-6-tools-that-turn-a-screen-recording-into-a-demo-video-and-docs-2026-comparison-322p",
-   "source": "dev.to: documentation",
-   "topic": "Docs-as-code",
-   "published": "2026-11-17T22:48:12+00:00",
-   "summary": "Disclosure first: I'm the founder of Vibrantsnap , one of the tools in this category. It sits at the end, outside the ranking, next to the list of things it doesn't do. I build a tool that turns a screen recording into a product demo video, so I have to know what the others…"
-  },
-  {
-   "id": "https://dev.to/darkveilcorvyn26/retrieval-contracts-for-fresh-access-controlled-engineering-documentation-479i",
-   "title": "Retrieval Contracts for Fresh, Access-Controlled Engineering Documentation",
-   "link": "https://dev.to/darkveilcorvyn26/retrieval-contracts-for-fresh-access-controlled-engineering-documentation-479i",
-   "source": "dev.to: documentation",
-   "topic": "Docs-as-code",
-   "published": "2026-11-17T21:47:48+00:00",
-   "summary": "Short answer: For internal engineering documentation, use a staged retrieval architecture with explicit access rules, bounded queries, and traceable source context, then rerank only fresh, authorized chunks. At 03:00, the page should tell an on-call engineer which runbook…"
   },
   {
    "id": "https://x.com/example/status/1",
